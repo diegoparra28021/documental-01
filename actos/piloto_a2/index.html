@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Piloto 45s - Acto 2 Calidad Cine</title>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="libs/d3.min.js"></script>
+<script src="libs/topojson-client.min.js"></script>
+<script src="libs/rough.js"></script>
+<script src="libs/world-data.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body, #root { width: 1920px; height: 1080px; overflow: hidden; background: #0C0A08; color: #F2ECE1; font-family: 'Libre Baskerville', serif; position: relative; }
+  .scene { position: absolute; inset: 0; opacity: 0; overflow: hidden; will-change: transform, opacity; }
+
+  /* Fondos con contraste garantizado (sin sobreescribir background-image) */
+  .bg-obsidian { background: radial-gradient(circle at 50% 42%, #1C1814 0%, #090806 100%); }
+  .bg-parchment { background-color: #EFE6D2; background-image: radial-gradient(circle at 50% 45%, #F5EFE0 0%, #D9CCA9 100%); color: #1A1612; }
+  .paper-grain { position: absolute; inset: 0; pointer-events: none; opacity: 0.14; background-image: repeating-linear-gradient(to bottom, transparent 0px, transparent 54px, rgba(40,32,22,0.22) 55px, rgba(40,32,22,0.22) 56px); }
+
+  /* Post-procesado 35mm global */
+  .vignette { position: absolute; inset: 0; pointer-events: none; z-index: 80; opacity: 0.85; background: radial-gradient(circle at center, transparent 48%, rgba(5,4,3,0.92) 100%); }
+  .grain { position: absolute; inset: 0; pointer-events: none; z-index: 90; opacity: 0.06; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+
+  /* Escenario 3D para Mapas y Mesa de Luz */
+  .stage-3d { position: absolute; inset: 0; perspective: 1350px; perspective-origin: 50% 48%; overflow: hidden; }
+  .plane-3d { position: absolute; inset: -160px; width: 2240px; height: 1400px; transform-style: preserve-3d; will-change: transform; }
+
+  /* Recurso 02: Mesa de Luz 3D */
+  .desk-bg { background: radial-gradient(circle at 50% 44%, #251F19 0%, #0D0A08 78%); }
+  .desk-spot { position: absolute; inset: 0; pointer-events: none; z-index: 20; background: radial-gradient(ellipse at 50% 46%, rgba(255,224,168,0.16) 0%, rgba(12,9,7,0.82) 72%); }
+  .doc-card { position: absolute; background: #EAE0CA; padding: 18px; box-shadow: 0 38px 75px rgba(0,0,0,0.85), 0 8px 20px rgba(0,0,0,0.6); border: 1px solid rgba(160,138,100,0.45); transform-style: preserve-3d; }
+  .doc-card img { display: block; width: 100%; height: 100%; object-fit: cover; filter: sepia(0.32) contrast(1.12); }
+
+  /* Recurso 03: Lente Microscopica */
+  .scope-mask { position: absolute; inset: 0; pointer-events: none; z-index: 15; background: radial-gradient(circle at 50% 50%, transparent 36%, rgba(120,40,35,0.14) 38.5%, rgba(8,7,6,0.96) 41.5%, #050403 100%); }
+  .scope-ring { position: absolute; left: 50%; top: 50%; width: 830px; height: 830px; transform: translate(-50%,-50%); border-radius: 50%; border: 2px solid rgba(229,185,92,0.34); box-shadow: inset 0 0 60px rgba(0,0,0,0.85), 0 0 0 14px rgba(18,15,12,0.9); pointer-events: none; z-index: 16; }
+
+  /* Tipografia pura */
+  .pure-center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 90px; }
+  .pure-title { font-size: 92px; font-weight: 700; letter-spacing: 3px; line-height: 1.12; }
+  .pure-mega { font-size: 210px; font-weight: 700; color: #B8292F; line-height: 0.95; letter-spacing: -2px; }
+  .pure-mono { font-family: 'Courier Prime', monospace; font-size: 26px; letter-spacing: 6px; color: #E5B95C; text-transform: uppercase; margin-top: 18px; }
+
+  /* Pantalla Dividida Visual (sin bloques PowerPoint) */
+  .split-vis { position: absolute; inset: 0; display: flex; }
+  .split-half { width: 50%; height: 100%; position: relative; overflow: hidden; }
+  .split-hair { width: 2px; height: 100%; background: #C89B3C; z-index: 10; transform-origin: top center; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="root" data-width="1920" data-height="1080" data-fps="30" data-duration="45.0">
+  <!-- 1. MAPA 3D PERSPECTIVA (0.0 - 6.5s) SIN TITULO -->
+  <div class="scene" id="c1"><div class="stage-3d" style="background:#080C10;"><div class="plane-3d" id="map1-plane"><svg id="map1-svg" viewBox="0 0 2240 1400" width="2240" height="1400"></svg></div></div></div>
+
+  <!-- 2. TIPOGRAFIA PURA RAPIDA (6.5 - 9.2s) -->
+  <div class="scene bg-obsidian" id="c2"><div class="pure-center"><div class="pure-title" id="c2-txt">EL PEOR ERROR</div></div></div>
+
+  <!-- 3. RECURSO 02: MESA DE LUZ 3D Y ARCHIVOS (9.2 - 14.8s) SIN TITULO -->
+  <div class="scene desk-bg" id="c3">
+    <div class="stage-3d">
+      <div class="plane-3d" id="desk-plane">
+        <div class="doc-card" id="doc1" style="left:410px;top:240px;width:760px;height:560px;transform:rotate(-6deg);"><img src="assets/a2_decameron.jpg"></div>
+        <div class="doc-card" id="doc2" style="left:1040px;top:330px;width:720px;height:620px;transform:rotate(5deg);"><img src="assets/a2_mourn.jpg" style="object-position:center 22%;"></div>
+        <svg id="desk-ink" viewBox="0 0 2240 1400" style="position:absolute;inset:0;width:2240px;height:1400px;pointer-events:none;"></svg>
+      </div>
+    </div>
+    <div class="desk-spot"></div>
+  </div>
+
+  <!-- 4. SELLO PERGAMINO REAL 100% LEGIBLE (14.8 - 17.2s) -->
+  <div class="scene bg-parchment" id="c4">
+    <div class="paper-grain"></div>
+    <div class="pure-center">
+      <div id="stamp-box" style="position:relative;width:820px;height:170px;">
+        <svg id="stamp-svg" viewBox="0 0 820 170" width="820" height="170"></svg>
+        <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Courier Prime',monospace;font-size:52px;font-weight:700;letter-spacing:6px;color:#8F181C;transform:rotate(-2.5deg);">NOVIEMBRE 1347</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. RECURSO 03: LENTE MICROSCOPICA ORGANICA (17.2 - 23.5s) SIN TITULO -->
+  <div class="scene" id="c5" style="background:#050403;">
+    <canvas id="scope-canvas" width="1920" height="1080" style="position:absolute;inset:0;"></canvas>
+    <div class="scope-mask"></div>
+    <div class="scope-ring" id="scope-ring"></div>
+  </div>
+
+  <!-- 6. PANTALLA DIVIDIDA VISUAL PURA (23.5 - 26.5s) -->
+  <div class="scene" id="c6">
+    <div class="split-vis">
+      <div class="split-half" style="background:#0E0C0A;"><img id="c6-img" src="assets/a2_despair.jpg" style="width:112%;height:112%;margin:-6%;object-fit:cover;filter:sepia(0.35) contrast(1.18) brightness(0.8);"></div>
+      <div class="split-hair" id="c6-hair"></div>
+      <div class="split-half bg-parchment"><div class="paper-grain"></div><div class="pure-center"><div class="pure-mega" id="c6-num">60%</div><div class="pure-mono" style="color:#1A1612;letter-spacing:5px;">EN CINCO DÍAS</div></div></div>
+    </div>
+  </div>
+
+  <!-- 7. RECURSO 08: CRONOLOGIA HORIZONTAL 1347-1353 (26.5 - 32.8s) SIN TITULO -->
+  <div class="scene bg-obsidian" id="c7"><svg id="tl-svg" viewBox="0 0 1920 1080" width="1920" height="1080"></svg></div>
+
+  <!-- 8. CONTADOR BRUTALISTA PURO (32.8 - 35.5s) -->
+  <div class="scene bg-obsidian" id="c8"><div class="pure-center"><div class="pure-mega"><span id="c8-val">0</span></div><div class="pure-mono">POR JORNADA · PARÍS</div></div></div>
+
+  <!-- 9. MAPA 3D NOCTURNO — RODANO A LONDRES (35.5 - 41.5s) SIN TITULO -->
+  <div class="scene" id="c9"><div class="stage-3d" style="background:#070B0F;"><div class="plane-3d" id="map2-plane"><svg id="map2-svg" viewBox="0 0 2240 1400" width="2240" height="1400"></svg></div></div></div>
+
+  <!-- 10. CIERRE EDITORIAL LIMPIO (41.5 - 45.0s) -->
+  <div class="scene" id="c10" style="background:#0A0807;">
+    <img id="c10-img" src="assets/a2_europe_old.jpg" style="position:absolute;inset:-6%;width:112%;height:112%;object-fit:cover;opacity:0.34;filter:sepia(0.45) contrast(1.2);">
+    <div class="pure-center"><div class="pure-title" id="c10-txt" style="letter-spacing:8px;">LA TORMENTA</div></div>
+  </div>
+
+  <div class="vignette" id="vig"></div>
+  <div class="grain"></div>
+</div>
+<script src="pilot.js"></script>
+</body>
+</html>

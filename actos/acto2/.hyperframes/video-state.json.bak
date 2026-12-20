@@ -1,0 +1,469 @@
+{
+  "version": 1,
+  "historyId": "3fd0fd82-9c2d-44b9-ade5-e0bffd12611a",
+  "currentRevision": "8ec3d1d7-460a-422b-b66e-156ed2e38e1d",
+  "pendingChanges": false,
+  "files": {
+    "assets/a2_decameron.jpg": {
+      "hash": "c1f64e7365156421d605c1cb41012b7cee88d8e460c297f93af2f3539971d967",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/c1/c1f64e7365156421d605c1cb41012b7cee88d8e460c297f93af2f3539971d967"
+    },
+    "assets/a2_nobles.jpg": {
+      "hash": "30c17c7808774411a29aa3afbde4890b3641f3528f335da50a6565e1f0562af3",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/30/30c17c7808774411a29aa3afbde4890b3641f3528f335da50a6565e1f0562af3"
+    },
+    "assets/subtitles.vtt": {
+      "hash": "94e7bd1c3d87b24a63a586405fbee3020d83293c2518018465d06345ded7e607",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/94/94e7bd1c3d87b24a63a586405fbee3020d83293c2518018465d06345ded7e607"
+    },
+    "guion.txt": {
+      "hash": "b971e2665a2ad31e50eb3f51c146b90c1995c532914b2982b0bc784d895b3d38",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/b9/b971e2665a2ad31e50eb3f51c146b90c1995c532914b2982b0bc784d895b3d38"
+    },
+    "index.html": {
+      "hash": "180bffaef804d7bc54ed725f3d59ac5c7eb661eee391430f7a8a630ddc5c6adc",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/18/180bffaef804d7bc54ed725f3d59ac5c7eb661eee391430f7a8a630ddc5c6adc"
+    },
+    "libs/countries-110m.json": {
+      "hash": "2516c915867c7baf18ddec727aec46c315541a07cfb3d79a6559b05d5e94eee8",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/25/2516c915867c7baf18ddec727aec46c315541a07cfb3d79a6559b05d5e94eee8"
+    },
+    "libs/d3.min.js": {
+      "hash": "912111098ea99503a6f4967361d2bbdc9dbf58cf9c678c8e27e5b02d1a07f0c1",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/91/912111098ea99503a6f4967361d2bbdc9dbf58cf9c678c8e27e5b02d1a07f0c1"
+    },
+    "libs/rough.js": {
+      "hash": "6853af8619532f3939b156cd16824d2e14f31e71d3df306ad5558eeafacab194",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/68/6853af8619532f3939b156cd16824d2e14f31e71d3df306ad5558eeafacab194"
+    },
+    "libs/splitting.min.js": {
+      "hash": "400c74b4104691379456188af0147d7c42863e4dd71dbdd734f4e0a6c1c2674b",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/40/400c74b4104691379456188af0147d7c42863e4dd71dbdd734f4e0a6c1c2674b"
+    },
+    "libs/topojson-client.min.js": {
+      "hash": "25cd02ae486cc5063e0215a4e4cfb15de83700c87ac48bac4d57dc6aaf3ebb89",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/25/25cd02ae486cc5063e0215a4e4cfb15de83700c87ac48bac4d57dc6aaf3ebb89"
+    },
+    "assets/a2_avignon.jpg": {
+      "hash": "413b1ba86f08a72b39a3e2c5397deeab69bb1fc3722a3b59d3b0528b9d69c788",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/41/413b1ba86f08a72b39a3e2c5397deeab69bb1fc3722a3b59d3b0528b9d69c788"
+    },
+    "assets/a2_despair.jpg": {
+      "hash": "022cc5b134847d5552361a92c32a7ecbca7d2e1782c2d339da6e9997437482ad",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/02/022cc5b134847d5552361a92c32a7ecbca7d2e1782c2d339da6e9997437482ad"
+    },
+    "assets/a2_europe_old.jpg": {
+      "hash": "ef533a6655d30d5240eee04918ffa584a0bec258d208e5903e1fe8af8ce3ee9b",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/ef/ef533a6655d30d5240eee04918ffa584a0bec258d208e5903e1fe8af8ce3ee9b"
+    },
+    "assets/a2_mourn.jpg": {
+      "hash": "548074f36b559d01cffe693e202938001b25b739a2c944bc5daa35bcc36b4f2d",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/54/548074f36b559d01cffe693e202938001b25b739a2c944bc5daa35bcc36b4f2d"
+    },
+    "cuts.js": {
+      "hash": "22bd95b251b5ed48149655d5c36372a59d2dd81f9bc5c3cad88122c792355071",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/22/22bd95b251b5ed48149655d5c36372a59d2dd81f9bc5c3cad88122c792355071"
+    },
+    "engine.js": {
+      "hash": "b691f0660bb352a145469348e9a21de9d676dbd3707c2e0b8c844a1cfca91fc1",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/b6/b691f0660bb352a145469348e9a21de9d676dbd3707c2e0b8c844a1cfca91fc1"
+    },
+    "libs/world-data.js": {
+      "hash": "df2fc65be9b3711c7477276cf49265af1dd8b9aef30a627defc4e4dcb75a261b",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/df/df2fc65be9b3711c7477276cf49265af1dd8b9aef30a627defc4e4dcb75a261b"
+    },
+    "assets/v2/01_galeras_mesina.jpg": {
+      "hash": "a848ece17aae6b7485e7f2327703f6aacf3947bfe2c5ebf84bca63495b835be6",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/a8/a848ece17aae6b7485e7f2327703f6aacf3947bfe2c5ebf84bca63495b835be6"
+    },
+    "assets/v2/02_bubones_clinica.jpg": {
+      "hash": "1c072e1161deb27e047c0d7f5ad5ca9c9855058666d689ec4f5e912a21dd3942",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/1c/1c072e1161deb27e047c0d7f5ad5ca9c9855058666d689ec4f5e912a21dd3942"
+    },
+    "assets/v2/03_florencia_medieval.jpg": {
+      "hash": "b57ab9bcce443859bfa2cf623b464480669ed64f762034123f3d8fa908c110db",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/b5/b57ab9bcce443859bfa2cf623b464480669ed64f762034123f3d8fa908c110db"
+    },
+    "assets/v2/04_decameron_manuscrito.jpg": {
+      "hash": "17d9e093ebde942b6ba8296d5ac7f41fece71678571a74e6dabeeb631adbea39",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/17/17d9e093ebde942b6ba8296d5ac7f41fece71678571a74e6dabeeb631adbea39"
+    },
+    "assets/v2/05_entierro_masivo.jpg": {
+      "hash": "f9351f19f90ae35320a79ccfd0bf3579289c6eaf72df2887517a89688dd73076",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/f9/f9351f19f90ae35320a79ccfd0bf3579289c6eaf72df2887517a89688dd73076"
+    },
+    "assets/v2/06_palacio_avinon.jpg": {
+      "hash": "2ba19a53aad41ae3f0d52a12a1d3345c002fd6e1dc3f33ce4e2995117511877f",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/2b/2ba19a53aad41ae3f0d52a12a1d3345c002fd6e1dc3f33ce4e2995117511877f"
+    },
+    "assets/v2/07_paris_medieval.jpg": {
+      "hash": "e4aa198223939b80ad0aa77792b24136d7ce2420dbeb3804539230109b84d8ce",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/e4/e4aa198223939b80ad0aa77792b24136d7ce2420dbeb3804539230109b84d8ce"
+    },
+    "assets/v2/08_londres_medieval.jpg": {
+      "hash": "a02f11357c7d501493558b653e565a609c27ec36a073e5c71e12e8703d82c62e",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/a0/a02f11357c7d501493558b653e565a609c27ec36a073e5c71e12e8703d82c62e"
+    },
+    "assets/v2/09_barco_norte.jpg": {
+      "hash": "c8791a28a06da80d2a812217e32c65a0e1453276cb1a59138666e7f10886981e",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/c8/c8791a28a06da80d2a812217e32c65a0e1453276cb1a59138666e7f10886981e"
+    },
+    "assets/v2/10_danza_macabra.jpg": {
+      "hash": "d6c8d32653cbed567db15580e8fd4a4600fe9130fc65316a7fd040449b02bbcc",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/d6/d6c8d32653cbed567db15580e8fd4a4600fe9130fc65316a7fd040449b02bbcc"
+    },
+    "assets/v2/11_carta_portulana.jpg": {
+      "hash": "11fa5c7c62c0d7cb5560553aab34d6796951376b866604c7ed29fd2ac85a2b35",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/11/11fa5c7c62c0d7cb5560553aab34d6796951376b866604c7ed29fd2ac85a2b35"
+    },
+    "libs/countries-50m.json": {
+      "hash": "04342cdc1e3016bcd7db1630de95684d67b79fe3c8c460321e87aef469502394",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/04/04342cdc1e3016bcd7db1630de95684d67b79fe3c8c460321e87aef469502394"
+    },
+    "libs/world-data-50m.js": {
+      "hash": "c4ea87c930df83e98d08f7d9c0ed571b7cf3056ad48a13839854c4ec6311f833",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/c4/c4ea87c930df83e98d08f7d9c0ed571b7cf3056ad48a13839854c4ec6311f833"
+    },
+    "assets/acto2.m4a": {
+      "hash": "9faa842b30c673b3cc20fd5edb0f0974829f6c3f6774089238cee6304a3181fa",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/9f/9faa842b30c673b3cc20fd5edb0f0974829f6c3f6774089238cee6304a3181fa"
+    },
+    "assets/words_raw_a2.json": {
+      "hash": "2f5d6710822bb55b50aa30b8a0b9903539a0bc14effbd44a6c669e5297b8ba33",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/2f/2f5d6710822bb55b50aa30b8a0b9903539a0bc14effbd44a6c669e5297b8ba33"
+    },
+    "assets/vo_clean_a2.wav": {
+      "hash": "5ac33e42c65ca7805a38da7a967c4ee376063d127c4ef3534242c7d63ba3b2a6",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/5a/5ac33e42c65ca7805a38da7a967c4ee376063d127c4ef3534242c7d63ba3b2a6"
+    },
+    "assets/words_clean_a2.json": {
+      "hash": "4bec76e20cab410284b0bfb1fadd8ae15ff2d5c94e7dc340d1432c203a5e86a3",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/4b/4bec76e20cab410284b0bfb1fadd8ae15ff2d5c94e7dc340d1432c203a5e86a3"
+    },
+    "assets/clean/01_galeras_mesina.jpg": {
+      "hash": "6d903b2f88a453d5a32afb10c86b303d07c3dd0ea8af1e32ae01241560dad6dd",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/6d/6d903b2f88a453d5a32afb10c86b303d07c3dd0ea8af1e32ae01241560dad6dd"
+    },
+    "assets/clean/02_bubones_clinica.jpg": {
+      "hash": "3d1ec393312661b0d6d19b192a7ce99b1fe02d9e3d941f9c47bcb8c83955b7fa",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/3d/3d1ec393312661b0d6d19b192a7ce99b1fe02d9e3d941f9c47bcb8c83955b7fa"
+    },
+    "assets/clean/03_florencia_medieval.jpg": {
+      "hash": "1d61987686bff686b68f6a9b35f9226f8a8f211bbf2fb6e67275814dae08c12b",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/1d/1d61987686bff686b68f6a9b35f9226f8a8f211bbf2fb6e67275814dae08c12b"
+    },
+    "assets/clean/04_decameron_manuscrito.jpg": {
+      "hash": "17d9e093ebde942b6ba8296d5ac7f41fece71678571a74e6dabeeb631adbea39",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/17/17d9e093ebde942b6ba8296d5ac7f41fece71678571a74e6dabeeb631adbea39"
+    },
+    "assets/clean/05_entierro_masivo.jpg": {
+      "hash": "f9351f19f90ae35320a79ccfd0bf3579289c6eaf72df2887517a89688dd73076",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/f9/f9351f19f90ae35320a79ccfd0bf3579289c6eaf72df2887517a89688dd73076"
+    },
+    "assets/clean/06_palacio_avinon.jpg": {
+      "hash": "2ba19a53aad41ae3f0d52a12a1d3345c002fd6e1dc3f33ce4e2995117511877f",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/2b/2ba19a53aad41ae3f0d52a12a1d3345c002fd6e1dc3f33ce4e2995117511877f"
+    },
+    "assets/clean/07_paris_medieval.jpg": {
+      "hash": "e4aa198223939b80ad0aa77792b24136d7ce2420dbeb3804539230109b84d8ce",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/e4/e4aa198223939b80ad0aa77792b24136d7ce2420dbeb3804539230109b84d8ce"
+    },
+    "assets/clean/08_londres_medieval.jpg": {
+      "hash": "e8fe41303bb7594282d80b4d76bb03951d01f443d4386b300199f7c7205b1a71",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/e8/e8fe41303bb7594282d80b4d76bb03951d01f443d4386b300199f7c7205b1a71"
+    },
+    "assets/clean/09_barco_norte.jpg": {
+      "hash": "23afab916b318c7940ae295d6c89c3c99b4e5e8b9b93d04d63dfd99ceb57bd5c",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/23/23afab916b318c7940ae295d6c89c3c99b4e5e8b9b93d04d63dfd99ceb57bd5c"
+    },
+    "assets/clean/10_danza_macabra.jpg": {
+      "hash": "c5b719b3cecf5c1412fe4e4eab3b655ba78d7ef53594d67379f7a5fd1209161b",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/c5/c5b719b3cecf5c1412fe4e4eab3b655ba78d7ef53594d67379f7a5fd1209161b"
+    },
+    "assets/clean/11_carta_portulana.jpg": {
+      "hash": "11fa5c7c62c0d7cb5560553aab34d6796951376b866604c7ed29fd2ac85a2b35",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/11/11fa5c7c62c0d7cb5560553aab34d6796951376b866604c7ed29fd2ac85a2b35"
+    },
+    "assets/clean/a2_mourn.jpg": {
+      "hash": "548074f36b559d01cffe693e202938001b25b739a2c944bc5daa35bcc36b4f2d",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/54/548074f36b559d01cffe693e202938001b25b739a2c944bc5daa35bcc36b4f2d"
+    },
+    "assets/clean/a2_nobles.jpg": {
+      "hash": "30c17c7808774411a29aa3afbde4890b3641f3528f335da50a6565e1f0562af3",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/30/30c17c7808774411a29aa3afbde4890b3641f3528f335da50a6565e1f0562af3"
+    },
+    "assets/master_a2_v1.wav": {
+      "hash": "4e762540b01ff4d146e818b8f6ac1b7f232fbd7161706c44249bf4d9e7fc9acd",
+      "content": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/4e/4e762540b01ff4d146e818b8f6ac1b7f232fbd7161706c44249bf4d9e7fc9acd"
+    }
+  },
+  "revisions": {
+    "a3764198-529f-4cd6-a5dd-b909af91658b": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797459016970,
+      "endedAt": 1797459016971,
+      "files": {
+        "index.html": {
+          "before": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/08/08da66271f046f7016c1f05e5c5c07c61637f5b7859790dba4ba4707fb21b070",
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/a0/a0257b61fbedc86f085bc1339e136b574133836e0b0ee016e2beed4e1e29ebc8"
+        }
+      }
+    },
+    "a8b0c0e0-14c5-4fb1-a4bd-795c2e13fe65": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797521800454,
+      "endedAt": 1797521800814,
+      "files": {
+        "cuts.js": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/f2/f2d228a2df4040b8d30243d60036b6449bd9272cd458814a59bc783ca885f454"
+        },
+        "engine.js": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/a0/a0ab66da71796f9115c10aab3167d0f7f72b8b7ed0cc13ed6b56df687fe6711f"
+        },
+        "index.html": {
+          "before": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/a0/a0257b61fbedc86f085bc1339e136b574133836e0b0ee016e2beed4e1e29ebc8",
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/b5/b537969e184e50ceb6795c44d2e7b36bfea4c26b4fa6023b50b4a9951b3c54a1"
+        },
+        "libs/world-data.js": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/df/df2fc65be9b3711c7477276cf49265af1dd8b9aef30a627defc4e4dcb75a261b"
+        }
+      }
+    },
+    "8efc5668-1a95-4396-913c-92f0a1e722f2": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797526225042,
+      "endedAt": 1797526225046,
+      "files": {
+        "cuts.js": {
+          "before": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/f2/f2d228a2df4040b8d30243d60036b6449bd9272cd458814a59bc783ca885f454",
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/c4/c42738aa8656abc745c1f5d6645cf0b9943bddb498a7aab0bb53820007345e30"
+        },
+        "engine.js": {
+          "before": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/a0/a0ab66da71796f9115c10aab3167d0f7f72b8b7ed0cc13ed6b56df687fe6711f",
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/e1/e10325cec2f837bd9cecfee61c02c4f17b1b4a44f2689452ed207d3bd1a01888"
+        },
+        "index.html": {
+          "before": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/b5/b537969e184e50ceb6795c44d2e7b36bfea4c26b4fa6023b50b4a9951b3c54a1",
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/ac/aceb8981d3d6815fc46b0749d4058ad5c83488e98b328a97c3756ac5ae6fbcae"
+        }
+      }
+    },
+    "dd97a5f5-b5fe-43fa-bca4-1f1a3b06a4e0": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797541195415,
+      "endedAt": 1797541195720,
+      "files": {
+        "assets/v2/01_galeras_mesina.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/a8/a848ece17aae6b7485e7f2327703f6aacf3947bfe2c5ebf84bca63495b835be6"
+        },
+        "assets/v2/02_bubones_clinica.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/1c/1c072e1161deb27e047c0d7f5ad5ca9c9855058666d689ec4f5e912a21dd3942"
+        },
+        "assets/v2/03_florencia_medieval.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/b5/b57ab9bcce443859bfa2cf623b464480669ed64f762034123f3d8fa908c110db"
+        },
+        "assets/v2/04_decameron_manuscrito.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/17/17d9e093ebde942b6ba8296d5ac7f41fece71678571a74e6dabeeb631adbea39"
+        },
+        "assets/v2/05_entierro_masivo.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/f9/f9351f19f90ae35320a79ccfd0bf3579289c6eaf72df2887517a89688dd73076"
+        },
+        "assets/v2/06_palacio_avinon.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/2b/2ba19a53aad41ae3f0d52a12a1d3345c002fd6e1dc3f33ce4e2995117511877f"
+        },
+        "assets/v2/07_paris_medieval.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/e4/e4aa198223939b80ad0aa77792b24136d7ce2420dbeb3804539230109b84d8ce"
+        },
+        "assets/v2/08_londres_medieval.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/a0/a02f11357c7d501493558b653e565a609c27ec36a073e5c71e12e8703d82c62e"
+        },
+        "assets/v2/09_barco_norte.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/cf/cf6f9adf61ea3bd715dc4c78004607df00e337e4119bddd5bba6d3176265d5cf"
+        },
+        "assets/v2/10_danza_macabra.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/d6/d6c8d32653cbed567db15580e8fd4a4600fe9130fc65316a7fd040449b02bbcc"
+        },
+        "assets/v2/11_carta_portulana.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/11/11fa5c7c62c0d7cb5560553aab34d6796951376b866604c7ed29fd2ac85a2b35"
+        },
+        "cuts.js": {
+          "before": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/c4/c42738aa8656abc745c1f5d6645cf0b9943bddb498a7aab0bb53820007345e30",
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/d8/d8c791bf15d8bf53f1a6d1fbc23c8bc9cebcb5a2ff9e1b371eea922190e46558"
+        },
+        "engine.js": {
+          "before": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/e1/e10325cec2f837bd9cecfee61c02c4f17b1b4a44f2689452ed207d3bd1a01888",
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/76/7680e0d37ac3b34e0cfbb2b41be5114886ca9aa7006b4c61fa7eb12271d9d985"
+        },
+        "index.html": {
+          "before": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/ac/aceb8981d3d6815fc46b0749d4058ad5c83488e98b328a97c3756ac5ae6fbcae",
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/64/649173eb91a447db9c4852dc4d378aaf2698ad75966f766cf433d5038acd6c57"
+        },
+        "libs/countries-50m.json": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/04/04342cdc1e3016bcd7db1630de95684d67b79fe3c8c460321e87aef469502394"
+        },
+        "libs/world-data-50m.js": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/c4/c4ea87c930df83e98d08f7d9c0ed571b7cf3056ad48a13839854c4ec6311f833"
+        }
+      }
+    },
+    "8ec3d1d7-460a-422b-b66e-156ed2e38e1d": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797609829898,
+      "endedAt": 1797609830578,
+      "files": {
+        "assets/acto2.m4a": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/9f/9faa842b30c673b3cc20fd5edb0f0974829f6c3f6774089238cee6304a3181fa"
+        },
+        "assets/audio.mp3": {
+          "before": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/4c/4c4f9f6e2ce36f4341ac263b1757ee0db5b311ef14fee78e9ea033e8e52279a4",
+          "after": null
+        },
+        "assets/clean/01_galeras_mesina.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/6d/6d903b2f88a453d5a32afb10c86b303d07c3dd0ea8af1e32ae01241560dad6dd"
+        },
+        "assets/clean/02_bubones_clinica.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/3d/3d1ec393312661b0d6d19b192a7ce99b1fe02d9e3d941f9c47bcb8c83955b7fa"
+        },
+        "assets/clean/03_florencia_medieval.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/1d/1d61987686bff686b68f6a9b35f9226f8a8f211bbf2fb6e67275814dae08c12b"
+        },
+        "assets/clean/04_decameron_manuscrito.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/17/17d9e093ebde942b6ba8296d5ac7f41fece71678571a74e6dabeeb631adbea39"
+        },
+        "assets/clean/05_entierro_masivo.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/f9/f9351f19f90ae35320a79ccfd0bf3579289c6eaf72df2887517a89688dd73076"
+        },
+        "assets/clean/06_palacio_avinon.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/2b/2ba19a53aad41ae3f0d52a12a1d3345c002fd6e1dc3f33ce4e2995117511877f"
+        },
+        "assets/clean/07_paris_medieval.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/e4/e4aa198223939b80ad0aa77792b24136d7ce2420dbeb3804539230109b84d8ce"
+        },
+        "assets/clean/08_londres_medieval.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/e8/e8fe41303bb7594282d80b4d76bb03951d01f443d4386b300199f7c7205b1a71"
+        },
+        "assets/clean/09_barco_norte.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/23/23afab916b318c7940ae295d6c89c3c99b4e5e8b9b93d04d63dfd99ceb57bd5c"
+        },
+        "assets/clean/10_danza_macabra.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/c5/c5b719b3cecf5c1412fe4e4eab3b655ba78d7ef53594d67379f7a5fd1209161b"
+        },
+        "assets/clean/11_carta_portulana.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/11/11fa5c7c62c0d7cb5560553aab34d6796951376b866604c7ed29fd2ac85a2b35"
+        },
+        "assets/clean/a2_mourn.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/54/548074f36b559d01cffe693e202938001b25b739a2c944bc5daa35bcc36b4f2d"
+        },
+        "assets/clean/a2_nobles.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/30/30c17c7808774411a29aa3afbde4890b3641f3528f335da50a6565e1f0562af3"
+        },
+        "assets/master_a2_v1.wav": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/4e/4e762540b01ff4d146e818b8f6ac1b7f232fbd7161706c44249bf4d9e7fc9acd"
+        },
+        "assets/v2/09_barco_norte.jpg": {
+          "before": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/cf/cf6f9adf61ea3bd715dc4c78004607df00e337e4119bddd5bba6d3176265d5cf",
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/c8/c8791a28a06da80d2a812217e32c65a0e1453276cb1a59138666e7f10886981e"
+        },
+        "assets/vo_clean_a2.wav": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/5a/5ac33e42c65ca7805a38da7a967c4ee376063d127c4ef3534242c7d63ba3b2a6"
+        },
+        "assets/words_clean_a2.json": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/4b/4bec76e20cab410284b0bfb1fadd8ae15ff2d5c94e7dc340d1432c203a5e86a3"
+        },
+        "assets/words_raw_a2.json": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/2f/2f5d6710822bb55b50aa30b8a0b9903539a0bc14effbd44a6c669e5297b8ba33"
+        },
+        "cuts.js": {
+          "before": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/d8/d8c791bf15d8bf53f1a6d1fbc23c8bc9cebcb5a2ff9e1b371eea922190e46558",
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/22/22bd95b251b5ed48149655d5c36372a59d2dd81f9bc5c3cad88122c792355071"
+        },
+        "engine.js": {
+          "before": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/76/7680e0d37ac3b34e0cfbb2b41be5114886ca9aa7006b4c61fa7eb12271d9d985",
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/b6/b691f0660bb352a145469348e9a21de9d676dbd3707c2e0b8c844a1cfca91fc1"
+        },
+        "index.html": {
+          "before": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/64/649173eb91a447db9c4852dc4d378aaf2698ad75966f766cf433d5038acd6c57",
+          "after": "/home/codespace/.cache/hyperframes/history/3fd0fd82-9c2d-44b9-ade5-e0bffd12611a/blobs/18/180bffaef804d7bc54ed725f3d59ac5c7eb661eee391430f7a8a630ddc5c6adc"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "89eea7f2-5925-4d95-a2da-9eed728a153a",
+      "completedAt": 1797616868085,
+      "output": "/tmp/acto2_raw_v1.mp4",
+      "status": "completed",
+      "revision": "8ec3d1d7-460a-422b-b66e-156ed2e38e1d"
+    },
+    "retainedRevisions": [
+      "8ec3d1d7-460a-422b-b66e-156ed2e38e1d",
+      "dd97a5f5-b5fe-43fa-bca4-1f1a3b06a4e0"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

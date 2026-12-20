@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Intro v8 - Editorial Natural</title>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="libs/d3.min.js"></script>
+<script src="libs/topojson-client.min.js"></script>
+<script src="libs/rough.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body, #root { width: 1920px; height: 1080px; overflow: hidden; background: #14120F; color: #F2ECE1; font-family: 'DM Sans', sans-serif; position: relative; }
+  .scene { position: absolute; inset: 0; opacity: 0; overflow: hidden; will-change: transform, opacity; }
+  .parchment-dark { background: radial-gradient(circle at 50% 45%, #241F18 0%, #120F0C 100%); }
+  .parchment-light { background: radial-gradient(circle at 50% 46%, #EFE8D8 0%, #D9CEB8 100%); color: #1C1915; }
+  .paper-lines { background-image: repeating-linear-gradient(to bottom, transparent 0px, transparent 62px, rgba(28,25,21,0.11) 63px, rgba(28,25,21,0.11) 64px); }
+  .full-img { position: absolute; inset: -6%; width: 112%; height: 112%; object-fit: cover; filter: sepia(0.36) contrast(1.16) brightness(0.75); will-change: transform; }
+  .scrim-bottom { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(16,14,11,0.16) 0%, rgba(16,14,11,0.26) 46%, rgba(10,8,6,0.96) 100%); }
+  .vignette { position: absolute; inset: 0; pointer-events: none; z-index: 80; opacity: 0.85; background: radial-gradient(circle at center, transparent 54%, rgba(8,7,5,0.88) 100%); }
+  .kicker { font-family: 'Courier Prime', monospace; font-size: 21px; font-weight: 700; letter-spacing: 2.5px; color: #E5B95C; text-transform: uppercase; line-height: 1.3; }
+  .serif-xl { font-family: 'Libre Baskerville', serif; font-size: 92px; font-weight: 700; line-height: 1.12; letter-spacing: -0.5px; }
+  .serif-lg { font-family: 'Libre Baskerville', serif; font-size: 62px; font-weight: 700; line-height: 1.16; letter-spacing: -0.3px; }
+  .lower-cap { position: absolute; left: 86px; bottom: 76px; z-index: 30; max-width: 1240px; display: flex; flex-direction: column; gap: 14px; text-shadow: 0 8px 28px rgba(0,0,0,0.95); }
+  .slam-center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 80px; gap: 22px; }
+  .ledger-sheet { width: 1260px; padding: 64px 80px; position: relative; text-align: left; }
+  .ledger-row { display: flex; justify-content: space-between; align-items: baseline; padding: 26px 0; border-bottom: 2px solid rgba(28,25,21,0.2); }
+  .ledger-item { font-family: 'Libre Baskerville', serif; font-size: 50px; font-weight: 700; color: #1C1915; }
+  .ledger-meta { font-family: 'Courier Prime', monospace; font-size: 20px; color: #574E40; letter-spacing: 1.5px; }
+  .pillar-strip { display: flex; align-items: center; gap: 44px; margin-top: 28px; font-family: 'Courier Prime', monospace; font-size: 28px; font-weight: 700; letter-spacing: 3.5px; }
+  .pillar-div { width: 2px; height: 32px; background: #C89B3C; opacity: 0.65; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="root" data-width="1920" data-height="1080" data-fps="30">
+  <div class="scene" id="s1" style="background:#171B1E;">
+    <svg id="map-svg" viewBox="0 0 1920 1080" width="1920" height="1080"><g id="map-cam"></g></svg>
+    <div class="lower-cap" id="cap1">
+      <div class="kicker">OCTUBRE 1347 · RUTA MAR NEGRO → SICILIA</div>
+      <div class="serif-lg">12 galeras genovesas atracan en Mesina</div>
+    </div>
+  </div>
+
+  <div class="scene parchment-light" id="s2">
+    <div class="slam-center">
+      <div class="ledger-sheet paper-lines">
+        <div style="font-family:'Courier Prime',monospace; font-size:20px; font-weight:700; letter-spacing:2.5px; color:#8B2024; margin-bottom:18px;">REGISTRO DE ADUANA · PUERTO DE MESINA · CARGA DECLARADA</div>
+        <div class="ledger-row" id="lr1"><span class="ledger-item">I. Especias de Oriente</span><span class="ledger-meta">PIMIENTA · CANELA · CLAVO</span></div>
+        <div class="ledger-row" id="lr2"><span class="ledger-item">II. Pieles del Mar Negro</span><span class="ledger-meta">PELETERÍA FINA · CAFFA</span></div>
+        <div class="ledger-row" id="lr3"><span class="ledger-item">III. Seda Cruda</span><span class="ledger-meta">RUTA DE CONSTANTINOPLA</span></div>
+        <svg id="ledger-ink" viewBox="0 0 1260 480" style="position:absolute; inset:0; width:1260px; height:480px; pointer-events:none;"></svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="scene parchment-dark" id="s3">
+    <div class="slam-center">
+      <div class="kicker" style="color:#E5B95C;">INSPECCIÓN DE CUBIERTA · PUERTO DE MESINA</div>
+      <div class="serif-xl" id="s3-t" style="max-width:1400px;">UNA ESCENA QUE DESAFÍA TODA LÓGICA</div>
+      <svg id="ul-s3" viewBox="0 0 980 24" width="980" height="24"></svg>
+    </div>
+  </div>
+
+  <div class="scene" id="s4">
+    <img class="full-img" id="img4" src="assets/intro_img_1.jpg">
+    <div class="scrim-bottom"></div>
+    <div class="lower-cap" id="cap4">
+      <div class="kicker">CRÓNICA DE ABORDAJE · CUBIERTA DE GALERAS</div>
+      <div class="serif-lg">La mayoría de los marineros yacía muerta sobre cubierta</div>
+    </div>
+  </div>
+
+  <div class="scene" id="s5">
+    <div id="zoom-stage" style="position:absolute; inset:0; width:1920px; height:1080px; transform-origin: 24% 34%; will-change: transform;">
+      <img class="full-img" src="assets/intro_img_1.jpg">
+      <svg id="forensic-svg" viewBox="0 0 1920 1080" style="position:absolute; inset:0; width:1920px; height:1080px; z-index:20;"></svg>
+    </div>
+    <div class="scrim-bottom"></div>
+    <div class="lower-cap" id="cap5">
+      <div class="kicker">SÍNTOMAS CLÍNICOS · CUELLO Y AXILAS</div>
+      <div class="serif-lg">Fiebres ardientes y bultos negros del tamaño de un huevo</div>
+    </div>
+  </div>
+
+  <div class="scene parchment-light" id="s6">
+    <div class="slam-center">
+      <div style="font-family:'Courier Prime',monospace; font-size:21px; font-weight:700; letter-spacing:2.5px; color:#574E40;">DECRETO DE CAPITANÍA · OCTUBRE 1347</div>
+      <div class="serif-xl" style="font-size:74px; color:#1C1915; max-width:1380px;">ORDEN DE EXPULSIÓN INMEDIATA DE LAS 12 GALERAS</div>
+      <div style="position:relative; width:880px; height:140px; margin-top:10px;" id="stamp-wrap">
+        <svg id="ink-stamp-svg" viewBox="0 0 880 140" width="880" height="140"></svg>
+        <div style="position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-family:'Courier Prime',monospace; font-size:40px; font-weight:700; letter-spacing:3.5px; color:#9E1C20; transform:rotate(-3deg);">PERO YA ERA DEMASIADO TARDE</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scene parchment-dark" id="s7">
+    <div class="slam-center" style="justify-content:flex-start; padding-top:110px; gap:14px;">
+      <div class="kicker">DESEMBARCO EN CUESTIÓN DE DÍAS · YERSINIA PESTIS</div>
+      <div class="serif-lg" style="font-size:52px;">De las bodegas a los muelles de Mesina</div>
+      <svg id="harbor-svg" viewBox="0 0 1600 580" width="1600" height="580" style="margin-top:8px;"></svg>
+    </div>
+  </div>
+
+  <div class="scene parchment-dark" id="s8">
+    <div class="slam-center" style="justify-content:flex-start; padding-top:125px;">
+      <div class="kicker">IMPACTO DEMOGRÁFICO · EN MENOS DE 5 AÑOS</div>
+      <div style="font-family:'Libre Baskerville',serif; font-size:112px; font-weight:700; color:#B8292F; line-height:1;" id="pct-num">0% DE EUROPA</div>
+      <svg id="chart-svg" viewBox="0 0 1300 420" width="1300" height="420" style="margin-top:16px;"></svg>
+    </div>
+  </div>
+
+  <div class="scene" id="s9" style="background:#110E0B;">
+    <img id="s9-bg" src="assets/intro_img_2.jpg" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0.24; filter:sepia(0.45) contrast(1.25) brightness(0.65);">
+    <div class="slam-center">
+      <div class="kicker">EUROPA · 1347 – 1353 · REDIBUJANDO EL MUNDO OCCIDENTAL</div>
+      <div style="position:relative; padding:12px 46px;">
+        <div id="title-brush" style="position:absolute; inset:0; background:#9E1C20; opacity:0.88; transform-origin:left center; z-index:1;"></div>
+        <div class="serif-xl" style="position:relative; z-index:2; font-size:112px; letter-spacing:2px;">LA PESTE NEGRA</div>
+      </div>
+      <div class="pillar-strip">
+        <span id="p1" style="color:#F2ECE1;">ECONOMÍA</span>
+        <span class="pillar-div"></span>
+        <span id="p2" style="color:#F2ECE1;">MEDICINA</span>
+        <span class="pillar-div"></span>
+        <span id="p3" style="color:#E5B95C;">PODER OCCIDENTAL</span>
+      </div>
+    </div>
+  </div>
+  <div class="vignette" id="vig"></div>
+</div>
+<script>
+const TOTAL_DUR = 54.78;
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+window.__timelines["root"] = tl;
+
+const lInk = document.getElementById('ledger-ink');
+const rL = rough.svg(lInk);
+const ink1 = rL.line(80, 204, 650, 204, { stroke: '#9E1C20', strokeWidth: 4, roughness: 2.0, seed: 11 });
+const ink2 = rL.line(80, 314, 690, 314, { stroke: '#9E1C20', strokeWidth: 4, roughness: 2.0, seed: 12 });
+const ink3 = rL.line(80, 424, 480, 424, { stroke: '#9E1C20', strokeWidth: 4, roughness: 2.0, seed: 13 });
+lInk.appendChild(ink1); lInk.appendChild(ink2); lInk.appendChild(ink3);
+
+const ul3 = rough.svg(document.getElementById('ul-s3')).line(10, 12, 970, 12, { stroke: '#B8292F', strokeWidth: 5.5, roughness: 2.0, seed: 15 });
+document.getElementById('ul-s3').appendChild(ul3);
+
+const stSvg = document.getElementById('ink-stamp-svg');
+const rSt = rough.svg(stSvg);
+stSvg.appendChild(rSt.rectangle(24, 16, 832, 108, { stroke: '#9E1C20', strokeWidth: 5, roughness: 2.6, seed: 61 }));
+stSvg.appendChild(rSt.rectangle(34, 24, 812, 92, { stroke: '#9E1C20', strokeWidth: 2, roughness: 2.4, seed: 62 }));
+
+const fSvg = d3.select('#forensic-svg');
+const bubonCirc = rough.svg(document.getElementById('forensic-svg')).circle(445, 360, 118, { stroke: '#B8292F', strokeWidth: 4.5, roughness: 2.1, seed: 21 });
+document.getElementById('forensic-svg').appendChild(bubonCirc);
+fSvg.append('line').attr('x1', 504).attr('y1', 360).attr('x2', 710).attr('y2', 310).attr('stroke', '#E5B95C').attr('stroke-width', 3.5).attr('stroke-dasharray', '10 6');
+fSvg.append('rect').attr('x', 718).attr('y', 284).attr('width', 440).attr('height', 42).attr('rx', 4).attr('fill', 'rgba(14,12,10,0.86)');
+fSvg.append('text').attr('x', 734).attr('y', 312).attr('fill', '#E5B95C').attr('font-family', 'Courier Prime').attr('font-size', '20px').attr('font-weight', '700').text('BUBONES LINFÁTICOS (AXILA)');
+
+const hSvg = d3.select('#harbor-svg');
+const sketchPaths = [];
+function addSketchPath(d, stroke, sw, stage) {
+  const p = hSvg.append('path').attr('d', d).attr('fill', 'none').attr('stroke', stroke).attr('stroke-width', sw).attr('stroke-linecap', 'round').attr('stroke-linejoin', 'round');
+  const len = p.node().getTotalLength();
+  p.attr('stroke-dasharray', len).attr('stroke-dashoffset', len);
+  sketchPaths.push({ node: p.node(), stage });
+  return p;
+}
+
+addSketchPath('M 60 432 Q 150 420 240 432 T 420 432 T 600 432 T 780 432 T 860 432', '#6E6456', 2.8, 0);
+addSketchPath('M 90 452 Q 190 442 290 452 T 490 452 T 690 452 T 850 452', '#524A3F', 2.2, 0);
+addSketchPath('M 845 432 L 845 318 L 1510 318 L 1510 432', '#A89B86', 3.4, 0);
+addSketchPath('M 910 432 L 910 375 A 55 52 0 0 1 1020 375 L 1020 432', '#8E7D63', 3.0, 0);
+addSketchPath('M 1090 432 L 1090 375 A 55 52 0 0 1 1200 375 L 1200 432', '#8E7D63', 3.0, 0);
+addSketchPath('M 845 344 L 1510 344', '#6E6456', 1.8, 0);
+
+addSketchPath('M 115 235 L 225 245 L 235 282 L 555 282 L 665 242 C 630 335 585 398 525 432 L 195 432 C 155 392 128 320 115 235 Z', '#D6B16A', 3.8, 1);
+addSketchPath('M 128 298 Q 390 318 632 288', '#B8934C', 2.4, 1);
+addSketchPath('M 142 336 Q 390 356 602 328', '#B8934C', 2.2, 1);
+addSketchPath('M 115 235 L 115 205 L 215 215 L 215 245', '#D6B16A', 3.0, 1);
+addSketchPath('M 135 205 L 135 162 L 185 170 L 135 182', '#B8292F', 2.8, 1);
+addSketchPath('M 392 282 L 392 88', '#E6DEC8', 4.0, 1);
+addSketchPath('M 368 134 L 416 134 L 410 150 L 374 150 Z', '#D6B16A', 2.8, 1);
+addSketchPath('M 235 232 L 558 76', '#E6DEC8', 3.6, 1);
+addSketchPath('M 255 224 Q 315 248 375 185 Q 445 198 538 88', '#A89B86', 2.4, 1);
+addSketchPath('M 392 138 L 265 282 M 392 138 L 515 282', '#8E7D63', 2.0, 1);
+[245, 290, 335, 380, 425, 470, 515].forEach(rx => { addSketchPath(`M ${rx} 322 L ${rx - 42} 458`, '#C89B3C', 2.6, 1); });
+
+addSketchPath('M 875 318 L 875 284 A 12 10 0 0 1 899 284 L 899 318', '#E6DEC8', 3.2, 2);
+addSketchPath('M 955 318 L 955 286 A 12 10 0 0 1 979 286 L 979 318', '#E6DEC8', 3.2, 2);
+addSketchPath('M 1220 318 L 1220 185 L 1365 128 L 1505 185 L 1505 318', '#D6B16A', 3.6, 2);
+addSketchPath('M 1205 192 L 1365 128 L 1520 192', '#B8292F', 3.8, 2);
+addSketchPath('M 1320 318 L 1320 238 A 42 40 0 0 1 1404 238 L 1404 318', '#B8292F', 3.2, 2);
+addSketchPath('M 1055 318 Q 1055 282 1095 282 Q 1135 282 1135 318 M 1115 318 Q 1115 276 1158 276 Q 1198 276 1198 318', '#C89B3C', 2.8, 2);
+addSketchPath('M 648 262 Q 765 322 885 292', '#E6DEC8', 3.4, 3);
+addSketchPath('M 632 276 Q 795 344 965 294', '#A89B86', 2.6, 3);
+
+const ratRoute = hSvg.append('path').attr('d', 'M 648 262 Q 765 322 885 292 L 1120 296 Q 1240 288 1362 278').attr('fill', 'none').attr('stroke', '#B8292F').attr('stroke-width', 3.8).attr('stroke-dasharray', '10 8');
+const rRouteLen = ratRoute.node().getTotalLength();
+ratRoute.attr('stroke-dashoffset', rRouteLen);
+const ratDots = [0, 1, 2].map(() => hSvg.append('circle').attr('r', 7.5).attr('fill', '#FF3B42').attr('opacity', 0));
+
+hSvg.append('line').attr('x1', 790).attr('y1', 316).attr('x2', 790).attr('y2', 485).attr('stroke', '#8E7D63').attr('stroke-width', 1.8).attr('stroke-dasharray', '4 4');
+hSvg.append('text').attr('x', 360).attr('y', 518).attr('text-anchor', 'middle').attr('fill', '#D6B16A').attr('font-family', 'Courier Prime').attr('font-size', '20px').attr('font-weight', '700').text('01 · BODEGAS DE LA GALERA');
+hSvg.append('text').attr('x', 790).attr('y', 518).attr('text-anchor', 'middle').attr('fill', '#F2ECE1').attr('font-family', 'Courier Prime').attr('font-size', '20px').attr('font-weight', '700').text('02 · CABOS DE AMARRE');
+hSvg.append('text').attr('x', 1320).attr('y', 518).attr('text-anchor', 'middle').attr('fill', '#B8292F').attr('font-family', 'Courier Prime').attr('font-size', '20px').attr('font-weight', '700').text('03 · MUELLES Y GRANEROS');
+
+const cSvg = d3.select('#chart-svg');
+cSvg.append('line').attr('x1', 140).attr('y1', 350).attr('x2', 1160).attr('y2', 350).attr('stroke', '#4A433B').attr('stroke-width', 2);
+const areaP = cSvg.append('path').attr('d', 'M 200 350 L 200 65 L 650 145 L 1100 215 L 1100 350 Z').attr('fill', 'rgba(184,41,47,0.32)');
+const lineP = cSvg.append('path').attr('d', 'M 200 65 L 650 145 L 1100 215').attr('fill', 'none').attr('stroke', '#B8292F').attr('stroke-width', 7);
+const lpLen = lineP.node().getTotalLength();
+lineP.attr('stroke-dasharray', lpLen).attr('stroke-dashoffset', lpLen);
+[['AÑO 1 · 100%', 200, 42, '#F2ECE1'], ['AÑO 3 · PICO', 650, 122, '#C89B3C'], ['AÑO 5 · ~50% BORRADO', 1100, 192, '#B8292F']].forEach(p => {
+  cSvg.append('circle').attr('cx', p[1]).attr('cy', p[2] + 23).attr('r', 9).attr('fill', p[3]);
+  cSvg.append('text').attr('x', p[1]).attr('y', p[2]).attr('text-anchor', 'middle').attr('fill', p[3]).attr('font-family', 'Courier Prime').attr('font-size', '21px').attr('font-weight', '700').text(p[0]);
+});
+tl.set('#s1', { opacity: 1 }, 0).set('#vig', { opacity: 0.85 }, 0).from('#cap1', { y: 30, opacity: 0, duration: 0.5 }, 0.3).to('#s1', { opacity: 0, duration: 0.25 }, 7.3);
+
+tl.set('#vig', { opacity: 0.26 }, 7.5).set('#s2', { opacity: 1 }, 7.5)
+  .from('#lr1', { x: -30, opacity: 0, duration: 0.4 }, 8.5).fromTo(ink1, { scaleX: 0, transformOrigin: '80px 204px' }, { scaleX: 1, duration: 0.45, ease: 'power2.out' }, 8.85)
+  .from('#lr2', { x: -30, opacity: 0, duration: 0.4 }, 9.4).fromTo(ink2, { scaleX: 0, transformOrigin: '80px 314px' }, { scaleX: 1, duration: 0.45, ease: 'power2.out' }, 9.75)
+  .from('#lr3', { x: -30, opacity: 0, duration: 0.4 }, 10.3).fromTo(ink3, { scaleX: 0, transformOrigin: '80px 424px' }, { scaleX: 1, duration: 0.45, ease: 'power2.out' }, 10.65)
+  .to('#s2', { opacity: 0, duration: 0.25 }, 13.6);
+
+tl.set('#vig', { opacity: 0.85 }, 13.8).set('#s3', { opacity: 1 }, 13.8).from('#s3-t', { scale: 0.94, opacity: 0, duration: 0.45, ease: 'power3.out' }, 14.0).from(ul3, { opacity: 0, duration: 0.4 }, 14.6).to('#s3', { opacity: 0, duration: 0.25 }, 17.3);
+
+tl.set('#s4', { opacity: 1 }, 17.5).fromTo('#img4', { scale: 1.0, x: 0 }, { scale: 1.14, x: -36, duration: 4.7, ease: 'none' }, 17.5).from('#cap4', { y: 28, opacity: 0, duration: 0.4 }, 17.7).to('#s4', { opacity: 0, duration: 0.25 }, 22.0);
+
+tl.set('#s5', { opacity: 1 }, 22.2).fromTo('#zoom-stage', { scale: 1.22 }, { scale: 1.62, duration: 6.3, ease: 'power1.inOut' }, 22.2).from('#forensic-svg', { opacity: 0, duration: 0.45 }, 23.6).from('#cap5', { y: 28, opacity: 0, duration: 0.4 }, 22.5).to('#s5', { opacity: 0, duration: 0.25 }, 28.3);
+
+tl.set('#vig', { opacity: 0.26 }, 28.5).set('#s6', { opacity: 1 }, 28.5).fromTo('#stamp-wrap', { scale: 2.0, opacity: 0 }, { scale: 1.0, opacity: 1, duration: 0.38, ease: 'power4.out' }, 31.0).to('#s6', { opacity: 0, duration: 0.25 }, 33.3);
+
+tl.set('#vig', { opacity: 0.85 }, 33.5).set('#s7', { opacity: 1 }, 33.5);
+sketchPaths.forEach((sp, i) => { tl.to(sp.node, { strokeDashoffset: 0, duration: 0.95, ease: 'power2.inOut' }, 33.6 + sp.stage * 0.72 + (i % 5) * 0.06); });
+tl.to(ratRoute.node(), { strokeDashoffset: 0, duration: 2.4, ease: 'power1.inOut' }, 36.6);
+ratDots.forEach((dot, idx) => {
+  const proxy = { t: 0 }; const sTime = 36.6 + idx * 0.55;
+  tl.set(dot.node(), { opacity: 1 }, sTime).to(proxy, { t: 1, duration: 2.4, ease: 'power1.inOut', onUpdate: () => { const pt = ratRoute.node().getPointAtLength(proxy.t * rRouteLen); dot.attr('cx', pt.x).attr('cy', pt.y); } }, sTime);
+});
+tl.to('#s7', { opacity: 0, duration: 0.25 }, 40.6);
+
+tl.set('#s8', { opacity: 1 }, 40.8).to({ v: 0 }, { v: 50, duration: 2.4, ease: 'expo.out', onUpdate: function() { document.getElementById('pct-num').textContent = '-' + Math.round(this.targets()[0].v) + '% DE EUROPA'; } }, 41.2)
+  .to(lineP.node(), { strokeDashoffset: 0, duration: 3.0, ease: 'power2.inOut' }, 41.5).from(areaP.node(), { opacity: 0, duration: 1.2 }, 43.0).fromTo('#chart-svg', { scale: 1.0 }, { scale: 1.05, duration: 7.0, ease: 'none' }, 40.8).to('#s8', { opacity: 0, duration: 0.25 }, 47.8);
+
+tl.set('#s9', { opacity: 1 }, 48.0).fromTo('#s9-bg', { scale: 1.0 }, { scale: 1.08, duration: 6.78, ease: 'none' }, 48.0).from('#title-brush', { scaleX: 0, duration: 0.55, ease: 'power4.out' }, 48.3)
+  .from('#p1', { y: 18, opacity: 0, duration: 0.35 }, 49.2).from('#p2', { y: 18, opacity: 0, duration: 0.35 }, 50.3).from('#p3', { y: 18, opacity: 0, duration: 0.35 }, 51.4).to('#root', { opacity: 1, duration: 0.05 }, TOTAL_DUR);
+
+fetch('libs/countries-110m.json').then(r => r.json()).then(world => {
+  const cam = d3.select('#map-cam'); const rsMap = rough.svg(document.getElementById('map-svg'));
+  const proj = d3.geoMercator().center([25.5, 40.5]).scale(2200).translate([960, 520]);
+  cam.append('g').selectAll('path').data(topojson.feature(world, world.objects.countries).features).enter().append('path').attr('d', d3.geoPath().projection(proj)).attr('fill', '#C7B89E').attr('fill-opacity', 0.18).attr('stroke', '#8E7D63').attr('stroke-width', 1.4);
+  const pts = [[35.38, 45.03], [28.97, 41.01], [23.5, 36.2], [15.55, 38.19]];
+  const route = cam.append('path').attr('d', d3.line().x(d => proj(d)[0]).y(d => proj(d)[1]).curve(d3.curveCatmullRom)(pts)).attr('fill', 'none').attr('stroke', '#B8292F').attr('stroke-width', 6.5).attr('stroke-linecap', 'round');
+  const rLen = route.node().getTotalLength(); route.attr('stroke-dasharray', rLen).attr('stroke-dashoffset', rLen);
+  const cities = [{ id: 'caffa', name: 'CAFFA (1346)', c: [35.38, 45.03], dx: 18, dy: -10 }, { id: 'const', name: 'CONSTANTINOPLA', c: [28.97, 41.01], dx: 18, dy: 24 }, { id: 'messina', name: 'MESINA (OCT 1347)', c: [15.55, 38.19], dx: -235, dy: -22 }];
+  const circles = {};
+  cities.forEach((ct, idx) => {
+    const [x, y] = proj(ct.c);
+    cam.append('circle').attr('cx', x).attr('cy', y).attr('r', 8).attr('fill', '#C89B3C');
+    cam.append('text').attr('x', x + ct.dx).attr('y', y + ct.dy).attr('fill', '#F2ECE1').attr('font-family', 'Courier Prime').attr('font-size', '20px').attr('font-weight', '700').text(ct.name);
+    const rcEl = rsMap.circle(x, y, 56, { stroke: ct.id === 'messina' ? '#B8292F' : '#C89B3C', strokeWidth: 3.5, roughness: 2.0, seed: 50 + idx });
+    cam.node().appendChild(rcEl); circles[ct.id] = rcEl;
+  });
+  const [mx, my] = proj([15.55, 38.19]); const camState = { k: 1 };
+  tl.to(route.node(), { strokeDashoffset: 0, duration: 4.2, ease: 'power2.inOut' }, 0.2).from(circles.caffa, { opacity: 0, duration: 0.3 }, 0.3).from(circles.const, { opacity: 0, duration: 0.3 }, 2.1).from(circles.messina, { opacity: 0, duration: 0.3 }, 4.2)
+    .to(camState, { k: 1.75, duration: 2.8, ease: 'power2.inOut', onUpdate: () => { cam.attr('transform', `translate(${960 - mx * camState.k},${460 - my * camState.k}) scale(${camState.k})`); } }, 4.4);
+});
+</script>
+</body>
+</html>
+<body>
+<div id="root" data-composition-id="root" data-width="1920" data-height="1080" data-fps="30">
+  <div class="scene" id="s1" style="background:#171B1E;">
+    <svg id="map-svg" viewBox="0 0 1920 1080" width="1920" height="1080"><g id="map-cam"></g></svg>
+    <div class="lower-cap" id="cap1">
+      <div class="kicker">OCTUBRE 1347 · RUTA MAR NEGRO → SICILIA</div>
+      <div class="serif-lg">12 galeras genovesas atracan en Mesina</div>
+    </div>
+  </div>
+
+  <div class="scene parchment-light" id="s2">
+    <div class="slam-center">
+      <div class="ledger-sheet paper-lines">
+        <div style="font-family:'Courier Prime',monospace; font-size:20px; font-weight:700; letter-spacing:2.5px; color:#8B2024; margin-bottom:18px;">REGISTRO DE ADUANA · PUERTO DE MESINA · CARGA DECLARADA</div>
+        <div class="ledger-row" id="lr1"><span class="ledger-item">I. Especias de Oriente</span><span class="ledger-meta">PIMIENTA · CANELA · CLAVO</span></div>
+        <div class="ledger-row" id="lr2"><span class="ledger-item">II. Pieles del Mar Negro</span><span class="ledger-meta">PELETERÍA FINA · CAFFA</span></div>
+        <div class="ledger-row" id="lr3"><span class="ledger-item">III. Seda Cruda</span><span class="ledger-meta">RUTA DE CONSTANTINOPLA</span></div>
+        <svg id="ledger-ink" viewBox="0 0 1260 480" style="position:absolute; inset:0; width:1260px; height:480px; pointer-events:none;"></svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="scene parchment-dark" id="s3">
+    <div class="slam-center">
+      <div class="kicker" style="color:#E5B95C;">INSPECCIÓN DE CUBIERTA · PUERTO DE MESINA</div>
+      <div class="serif-xl" id="s3-t" style="max-width:1400px;">UNA ESCENA QUE DESAFÍA TODA LÓGICA</div>
+      <svg id="ul-s3" viewBox="0 0 980 24" width="980" height="24"></svg>
+    </div>
+  </div>
+
+  <div class="scene" id="s4">
+    <img class="full-img" id="img4" src="assets/intro_img_1.jpg">
+    <div class="scrim-bottom"></div>
+    <div class="lower-cap" id="cap4">
+      <div class="kicker">CRÓNICA DE ABORDAJE · CUBIERTA DE GALERAS</div>
+      <div class="serif-lg">La mayoría de los marineros yacía muerta sobre cubierta</div>
+    </div>
+  </div>
+
+  <div class="scene" id="s5">
+    <div id="zoom-stage" style="position:absolute; inset:0; width:1920px; height:1080px; transform-origin: 24% 34%; will-change: transform;">
+      <img class="full-img" src="assets/intro_img_1.jpg">
+      <svg id="forensic-svg" viewBox="0 0 1920 1080" style="position:absolute; inset:0; width:1920px; height:1080px; z-index:20;"></svg>
+    </div>
+    <div class="scrim-bottom"></div>
+    <div class="lower-cap" id="cap5">
+      <div class="kicker">SÍNTOMAS CLÍNICOS · CUELLO Y AXILAS</div>
+      <div class="serif-lg">Fiebres ardientes y bultos negros del tamaño de un huevo</div>
+    </div>
+  </div>
+
+  <div class="scene parchment-light" id="s6">
+    <div class="slam-center">
+      <div style="font-family:'Courier Prime',monospace; font-size:21px; font-weight:700; letter-spacing:2.5px; color:#574E40;">DECRETO DE CAPITANÍA · OCTUBRE 1347</div>
+      <div class="serif-xl" style="font-size:74px; color:#1C1915; max-width:1380px;">ORDEN DE EXPULSIÓN INMEDIATA DE LAS 12 GALERAS</div>
+      <div style="position:relative; width:880px; height:140px; margin-top:10px;" id="stamp-wrap">
+        <svg id="ink-stamp-svg" viewBox="0 0 880 140" width="880" height="140"></svg>
+        <div style="position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-family:'Courier Prime',monospace; font-size:40px; font-weight:700; letter-spacing:3.5px; color:#9E1C20; transform:rotate(-3deg);">PERO YA ERA DEMASIADO TARDE</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scene parchment-dark" id="s7">
+    <div class="slam-center" style="justify-content:flex-start; padding-top:110px; gap:14px;">
+      <div class="kicker">DESEMBARCO EN CUESTIÓN DE DÍAS · YERSINIA PESTIS</div>
+      <div class="serif-lg" style="font-size:52px;">De las bodegas a los muelles de Mesina</div>
+      <svg id="harbor-svg" viewBox="0 0 1600 580" width="1600" height="580" style="margin-top:8px;"></svg>
+    </div>
+  </div>
+
+  <div class="scene parchment-dark" id="s8">
+    <div class="slam-center" style="justify-content:flex-start; padding-top:125px;">
+      <div class="kicker">IMPACTO DEMOGRÁFICO · EN MENOS DE 5 AÑOS</div>
+      <div style="font-family:'Libre Baskerville',serif; font-size:112px; font-weight:700; color:#B8292F; line-height:1;" id="pct-num">0% DE EUROPA</div>
+      <svg id="chart-svg" viewBox="0 0 1300 420" width="1300" height="420" style="margin-top:16px;"></svg>
+    </div>
+  </div>
+
+  <div class="scene" id="s9" style="background:#110E0B;">
+    <img id="s9-bg" src="assets/intro_img_2.jpg" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0.24; filter:sepia(0.45) contrast(1.25) brightness(0.65);">
+    <div class="slam-center">
+      <div class="kicker">EUROPA · 1347 – 1353 · REDIBUJANDO EL MUNDO OCCIDENTAL</div>
+      <div style="position:relative; padding:12px 46px;">
+        <div id="title-brush" style="position:absolute; inset:0; background:#9E1C20; opacity:0.88; transform-origin:left center; z-index:1;"></div>
+        <div class="serif-xl" style="position:relative; z-index:2; font-size:112px; letter-spacing:2px;">LA PESTE NEGRA</div>
+      </div>
+      <div class="pillar-strip">
+        <span id="p1" style="color:#F2ECE1;">ECONOMÍA</span>
+        <span class="pillar-div"></span>
+        <span id="p2" style="color:#F2ECE1;">MEDICINA</span>
+        <span class="pillar-div"></span>
+        <span id="p3" style="color:#E5B95C;">PODER OCCIDENTAL</span>
+      </div>
+    </div>
+  </div>
+  <div class="vignette" id="vig"></div>
+</div>
+<script>
+const TOTAL_DUR = 54.78;
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+window.__timelines["root"] = tl;
+
+const lInk = document.getElementById('ledger-ink');
+const rL = rough.svg(lInk);
+const ink1 = rL.line(80, 204, 650, 204, { stroke: '#9E1C20', strokeWidth: 4, roughness: 2.0, seed: 11 });
+const ink2 = rL.line(80, 314, 690, 314, { stroke: '#9E1C20', strokeWidth: 4, roughness: 2.0, seed: 12 });
+const ink3 = rL.line(80, 424, 480, 424, { stroke: '#9E1C20', strokeWidth: 4, roughness: 2.0, seed: 13 });
+lInk.appendChild(ink1); lInk.appendChild(ink2); lInk.appendChild(ink3);
+
+const ul3 = rough.svg(document.getElementById('ul-s3')).line(10, 12, 970, 12, { stroke: '#B8292F', strokeWidth: 5.5, roughness: 2.0, seed: 15 });
+document.getElementById('ul-s3').appendChild(ul3);
+
+const stSvg = document.getElementById('ink-stamp-svg');
+const rSt = rough.svg(stSvg);
+stSvg.appendChild(rSt.rectangle(24, 16, 832, 108, { stroke: '#9E1C20', strokeWidth: 5, roughness: 2.6, seed: 61 }));
+stSvg.appendChild(rSt.rectangle(34, 24, 812, 92, { stroke: '#9E1C20', strokeWidth: 2, roughness: 2.4, seed: 62 }));
+
+const fSvg = d3.select('#forensic-svg');
+const bubonCirc = rough.svg(document.getElementById('forensic-svg')).circle(445, 360, 118, { stroke: '#B8292F', strokeWidth: 4.5, roughness: 2.1, seed: 21 });
+document.getElementById('forensic-svg').appendChild(bubonCirc);
+fSvg.append('line').attr('x1', 504).attr('y1', 360).attr('x2', 710).attr('y2', 310).attr('stroke', '#E5B95C').attr('stroke-width', 3.5).attr('stroke-dasharray', '10 6');
+fSvg.append('rect').attr('x', 718).attr('y', 284).attr('width', 440).attr('height', 42).attr('rx', 4).attr('fill', 'rgba(14,12,10,0.86)');
+fSvg.append('text').attr('x', 734).attr('y', 312).attr('fill', '#E5B95C').attr('font-family', 'Courier Prime').attr('font-size', '20px').attr('font-weight', '700').text('BUBONES LINFÁTICOS (AXILA)');
+
+const hSvg = d3.select('#harbor-svg');
+const sketchPaths = [];
+function addSketchPath(d, stroke, sw, stage) {
+  const p = hSvg.append('path').attr('d', d).attr('fill', 'none').attr('stroke', stroke).attr('stroke-width', sw).attr('stroke-linecap', 'round').attr('stroke-linejoin', 'round');
+  const len = p.node().getTotalLength();
+  p.attr('stroke-dasharray', len).attr('stroke-dashoffset', len);
+  sketchPaths.push({ node: p.node(), stage });
+  return p;
+}
+
+addSketchPath('M 60 432 Q 150 420 240 432 T 420 432 T 600 432 T 780 432 T 860 432', '#6E6456', 2.8, 0);
+addSketchPath('M 90 452 Q 190 442 290 452 T 490 452 T 690 452 T 850 452', '#524A3F', 2.2, 0);
+addSketchPath('M 845 432 L 845 318 L 1510 318 L 1510 432', '#A89B86', 3.4, 0);
+addSketchPath('M 910 432 L 910 375 A 55 52 0 0 1 1020 375 L 1020 432', '#8E7D63', 3.0, 0);
+addSketchPath('M 1090 432 L 1090 375 A 55 52 0 0 1 1200 375 L 1200 432', '#8E7D63', 3.0, 0);
+addSketchPath('M 845 344 L 1510 344', '#6E6456', 1.8, 0);
+
+addSketchPath('M 115 235 L 225 245 L 235 282 L 555 282 L 665 242 C 630 335 585 398 525 432 L 195 432 C 155 392 128 320 115 235 Z', '#D6B16A', 3.8, 1);
+addSketchPath('M 128 298 Q 390 318 632 288', '#B8934C', 2.4, 1);
+addSketchPath('M 142 336 Q 390 356 602 328', '#B8934C', 2.2, 1);
+addSketchPath('M 115 235 L 115 205 L 215 215 L 215 245', '#D6B16A', 3.0, 1);
+addSketchPath('M 135 205 L 135 162 L 185 170 L 135 182', '#B8292F', 2.8, 1);
+addSketchPath('M 392 282 L 392 88', '#E6DEC8', 4.0, 1);
+addSketchPath('M 368 134 L 416 134 L 410 150 L 374 150 Z', '#D6B16A', 2.8, 1);
+addSketchPath('M 235 232 L 558 76', '#E6DEC8', 3.6, 1);
+addSketchPath('M 255 224 Q 315 248 375 185 Q 445 198 538 88', '#A89B86', 2.4, 1);
+addSketchPath('M 392 138 L 265 282 M 392 138 L 515 282', '#8E7D63', 2.0, 1);
+[245, 290, 335, 380, 425, 470, 515].forEach(rx => { addSketchPath(`M ${rx} 322 L ${rx - 42} 458`, '#C89B3C', 2.6, 1); });
+
+addSketchPath('M 875 318 L 875 284 A 12 10 0 0 1 899 284 L 899 318', '#E6DEC8', 3.2, 2);
+addSketchPath('M 955 318 L 955 286 A 12 10 0 0 1 979 286 L 979 318', '#E6DEC8', 3.2, 2);
+addSketchPath('M 1220 318 L 1220 185 L 1365 128 L 1505 185 L 1505 318', '#D6B16A', 3.6, 2);
+addSketchPath('M 1205 192 L 1365 128 L 1520 192', '#B8292F', 3.8, 2);
+addSketchPath('M 1320 318 L 1320 238 A 42 40 0 0 1 1404 238 L 1404 318', '#B8292F', 3.2, 2);
+addSketchPath('M 1055 318 Q 1055 282 1095 282 Q 1135 282 1135 318 M 1115 318 Q 1115 276 1158 276 Q 1198 276 1198 318', '#C89B3C', 2.8, 2);
+addSketchPath('M 648 262 Q 765 322 885 292', '#E6DEC8', 3.4, 3);
+addSketchPath('M 632 276 Q 795 344 965 294', '#A89B86', 2.6, 3);
+
+const ratRoute = hSvg.append('path').attr('d', 'M 648 262 Q 765 322 885 292 L 1120 296 Q 1240 288 1362 278').attr('fill', 'none').attr('stroke', '#B8292F').attr('stroke-width', 3.8).attr('stroke-dasharray', '10 8');
+const rRouteLen = ratRoute.node().getTotalLength();
+ratRoute.attr('stroke-dashoffset', rRouteLen);
+const ratDots = [0, 1, 2].map(() => hSvg.append('circle').attr('r', 7.5).attr('fill', '#FF3B42').attr('opacity', 0));
+
+hSvg.append('line').attr('x1', 790).attr('y1', 316).attr('x2', 790).attr('y2', 485).attr('stroke', '#8E7D63').attr('stroke-width', 1.8).attr('stroke-dasharray', '4 4');
+hSvg.append('text').attr('x', 360).attr('y', 518).attr('text-anchor', 'middle').attr('fill', '#D6B16A').attr('font-family', 'Courier Prime').attr('font-size', '20px').attr('font-weight', '700').text('01 · BODEGAS DE LA GALERA');
+hSvg.append('text').attr('x', 790).attr('y', 518).attr('text-anchor', 'middle').attr('fill', '#F2ECE1').attr('font-family', 'Courier Prime').attr('font-size', '20px').attr('font-weight', '700').text('02 · CABOS DE AMARRE');
+hSvg.append('text').attr('x', 1320).attr('y', 518).attr('text-anchor', 'middle').attr('fill', '#B8292F').attr('font-family', 'Courier Prime').attr('font-size', '20px').attr('font-weight', '700').text('03 · MUELLES Y GRANEROS');
+
+const cSvg = d3.select('#chart-svg');
+cSvg.append('line').attr('x1', 140).attr('y1', 350).attr('x2', 1160).attr('y2', 350).attr('stroke', '#4A433B').attr('stroke-width', 2);
+const areaP = cSvg.append('path').attr('d', 'M 200 350 L 200 65 L 650 145 L 1100 215 L 1100 350 Z').attr('fill', 'rgba(184,41,47,0.32)');
+const lineP = cSvg.append('path').attr('d', 'M 200 65 L 650 145 L 1100 215').attr('fill', 'none').attr('stroke', '#B8292F').attr('stroke-width', 7);
+const lpLen = lineP.node().getTotalLength();
+lineP.attr('stroke-dasharray', lpLen).attr('stroke-dashoffset', lpLen);
+[['AÑO 1 · 100%', 200, 42, '#F2ECE1'], ['AÑO 3 · PICO', 650, 122, '#C89B3C'], ['AÑO 5 · ~50% BORRADO', 1100, 192, '#B8292F']].forEach(p => {
+  cSvg.append('circle').attr('cx', p[1]).attr('cy', p[2] + 23).attr('r', 9).attr('fill', p[3]);
+  cSvg.append('text').attr('x', p[1]).attr('y', p[2]).attr('text-anchor', 'middle').attr('fill', p[3]).attr('font-family', 'Courier Prime').attr('font-size', '21px').attr('font-weight', '700').text(p[0]);
+});
+tl.set('#s1', { opacity: 1 }, 0).set('#vig', { opacity: 0.85 }, 0).from('#cap1', { y: 30, opacity: 0, duration: 0.5 }, 0.3).to('#s1', { opacity: 0, duration: 0.25 }, 7.3);
+
+tl.set('#vig', { opacity: 0.26 }, 7.5).set('#s2', { opacity: 1 }, 7.5)
+  .from('#lr1', { x: -30, opacity: 0, duration: 0.4 }, 8.5).fromTo(ink1, { scaleX: 0, transformOrigin: '80px 204px' }, { scaleX: 1, duration: 0.45, ease: 'power2.out' }, 8.85)
+  .from('#lr2', { x: -30, opacity: 0, duration: 0.4 }, 9.4).fromTo(ink2, { scaleX: 0, transformOrigin: '80px 314px' }, { scaleX: 1, duration: 0.45, ease: 'power2.out' }, 9.75)
+  .from('#lr3', { x: -30, opacity: 0, duration: 0.4 }, 10.3).fromTo(ink3, { scaleX: 0, transformOrigin: '80px 424px' }, { scaleX: 1, duration: 0.45, ease: 'power2.out' }, 10.65)
+  .to('#s2', { opacity: 0, duration: 0.25 }, 13.6);
+
+tl.set('#vig', { opacity: 0.85 }, 13.8).set('#s3', { opacity: 1 }, 13.8).from('#s3-t', { scale: 0.94, opacity: 0, duration: 0.45, ease: 'power3.out' }, 14.0).from(ul3, { opacity: 0, duration: 0.4 }, 14.6).to('#s3', { opacity: 0, duration: 0.25 }, 17.3);
+
+tl.set('#s4', { opacity: 1 }, 17.5).fromTo('#img4', { scale: 1.0, x: 0 }, { scale: 1.14, x: -36, duration: 4.7, ease: 'none' }, 17.5).from('#cap4', { y: 28, opacity: 0, duration: 0.4 }, 17.7).to('#s4', { opacity: 0, duration: 0.25 }, 22.0);
+
+tl.set('#s5', { opacity: 1 }, 22.2).fromTo('#zoom-stage', { scale: 1.22 }, { scale: 1.62, duration: 6.3, ease: 'power1.inOut' }, 22.2).from('#forensic-svg', { opacity: 0, duration: 0.45 }, 23.6).from('#cap5', { y: 28, opacity: 0, duration: 0.4 }, 22.5).to('#s5', { opacity: 0, duration: 0.25 }, 28.3);
+
+tl.set('#vig', { opacity: 0.26 }, 28.5).set('#s6', { opacity: 1 }, 28.5).fromTo('#stamp-wrap', { scale: 2.0, opacity: 0 }, { scale: 1.0, opacity: 1, duration: 0.38, ease: 'power4.out' }, 31.0).to('#s6', { opacity: 0, duration: 0.25 }, 33.3);
+
+tl.set('#vig', { opacity: 0.85 }, 33.5).set('#s7', { opacity: 1 }, 33.5);
+sketchPaths.forEach((sp, i) => { tl.to(sp.node, { strokeDashoffset: 0, duration: 0.95, ease: 'power2.inOut' }, 33.6 + sp.stage * 0.72 + (i % 5) * 0.06); });
+tl.to(ratRoute.node(), { strokeDashoffset: 0, duration: 2.4, ease: 'power1.inOut' }, 36.6);
+ratDots.forEach((dot, idx) => {
+  const proxy = { t: 0 }; const sTime = 36.6 + idx * 0.55;
+  tl.set(dot.node(), { opacity: 1 }, sTime).to(proxy, { t: 1, duration: 2.4, ease: 'power1.inOut', onUpdate: () => { const pt = ratRoute.node().getPointAtLength(proxy.t * rRouteLen); dot.attr('cx', pt.x).attr('cy', pt.y); } }, sTime);
+});
+tl.to('#s7', { opacity: 0, duration: 0.25 }, 40.6);
+
+tl.set('#s8', { opacity: 1 }, 40.8).to({ v: 0 }, { v: 50, duration: 2.4, ease: 'expo.out', onUpdate: function() { document.getElementById('pct-num').textContent = '-' + Math.round(this.targets()[0].v) + '% DE EUROPA'; } }, 41.2)
+  .to(lineP.node(), { strokeDashoffset: 0, duration: 3.0, ease: 'power2.inOut' }, 41.5).from(areaP.node(), { opacity: 0, duration: 1.2 }, 43.0).fromTo('#chart-svg', { scale: 1.0 }, { scale: 1.05, duration: 7.0, ease: 'none' }, 40.8).to('#s8', { opacity: 0, duration: 0.25 }, 47.8);
+
+tl.set('#s9', { opacity: 1 }, 48.0).fromTo('#s9-bg', { scale: 1.0 }, { scale: 1.08, duration: 6.78, ease: 'none' }, 48.0).from('#title-brush', { scaleX: 0, duration: 0.55, ease: 'power4.out' }, 48.3)
+  .from('#p1', { y: 18, opacity: 0, duration: 0.35 }, 49.2).from('#p2', { y: 18, opacity: 0, duration: 0.35 }, 50.3).from('#p3', { y: 18, opacity: 0, duration: 0.35 }, 51.4).to('#root', { opacity: 1, duration: 0.05 }, TOTAL_DUR);
+
+fetch('libs/countries-110m.json').then(r => r.json()).then(world => {
+  const cam = d3.select('#map-cam'); const rsMap = rough.svg(document.getElementById('map-svg'));
+  const proj = d3.geoMercator().center([25.5, 40.5]).scale(2200).translate([960, 520]);
+  cam.append('g').selectAll('path').data(topojson.feature(world, world.objects.countries).features).enter().append('path').attr('d', d3.geoPath().projection(proj)).attr('fill', '#C7B89E').attr('fill-opacity', 0.18).attr('stroke', '#8E7D63').attr('stroke-width', 1.4);
+  const pts = [[35.38, 45.03], [28.97, 41.01], [23.5, 36.2], [15.55, 38.19]];
+  const route = cam.append('path').attr('d', d3.line().x(d => proj(d)[0]).y(d => proj(d)[1]).curve(d3.curveCatmullRom)(pts)).attr('fill', 'none').attr('stroke', '#B8292F').attr('stroke-width', 6.5).attr('stroke-linecap', 'round');
+  const rLen = route.node().getTotalLength(); route.attr('stroke-dasharray', rLen).attr('stroke-dashoffset', rLen);
+  const cities = [{ id: 'caffa', name: 'CAFFA (1346)', c: [35.38, 45.03], dx: 18, dy: -10 }, { id: 'const', name: 'CONSTANTINOPLA', c: [28.97, 41.01], dx: 18, dy: 24 }, { id: 'messina', name: 'MESINA (OCT 1347)', c: [15.55, 38.19], dx: -235, dy: -22 }];
+  const circles = {};
+  cities.forEach((ct, idx) => {
+    const [x, y] = proj(ct.c);
+    cam.append('circle').attr('cx', x).attr('cy', y).attr('r', 8).attr('fill', '#C89B3C');
+    cam.append('text').attr('x', x + ct.dx).attr('y', y + ct.dy).attr('fill', '#F2ECE1').attr('font-family', 'Courier Prime').attr('font-size', '20px').attr('font-weight', '700').text(ct.name);
+    const rcEl = rsMap.circle(x, y, 56, { stroke: ct.id === 'messina' ? '#B8292F' : '#C89B3C', strokeWidth: 3.5, roughness: 2.0, seed: 50 + idx });
+    cam.node().appendChild(rcEl); circles[ct.id] = rcEl;
+  });
+  const [mx, my] = proj([15.55, 38.19]); const camState = { k: 1 };
+  tl.to(route.node(), { strokeDashoffset: 0, duration: 4.2, ease: 'power2.inOut' }, 0.2).from(circles.caffa, { opacity: 0, duration: 0.3 }, 0.3).from(circles.const, { opacity: 0, duration: 0.3 }, 2.1).from(circles.messina, { opacity: 0, duration: 0.3 }, 4.2)
+    .to(camState, { k: 1.75, duration: 2.8, ease: 'power2.inOut', onUpdate: () => { cam.attr('transform', `translate(${960 - mx * camState.k},${460 - my * camState.k}) scale(${camState.k})`); } }, 4.4);
+});
+</script>
+</body>
+</html>

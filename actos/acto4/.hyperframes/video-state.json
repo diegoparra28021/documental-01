@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "historyId": "880a5a47-3cd8-4df0-a603-0a214ef2455f",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/clean/01_campos_medievales.jpg": {
+      "hash": "c080041f49a2c6fad548e2d0373c730d4d2875a8b2304d9a854dec7cc73caa8a",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/c0/c080041f49a2c6fad548e2d0373c730d4d2875a8b2304d9a854dec7cc73caa8a"
+    },
+    "assets/clean/02_campesinos_trabajo.jpg": {
+      "hash": "c67431b2ed2385620349b518bf537037c80dfb1c373ffd3b0dd69ad8937428a7",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/c6/c67431b2ed2385620349b518bf537037c80dfb1c373ffd3b0dd69ad8937428a7"
+    },
+    "assets/clean/03_revuelta_campesina.jpg": {
+      "hash": "95f610a8245d7b4db99f1efe710b5097fb72e8f9ecbbdaf9218d26126c0eaca9",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/95/95f610a8245d7b4db99f1efe710b5097fb72e8f9ecbbdaf9218d26126c0eaca9"
+    },
+    "assets/clean/04_ragusa_adriatico.jpg": {
+      "hash": "7e898f3a153f4860e9fc3c7edc1392ca04886af6128cb9eea42de204634a67fb",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/7e/7e898f3a153f4860e9fc3c7edc1392ca04886af6128cb9eea42de204634a67fb"
+    },
+    "assets/clean/05_venecia_puerto.jpg": {
+      "hash": "dda33e9459e33e6b68964aecb9db74b00499ffcc0167fa27ec8f44adbdde738f",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/dd/dda33e9459e33e6b68964aecb9db74b00499ffcc0167fa27ec8f44adbdde738f"
+    },
+    "assets/clean/06_danza_macabra_notke.jpg": {
+      "hash": "fdd36c6fc34a15564a515e881dd56f50836de438392dca5d01d891f3af352e3b",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/fd/fdd36c6fc34a15564a515e881dd56f50836de438392dca5d01d891f3af352e3b"
+    },
+    "assets/clean/07_hombre_vitruvio.jpg": {
+      "hash": "d7b38125f55a3846844ca85286099e94c1827c1a9542bec3a20908ee0b3f35f6",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/d7/d7b38125f55a3846844ca85286099e94c1827c1a9542bec3a20908ee0b3f35f6"
+    },
+    "assets/clean/08_renacimiento_florencia.jpg": {
+      "hash": "92adc743b99ea0eb5ef6290608e237662858fee719875e6091cfbbd42c44f10d",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/92/92adc743b99ea0eb5ef6290608e237662858fee719875e6091cfbbd42c44f10d"
+    },
+    "assets/raw/01_campos_medievales.jpg": {
+      "hash": "40e7ce6a2161dd28b985e4ed91511cc048e33737b86d4d2ccf4ea4a19483d203",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/40/40e7ce6a2161dd28b985e4ed91511cc048e33737b86d4d2ccf4ea4a19483d203"
+    },
+    "assets/raw/02_campesinos_trabajo.jpg": {
+      "hash": "01f6fe8224363712f295baa83d56d62ab4ab93ac27e0d7db7d34ae55399aec80",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/01/01f6fe8224363712f295baa83d56d62ab4ab93ac27e0d7db7d34ae55399aec80"
+    },
+    "assets/raw/04_ragusa_adriatico.jpg": {
+      "hash": "2c2ccacb5cfe28eeed992a7ce70371aefff4fd6a101ee41092eff29e8e2f2056",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/2c/2c2ccacb5cfe28eeed992a7ce70371aefff4fd6a101ee41092eff29e8e2f2056"
+    },
+    "assets/raw/05_venecia_puerto.jpg": {
+      "hash": "c77962d2c1cbf0e9bad92f96363cf2c0e9d6413ad5587ad97ea401d1d51140d7",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/c7/c77962d2c1cbf0e9bad92f96363cf2c0e9d6413ad5587ad97ea401d1d51140d7"
+    },
+    "assets/raw/06_danza_macabra_notke.jpg": {
+      "hash": "333d84f3b0ac6720d981981c899358f94db3d959b1462fce68b930fdbb340341",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/33/333d84f3b0ac6720d981981c899358f94db3d959b1462fce68b930fdbb340341"
+    },
+    "assets/words_clean_a4.json": {
+      "hash": "614a1a964d9f79b215eff2e5dc482ba1311fb9a45f76143f337fba851b27785b",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/61/614a1a964d9f79b215eff2e5dc482ba1311fb9a45f76143f337fba851b27785b"
+    },
+    "assets/words_raw_a4.json": {
+      "hash": "e96c9907fc37f3611eb902f19a5b5a3536dd0bd6301a61e9ac45862550162298",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/e9/e96c9907fc37f3611eb902f19a5b5a3536dd0bd6301a61e9ac45862550162298"
+    },
+    "cuts.js": {
+      "hash": "f873517af9bbfb59e47e1ae7cc291d455ac8025e34de0fce685b21f369a9065b",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/f8/f873517af9bbfb59e47e1ae7cc291d455ac8025e34de0fce685b21f369a9065b"
+    },
+    "engine.js": {
+      "hash": "09c27c42357fdd446c9b14d6cf111391ad9edf14d6974c9390894b201919a0e7",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/09/09c27c42357fdd446c9b14d6cf111391ad9edf14d6974c9390894b201919a0e7"
+    },
+    "guion.txt": {
+      "hash": "60d2f0e642639565c4b3158bdaaa3ad20010f84492959fb228ae9497a75ae961",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/60/60d2f0e642639565c4b3158bdaaa3ad20010f84492959fb228ae9497a75ae961"
+    },
+    "index.html": {
+      "hash": "c30ababc874f458679cbe352bb6c405e2535adb1b8f6f4f38795ee524be338af",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/c3/c30ababc874f458679cbe352bb6c405e2535adb1b8f6f4f38795ee524be338af"
+    },
+    "libs/countries-110m.json": {
+      "hash": "2516c915867c7baf18ddec727aec46c315541a07cfb3d79a6559b05d5e94eee8",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/25/2516c915867c7baf18ddec727aec46c315541a07cfb3d79a6559b05d5e94eee8"
+    },
+    "libs/countries-50m.json": {
+      "hash": "04342cdc1e3016bcd7db1630de95684d67b79fe3c8c460321e87aef469502394",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/04/04342cdc1e3016bcd7db1630de95684d67b79fe3c8c460321e87aef469502394"
+    },
+    "libs/d3.min.js": {
+      "hash": "912111098ea99503a6f4967361d2bbdc9dbf58cf9c678c8e27e5b02d1a07f0c1",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/91/912111098ea99503a6f4967361d2bbdc9dbf58cf9c678c8e27e5b02d1a07f0c1"
+    },
+    "libs/rough.js": {
+      "hash": "6853af8619532f3939b156cd16824d2e14f31e71d3df306ad5558eeafacab194",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/68/6853af8619532f3939b156cd16824d2e14f31e71d3df306ad5558eeafacab194"
+    },
+    "libs/splitting.min.js": {
+      "hash": "400c74b4104691379456188af0147d7c42863e4dd71dbdd734f4e0a6c1c2674b",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/40/400c74b4104691379456188af0147d7c42863e4dd71dbdd734f4e0a6c1c2674b"
+    },
+    "libs/topojson-client.min.js": {
+      "hash": "25cd02ae486cc5063e0215a4e4cfb15de83700c87ac48bac4d57dc6aaf3ebb89",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/25/25cd02ae486cc5063e0215a4e4cfb15de83700c87ac48bac4d57dc6aaf3ebb89"
+    },
+    "libs/world-data-50m.js": {
+      "hash": "c4ea87c930df83e98d08f7d9c0ed571b7cf3056ad48a13839854c4ec6311f833",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/c4/c4ea87c930df83e98d08f7d9c0ed571b7cf3056ad48a13839854c4ec6311f833"
+    },
+    "libs/world-data.js": {
+      "hash": "df2fc65be9b3711c7477276cf49265af1dd8b9aef30a627defc4e4dcb75a261b",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/df/df2fc65be9b3711c7477276cf49265af1dd8b9aef30a627defc4e4dcb75a261b"
+    },
+    "assets/Acto 4.m4a": {
+      "hash": "e798adfc5565c3b5a305fa33bd38253e957f0bd3b1bf1d584550db0fdb11d102",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/e7/e798adfc5565c3b5a305fa33bd38253e957f0bd3b1bf1d584550db0fdb11d102"
+    },
+    "assets/master_a4_v1.wav": {
+      "hash": "2be7c2c02a776b2f96a5097f2b5f0eacb9ba646e753ebcc3b289ad484e00f3da",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/2b/2be7c2c02a776b2f96a5097f2b5f0eacb9ba646e753ebcc3b289ad484e00f3da"
+    },
+    "assets/raw/03_revuelta_campesina.jpg": {
+      "hash": "0a0713d0f57fc66d2fd7adbbf6f1abf87995da7bfcddfa907e01110856a751a0",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/0a/0a0713d0f57fc66d2fd7adbbf6f1abf87995da7bfcddfa907e01110856a751a0"
+    },
+    "assets/raw/07_hombre_vitruvio.jpg": {
+      "hash": "1df18bb2cf16506473492c4bf5ea47987ce0ea0988de7b357620430ea5179824",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/1d/1df18bb2cf16506473492c4bf5ea47987ce0ea0988de7b357620430ea5179824"
+    },
+    "assets/raw/08_renacimiento_florencia.jpg": {
+      "hash": "ab099ff54a9d8b100e6efbf00c2f78fba56a04457647058eea62996ce46d2305",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/ab/ab099ff54a9d8b100e6efbf00c2f78fba56a04457647058eea62996ce46d2305"
+    },
+    "assets/vo_clean_a4.wav": {
+      "hash": "406f4da545c586be82085bada9474d3814504c40b238c2ac53d59fee3b2bea1d",
+      "content": "/home/codespace/.cache/hyperframes/history/880a5a47-3cd8-4df0-a603-0a214ef2455f/blobs/40/406f4da545c586be82085bada9474d3814504c40b238c2ac53d59fee3b2bea1d"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "2b4ed027-a14f-49ee-bd7d-76cb9cbd6664",
+      "completedAt": 1797631063576,
+      "output": "/tmp/acto4_raw_v1.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

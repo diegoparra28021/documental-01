@@ -1,0 +1,12 @@
+{
+  "project": "La Peste Negra (1347-1353)",
+  "colors": {
+    "background_primary": "#121110",
+    "background_surface": "#1C1A18",
+    "text_primary": "#F2ECE1",
+    "text_secondary": "#A89F91",
+    "accent_plague": "#B8292F",
+    "accent_gold": "#C89B3C",
+    "grid_lines": "#2E2A26"
+  }
+}

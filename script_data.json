@@ -1,0 +1,5963 @@
+{
+  "intro": {
+    "title": "Los doce barcos de Mesina",
+    "text": "Octubre de mil trescientos cuarenta y siete. En el puerto siciliano de Mesina, doce galeras genovesas atracan tras cruzar el mar Negro. Los estibadores que suben a bordo esperan encontrar especias, pieles y seda de Oriente. En su lugar, encuentran una escena que desafía toda lógica: la mayoría de los marineros yacen muertos sobre cubierta, y los pocos sobrevivientes deliran con fiebres ardientes y extraños bultos negros del tamaño de un huevo en el cuello y las axilas. Las autoridades ordenan expulsar los barcos de inmediato, pero ya es demasiado tarde. En cuestión de días, las ratas negras de las bodegas saltan a los muelles, y con ellas desembarca el patógeno más letal de la historia humana. En menos de cinco años, este viajero invisible borrará del mapa a casi la mitad de la población de Europa, redibujando para siempre la economía, la medicina y el poder del mundo occidental.",
+    "audio_duration": 53.78,
+    "render_duration": 54.78,
+    "words": [
+      {
+        "w": "Octubre",
+        "s": 0.0,
+        "e": 0.48
+      },
+      {
+        "w": "de",
+        "s": 0.48,
+        "e": 0.66
+      },
+      {
+        "w": "mil",
+        "s": 0.66,
+        "e": 0.9
+      },
+      {
+        "w": "trescientos",
+        "s": 0.9,
+        "e": 1.63
+      },
+      {
+        "w": "cuarenta",
+        "s": 1.63,
+        "e": 2.17
+      },
+      {
+        "w": "y",
+        "s": 2.17,
+        "e": 2.29
+      },
+      {
+        "w": "siete.",
+        "s": 2.29,
+        "e": 2.71
+      },
+      {
+        "w": "En",
+        "s": 2.71,
+        "e": 2.89
+      },
+      {
+        "w": "el",
+        "s": 2.89,
+        "e": 3.07
+      },
+      {
+        "w": "puerto",
+        "s": 3.07,
+        "e": 3.49
+      },
+      {
+        "w": "siciliano",
+        "s": 3.49,
+        "e": 4.1
+      },
+      {
+        "w": "de",
+        "s": 4.1,
+        "e": 4.28
+      },
+      {
+        "w": "Mesina,",
+        "s": 4.28,
+        "e": 4.76
+      },
+      {
+        "w": "doce",
+        "s": 4.76,
+        "e": 5.06
+      },
+      {
+        "w": "galeras",
+        "s": 5.06,
+        "e": 5.54
+      },
+      {
+        "w": "genovesas",
+        "s": 5.54,
+        "e": 6.14
+      },
+      {
+        "w": "atracan",
+        "s": 6.14,
+        "e": 6.63
+      },
+      {
+        "w": "tras",
+        "s": 6.63,
+        "e": 6.93
+      },
+      {
+        "w": "cruzar",
+        "s": 6.93,
+        "e": 7.35
+      },
+      {
+        "w": "el",
+        "s": 7.35,
+        "e": 7.53
+      },
+      {
+        "w": "mar",
+        "s": 7.53,
+        "e": 7.77
+      },
+      {
+        "w": "Negro.",
+        "s": 7.77,
+        "e": 8.19
+      },
+      {
+        "w": "Los",
+        "s": 8.19,
+        "e": 8.43
+      },
+      {
+        "w": "estibadores",
+        "s": 8.43,
+        "e": 9.15
+      },
+      {
+        "w": "que",
+        "s": 9.15,
+        "e": 9.4
+      },
+      {
+        "w": "suben",
+        "s": 9.4,
+        "e": 9.76
+      },
+      {
+        "w": "a",
+        "s": 9.76,
+        "e": 9.88
+      },
+      {
+        "w": "bordo",
+        "s": 9.88,
+        "e": 10.24
+      },
+      {
+        "w": "esperan",
+        "s": 10.24,
+        "e": 10.72
+      },
+      {
+        "w": "encontrar",
+        "s": 10.72,
+        "e": 11.32
+      },
+      {
+        "w": "especias,",
+        "s": 11.32,
+        "e": 11.93
+      },
+      {
+        "w": "pieles",
+        "s": 11.93,
+        "e": 12.35
+      },
+      {
+        "w": "y",
+        "s": 12.35,
+        "e": 12.47
+      },
+      {
+        "w": "seda",
+        "s": 12.47,
+        "e": 12.77
+      },
+      {
+        "w": "de",
+        "s": 12.77,
+        "e": 12.95
+      },
+      {
+        "w": "Oriente.",
+        "s": 12.95,
+        "e": 13.49
+      },
+      {
+        "w": "En",
+        "s": 13.49,
+        "e": 13.67
+      },
+      {
+        "w": "su",
+        "s": 13.67,
+        "e": 13.85
+      },
+      {
+        "w": "lugar,",
+        "s": 13.85,
+        "e": 14.27
+      },
+      {
+        "w": "encuentran",
+        "s": 14.27,
+        "e": 14.94
+      },
+      {
+        "w": "una",
+        "s": 14.94,
+        "e": 15.18
+      },
+      {
+        "w": "escena",
+        "s": 15.18,
+        "e": 15.6
+      },
+      {
+        "w": "que",
+        "s": 15.6,
+        "e": 15.84
+      },
+      {
+        "w": "desafía",
+        "s": 15.84,
+        "e": 16.32
+      },
+      {
+        "w": "toda",
+        "s": 16.32,
+        "e": 16.62
+      },
+      {
+        "w": "lógica:",
+        "s": 16.62,
+        "e": 17.1
+      },
+      {
+        "w": "la",
+        "s": 17.1,
+        "e": 17.29
+      },
+      {
+        "w": "mayoría",
+        "s": 17.29,
+        "e": 17.77
+      },
+      {
+        "w": "de",
+        "s": 17.77,
+        "e": 17.95
+      },
+      {
+        "w": "los",
+        "s": 17.95,
+        "e": 18.19
+      },
+      {
+        "w": "marineros",
+        "s": 18.19,
+        "e": 18.79
+      },
+      {
+        "w": "yacen",
+        "s": 18.79,
+        "e": 19.15
+      },
+      {
+        "w": "muertos",
+        "s": 19.15,
+        "e": 19.63
+      },
+      {
+        "w": "sobre",
+        "s": 19.63,
+        "e": 20.0
+      },
+      {
+        "w": "cubierta,",
+        "s": 20.0,
+        "e": 20.6
+      },
+      {
+        "w": "y",
+        "s": 20.6,
+        "e": 20.72
+      },
+      {
+        "w": "los",
+        "s": 20.72,
+        "e": 20.96
+      },
+      {
+        "w": "pocos",
+        "s": 20.96,
+        "e": 21.32
+      },
+      {
+        "w": "sobrevivientes",
+        "s": 21.32,
+        "e": 22.22
+      },
+      {
+        "w": "deliran",
+        "s": 22.22,
+        "e": 22.71
+      },
+      {
+        "w": "con",
+        "s": 22.71,
+        "e": 22.95
+      },
+      {
+        "w": "fiebres",
+        "s": 22.95,
+        "e": 23.43
+      },
+      {
+        "w": "ardientes",
+        "s": 23.43,
+        "e": 24.03
+      },
+      {
+        "w": "y",
+        "s": 24.03,
+        "e": 24.15
+      },
+      {
+        "w": "extraños",
+        "s": 24.15,
+        "e": 24.69
+      },
+      {
+        "w": "bultos",
+        "s": 24.69,
+        "e": 25.12
+      },
+      {
+        "w": "negros",
+        "s": 25.12,
+        "e": 25.54
+      },
+      {
+        "w": "del",
+        "s": 25.54,
+        "e": 25.78
+      },
+      {
+        "w": "tamaño",
+        "s": 25.78,
+        "e": 26.2
+      },
+      {
+        "w": "de",
+        "s": 26.2,
+        "e": 26.38
+      },
+      {
+        "w": "un",
+        "s": 26.38,
+        "e": 26.56
+      },
+      {
+        "w": "huevo",
+        "s": 26.56,
+        "e": 26.92
+      },
+      {
+        "w": "en",
+        "s": 26.92,
+        "e": 27.1
+      },
+      {
+        "w": "el",
+        "s": 27.1,
+        "e": 27.28
+      },
+      {
+        "w": "cuello",
+        "s": 27.28,
+        "e": 27.71
+      },
+      {
+        "w": "y",
+        "s": 27.71,
+        "e": 27.83
+      },
+      {
+        "w": "las",
+        "s": 27.83,
+        "e": 28.07
+      },
+      {
+        "w": "axilas.",
+        "s": 28.07,
+        "e": 28.55
+      },
+      {
+        "w": "Las",
+        "s": 28.55,
+        "e": 28.79
+      },
+      {
+        "w": "autoridades",
+        "s": 28.79,
+        "e": 29.51
+      },
+      {
+        "w": "ordenan",
+        "s": 29.51,
+        "e": 29.99
+      },
+      {
+        "w": "expulsar",
+        "s": 29.99,
+        "e": 30.54
+      },
+      {
+        "w": "los",
+        "s": 30.54,
+        "e": 30.78
+      },
+      {
+        "w": "barcos",
+        "s": 30.78,
+        "e": 31.2
+      },
+      {
+        "w": "de",
+        "s": 31.2,
+        "e": 31.38
+      },
+      {
+        "w": "inmediato,",
+        "s": 31.38,
+        "e": 32.04
+      },
+      {
+        "w": "pero",
+        "s": 32.04,
+        "e": 32.34
+      },
+      {
+        "w": "ya",
+        "s": 32.34,
+        "e": 32.52
+      },
+      {
+        "w": "es",
+        "s": 32.52,
+        "e": 32.7
+      },
+      {
+        "w": "demasiado",
+        "s": 32.7,
+        "e": 33.31
+      },
+      {
+        "w": "tarde.",
+        "s": 33.31,
+        "e": 33.73
+      },
+      {
+        "w": "En",
+        "s": 33.73,
+        "e": 33.91
+      },
+      {
+        "w": "cuestión",
+        "s": 33.91,
+        "e": 34.45
+      },
+      {
+        "w": "de",
+        "s": 34.45,
+        "e": 34.63
+      },
+      {
+        "w": "días,",
+        "s": 34.63,
+        "e": 34.99
+      },
+      {
+        "w": "las",
+        "s": 34.99,
+        "e": 35.23
+      },
+      {
+        "w": "ratas",
+        "s": 35.23,
+        "e": 35.6
+      },
+      {
+        "w": "negras",
+        "s": 35.6,
+        "e": 36.02
+      },
+      {
+        "w": "de",
+        "s": 36.02,
+        "e": 36.2
+      },
+      {
+        "w": "las",
+        "s": 36.2,
+        "e": 36.44
+      },
+      {
+        "w": "bodegas",
+        "s": 36.44,
+        "e": 36.92
+      },
+      {
+        "w": "saltan",
+        "s": 36.92,
+        "e": 37.34
+      },
+      {
+        "w": "a",
+        "s": 37.34,
+        "e": 37.46
+      },
+      {
+        "w": "los",
+        "s": 37.46,
+        "e": 37.7
+      },
+      {
+        "w": "muelles,",
+        "s": 37.7,
+        "e": 38.25
+      },
+      {
+        "w": "y",
+        "s": 38.25,
+        "e": 38.37
+      },
+      {
+        "w": "con",
+        "s": 38.37,
+        "e": 38.61
+      },
+      {
+        "w": "ellas",
+        "s": 38.61,
+        "e": 38.97
+      },
+      {
+        "w": "desembarca",
+        "s": 38.97,
+        "e": 39.63
+      },
+      {
+        "w": "el",
+        "s": 39.63,
+        "e": 39.81
+      },
+      {
+        "w": "patógeno",
+        "s": 39.81,
+        "e": 40.35
+      },
+      {
+        "w": "más",
+        "s": 40.35,
+        "e": 40.59
+      },
+      {
+        "w": "letal",
+        "s": 40.59,
+        "e": 40.96
+      },
+      {
+        "w": "de",
+        "s": 40.96,
+        "e": 41.14
+      },
+      {
+        "w": "la",
+        "s": 41.14,
+        "e": 41.32
+      },
+      {
+        "w": "historia",
+        "s": 41.32,
+        "e": 41.86
+      },
+      {
+        "w": "humana.",
+        "s": 41.86,
+        "e": 42.34
+      },
+      {
+        "w": "En",
+        "s": 42.34,
+        "e": 42.52
+      },
+      {
+        "w": "menos",
+        "s": 42.52,
+        "e": 42.88
+      },
+      {
+        "w": "de",
+        "s": 42.88,
+        "e": 43.06
+      },
+      {
+        "w": "cinco",
+        "s": 43.06,
+        "e": 43.42
+      },
+      {
+        "w": "años,",
+        "s": 43.42,
+        "e": 43.79
+      },
+      {
+        "w": "este",
+        "s": 43.79,
+        "e": 44.09
+      },
+      {
+        "w": "viajero",
+        "s": 44.09,
+        "e": 44.57
+      },
+      {
+        "w": "invisible",
+        "s": 44.57,
+        "e": 45.17
+      },
+      {
+        "w": "borrará",
+        "s": 45.17,
+        "e": 45.65
+      },
+      {
+        "w": "del",
+        "s": 45.65,
+        "e": 45.89
+      },
+      {
+        "w": "mapa",
+        "s": 45.89,
+        "e": 46.2
+      },
+      {
+        "w": "a",
+        "s": 46.2,
+        "e": 46.32
+      },
+      {
+        "w": "casi",
+        "s": 46.32,
+        "e": 46.62
+      },
+      {
+        "w": "la",
+        "s": 46.62,
+        "e": 46.8
+      },
+      {
+        "w": "mitad",
+        "s": 46.8,
+        "e": 47.16
+      },
+      {
+        "w": "de",
+        "s": 47.16,
+        "e": 47.34
+      },
+      {
+        "w": "la",
+        "s": 47.34,
+        "e": 47.52
+      },
+      {
+        "w": "población",
+        "s": 47.52,
+        "e": 48.12
+      },
+      {
+        "w": "de",
+        "s": 48.12,
+        "e": 48.3
+      },
+      {
+        "w": "Europa,",
+        "s": 48.3,
+        "e": 48.79
+      },
+      {
+        "w": "redibujando",
+        "s": 48.79,
+        "e": 49.51
+      },
+      {
+        "w": "para",
+        "s": 49.51,
+        "e": 49.81
+      },
+      {
+        "w": "siempre",
+        "s": 49.81,
+        "e": 50.29
+      },
+      {
+        "w": "la",
+        "s": 50.29,
+        "e": 50.47
+      },
+      {
+        "w": "economía,",
+        "s": 50.47,
+        "e": 51.07
+      },
+      {
+        "w": "la",
+        "s": 51.07,
+        "e": 51.25
+      },
+      {
+        "w": "medicina",
+        "s": 51.25,
+        "e": 51.8
+      },
+      {
+        "w": "y",
+        "s": 51.8,
+        "e": 51.92
+      },
+      {
+        "w": "el",
+        "s": 51.92,
+        "e": 52.1
+      },
+      {
+        "w": "poder",
+        "s": 52.1,
+        "e": 52.46
+      },
+      {
+        "w": "del",
+        "s": 52.46,
+        "e": 52.7
+      },
+      {
+        "w": "mundo",
+        "s": 52.7,
+        "e": 53.06
+      },
+      {
+        "w": "occidental.",
+        "s": 53.06,
+        "e": 53.78
+      }
+    ]
+  },
+  "acto1": {
+    "title": "El origen invisible en Asia Central",
+    "text": "Para entender cómo una bacteria pudo colapsar continentes enteros, tenemos que viajar diez años atrás y cinco mil kilómetros al este, hasta las estepas de Asia Central, cerca del lago Issyk-Kul, en el actual Kirguistán. Lápidas nestorianas fechadas entre mil trescientos treinta y ocho y mil trescientos treinta y nueve revelan un pico repentino de muertes por una misteriosa pestilencia. Allí, en las madrigueras de marmotas y gerbos salvajes, vivía en equilibrio la bacteria Yersinia pestis. Pero cambios climáticos bruscos en las estepas obligaron a los roedores a desplazarse hacia asentamientos humanos y rutas comerciales. Cuando una pulga infectada pica a un humano, las bacterias bloquean su estómago, haciéndola regurgitar miles de microbios directamente en el torrente sanguíneo. A través de las arterias de la Ruta de la Seda, donde caravanas de camellos y mercaderes conectaban China con el Mediterráneo a una velocidad sin precedentes en la Edad Media, la enfermedad viajó oculta en fardos de tela, grano y pieles rumbo a las puertas de Europa.",
+    "audio_duration": 60.53,
+    "render_duration": 61.53,
+    "words": [
+      {
+        "w": "Para",
+        "s": 0.0,
+        "e": 0.29
+      },
+      {
+        "w": "entender",
+        "s": 0.29,
+        "e": 0.8
+      },
+      {
+        "w": "cómo",
+        "s": 0.8,
+        "e": 1.09
+      },
+      {
+        "w": "una",
+        "s": 1.09,
+        "e": 1.32
+      },
+      {
+        "w": "bacteria",
+        "s": 1.32,
+        "e": 1.83
+      },
+      {
+        "w": "pudo",
+        "s": 1.83,
+        "e": 2.12
+      },
+      {
+        "w": "colapsar",
+        "s": 2.12,
+        "e": 2.63
+      },
+      {
+        "w": "continentes",
+        "s": 2.63,
+        "e": 3.32
+      },
+      {
+        "w": "enteros,",
+        "s": 3.32,
+        "e": 3.83
+      },
+      {
+        "w": "tenemos",
+        "s": 3.83,
+        "e": 4.29
+      },
+      {
+        "w": "que",
+        "s": 4.29,
+        "e": 4.52
+      },
+      {
+        "w": "viajar",
+        "s": 4.52,
+        "e": 4.92
+      },
+      {
+        "w": "diez",
+        "s": 4.92,
+        "e": 5.21
+      },
+      {
+        "w": "años",
+        "s": 5.21,
+        "e": 5.49
+      },
+      {
+        "w": "atrás",
+        "s": 5.49,
+        "e": 5.84
+      },
+      {
+        "w": "y",
+        "s": 5.84,
+        "e": 5.95
+      },
+      {
+        "w": "cinco",
+        "s": 5.95,
+        "e": 6.29
+      },
+      {
+        "w": "mil",
+        "s": 6.29,
+        "e": 6.52
+      },
+      {
+        "w": "kilómetros",
+        "s": 6.52,
+        "e": 7.15
+      },
+      {
+        "w": "al",
+        "s": 7.15,
+        "e": 7.32
+      },
+      {
+        "w": "este,",
+        "s": 7.32,
+        "e": 7.67
+      },
+      {
+        "w": "hasta",
+        "s": 7.67,
+        "e": 8.01
+      },
+      {
+        "w": "las",
+        "s": 8.01,
+        "e": 8.24
+      },
+      {
+        "w": "estepas",
+        "s": 8.24,
+        "e": 8.7
+      },
+      {
+        "w": "de",
+        "s": 8.7,
+        "e": 8.87
+      },
+      {
+        "w": "Asia",
+        "s": 8.87,
+        "e": 9.15
+      },
+      {
+        "w": "Central,",
+        "s": 9.15,
+        "e": 9.67
+      },
+      {
+        "w": "cerca",
+        "s": 9.67,
+        "e": 10.01
+      },
+      {
+        "w": "del",
+        "s": 10.01,
+        "e": 10.24
+      },
+      {
+        "w": "lago",
+        "s": 10.24,
+        "e": 10.53
+      },
+      {
+        "w": "Issyk-Kul,",
+        "s": 10.53,
+        "e": 11.16
+      },
+      {
+        "w": "en",
+        "s": 11.16,
+        "e": 11.33
+      },
+      {
+        "w": "el",
+        "s": 11.33,
+        "e": 11.5
+      },
+      {
+        "w": "actual",
+        "s": 11.5,
+        "e": 11.9
+      },
+      {
+        "w": "Kirguistán.",
+        "s": 11.9,
+        "e": 12.59
+      },
+      {
+        "w": "Lápidas",
+        "s": 12.59,
+        "e": 13.04
+      },
+      {
+        "w": "nestorianas",
+        "s": 13.04,
+        "e": 13.73
+      },
+      {
+        "w": "fechadas",
+        "s": 13.73,
+        "e": 14.25
+      },
+      {
+        "w": "entre",
+        "s": 14.25,
+        "e": 14.59
+      },
+      {
+        "w": "mil",
+        "s": 14.59,
+        "e": 14.82
+      },
+      {
+        "w": "trescientos",
+        "s": 14.82,
+        "e": 15.5
+      },
+      {
+        "w": "treinta",
+        "s": 15.5,
+        "e": 15.96
+      },
+      {
+        "w": "y",
+        "s": 15.96,
+        "e": 16.08
+      },
+      {
+        "w": "ocho",
+        "s": 16.08,
+        "e": 16.36
+      },
+      {
+        "w": "y",
+        "s": 16.36,
+        "e": 16.48
+      },
+      {
+        "w": "mil",
+        "s": 16.48,
+        "e": 16.71
+      },
+      {
+        "w": "trescientos",
+        "s": 16.71,
+        "e": 17.39
+      },
+      {
+        "w": "treinta",
+        "s": 17.39,
+        "e": 17.85
+      },
+      {
+        "w": "y",
+        "s": 17.85,
+        "e": 17.96
+      },
+      {
+        "w": "nueve",
+        "s": 17.96,
+        "e": 18.31
+      },
+      {
+        "w": "revelan",
+        "s": 18.31,
+        "e": 18.76
+      },
+      {
+        "w": "un",
+        "s": 18.76,
+        "e": 18.94
+      },
+      {
+        "w": "pico",
+        "s": 18.94,
+        "e": 19.22
+      },
+      {
+        "w": "repentino",
+        "s": 19.22,
+        "e": 19.79
+      },
+      {
+        "w": "de",
+        "s": 19.79,
+        "e": 19.97
+      },
+      {
+        "w": "muertes",
+        "s": 19.97,
+        "e": 20.42
+      },
+      {
+        "w": "por",
+        "s": 20.42,
+        "e": 20.65
+      },
+      {
+        "w": "una",
+        "s": 20.65,
+        "e": 20.88
+      },
+      {
+        "w": "misteriosa",
+        "s": 20.88,
+        "e": 21.51
+      },
+      {
+        "w": "pestilencia.",
+        "s": 21.51,
+        "e": 22.25
+      },
+      {
+        "w": "Allí,",
+        "s": 22.25,
+        "e": 22.6
+      },
+      {
+        "w": "en",
+        "s": 22.6,
+        "e": 22.77
+      },
+      {
+        "w": "las",
+        "s": 22.77,
+        "e": 23.0
+      },
+      {
+        "w": "madrigueras",
+        "s": 23.0,
+        "e": 23.68
+      },
+      {
+        "w": "de",
+        "s": 23.68,
+        "e": 23.86
+      },
+      {
+        "w": "marmotas",
+        "s": 23.86,
+        "e": 24.37
+      },
+      {
+        "w": "y",
+        "s": 24.37,
+        "e": 24.49
+      },
+      {
+        "w": "gerbos",
+        "s": 24.49,
+        "e": 24.89
+      },
+      {
+        "w": "salvajes,",
+        "s": 24.89,
+        "e": 25.46
+      },
+      {
+        "w": "vivía",
+        "s": 25.46,
+        "e": 25.8
+      },
+      {
+        "w": "en",
+        "s": 25.8,
+        "e": 25.97
+      },
+      {
+        "w": "equilibrio",
+        "s": 25.97,
+        "e": 26.6
+      },
+      {
+        "w": "la",
+        "s": 26.6,
+        "e": 26.77
+      },
+      {
+        "w": "bacteria",
+        "s": 26.77,
+        "e": 27.29
+      },
+      {
+        "w": "Yersinia",
+        "s": 27.29,
+        "e": 27.8
+      },
+      {
+        "w": "pestis.",
+        "s": 27.8,
+        "e": 28.26
+      },
+      {
+        "w": "Pero",
+        "s": 28.26,
+        "e": 28.55
+      },
+      {
+        "w": "cambios",
+        "s": 28.55,
+        "e": 29.01
+      },
+      {
+        "w": "climáticos",
+        "s": 29.01,
+        "e": 29.63
+      },
+      {
+        "w": "bruscos",
+        "s": 29.63,
+        "e": 30.09
+      },
+      {
+        "w": "en",
+        "s": 30.09,
+        "e": 30.26
+      },
+      {
+        "w": "las",
+        "s": 30.26,
+        "e": 30.49
+      },
+      {
+        "w": "estepas",
+        "s": 30.49,
+        "e": 30.95
+      },
+      {
+        "w": "obligaron",
+        "s": 30.95,
+        "e": 31.52
+      },
+      {
+        "w": "a",
+        "s": 31.52,
+        "e": 31.64
+      },
+      {
+        "w": "los",
+        "s": 31.64,
+        "e": 31.87
+      },
+      {
+        "w": "roedores",
+        "s": 31.87,
+        "e": 32.38
+      },
+      {
+        "w": "a",
+        "s": 32.38,
+        "e": 32.5
+      },
+      {
+        "w": "desplazarse",
+        "s": 32.5,
+        "e": 33.18
+      },
+      {
+        "w": "hacia",
+        "s": 33.18,
+        "e": 33.52
+      },
+      {
+        "w": "asentamientos",
+        "s": 33.52,
+        "e": 34.33
+      },
+      {
+        "w": "humanos",
+        "s": 34.33,
+        "e": 34.78
+      },
+      {
+        "w": "y",
+        "s": 34.78,
+        "e": 34.9
+      },
+      {
+        "w": "rutas",
+        "s": 34.9,
+        "e": 35.24
+      },
+      {
+        "w": "comerciales.",
+        "s": 35.24,
+        "e": 35.98
+      },
+      {
+        "w": "Cuando",
+        "s": 35.98,
+        "e": 36.39
+      },
+      {
+        "w": "una",
+        "s": 36.39,
+        "e": 36.61
+      },
+      {
+        "w": "pulga",
+        "s": 36.61,
+        "e": 36.96
+      },
+      {
+        "w": "infectada",
+        "s": 36.96,
+        "e": 37.53
+      },
+      {
+        "w": "pica",
+        "s": 37.53,
+        "e": 37.82
+      },
+      {
+        "w": "a",
+        "s": 37.82,
+        "e": 37.93
+      },
+      {
+        "w": "un",
+        "s": 37.93,
+        "e": 38.1
+      },
+      {
+        "w": "humano,",
+        "s": 38.1,
+        "e": 38.56
+      },
+      {
+        "w": "las",
+        "s": 38.56,
+        "e": 38.79
+      },
+      {
+        "w": "bacterias",
+        "s": 38.79,
+        "e": 39.36
+      },
+      {
+        "w": "bloquean",
+        "s": 39.36,
+        "e": 39.88
+      },
+      {
+        "w": "su",
+        "s": 39.88,
+        "e": 40.05
+      },
+      {
+        "w": "estómago,",
+        "s": 40.05,
+        "e": 40.62
+      },
+      {
+        "w": "haciéndola",
+        "s": 40.62,
+        "e": 41.25
+      },
+      {
+        "w": "regurgitar",
+        "s": 41.25,
+        "e": 41.88
+      },
+      {
+        "w": "miles",
+        "s": 41.88,
+        "e": 42.22
+      },
+      {
+        "w": "de",
+        "s": 42.22,
+        "e": 42.39
+      },
+      {
+        "w": "microbios",
+        "s": 42.39,
+        "e": 42.96
+      },
+      {
+        "w": "directamente",
+        "s": 42.96,
+        "e": 43.71
+      },
+      {
+        "w": "en",
+        "s": 43.71,
+        "e": 43.88
+      },
+      {
+        "w": "el",
+        "s": 43.88,
+        "e": 44.05
+      },
+      {
+        "w": "torrente",
+        "s": 44.05,
+        "e": 44.57
+      },
+      {
+        "w": "sanguíneo.",
+        "s": 44.57,
+        "e": 45.2
+      },
+      {
+        "w": "A",
+        "s": 45.2,
+        "e": 45.31
+      },
+      {
+        "w": "través",
+        "s": 45.31,
+        "e": 45.71
+      },
+      {
+        "w": "de",
+        "s": 45.71,
+        "e": 45.88
+      },
+      {
+        "w": "las",
+        "s": 45.88,
+        "e": 46.11
+      },
+      {
+        "w": "arterias",
+        "s": 46.11,
+        "e": 46.63
+      },
+      {
+        "w": "de",
+        "s": 46.63,
+        "e": 46.8
+      },
+      {
+        "w": "la",
+        "s": 46.8,
+        "e": 46.97
+      },
+      {
+        "w": "Ruta",
+        "s": 46.97,
+        "e": 47.26
+      },
+      {
+        "w": "de",
+        "s": 47.26,
+        "e": 47.43
+      },
+      {
+        "w": "la",
+        "s": 47.43,
+        "e": 47.6
+      },
+      {
+        "w": "Seda,",
+        "s": 47.6,
+        "e": 47.94
+      },
+      {
+        "w": "donde",
+        "s": 47.94,
+        "e": 48.29
+      },
+      {
+        "w": "caravanas",
+        "s": 48.29,
+        "e": 48.86
+      },
+      {
+        "w": "de",
+        "s": 48.86,
+        "e": 49.03
+      },
+      {
+        "w": "camellos",
+        "s": 49.03,
+        "e": 49.54
+      },
+      {
+        "w": "y",
+        "s": 49.54,
+        "e": 49.66
+      },
+      {
+        "w": "mercaderes",
+        "s": 49.66,
+        "e": 50.29
+      },
+      {
+        "w": "conectaban",
+        "s": 50.29,
+        "e": 50.92
+      },
+      {
+        "w": "China",
+        "s": 50.92,
+        "e": 51.26
+      },
+      {
+        "w": "con",
+        "s": 51.26,
+        "e": 51.49
+      },
+      {
+        "w": "el",
+        "s": 51.49,
+        "e": 51.66
+      },
+      {
+        "w": "Mediterráneo",
+        "s": 51.66,
+        "e": 52.4
+      },
+      {
+        "w": "a",
+        "s": 52.4,
+        "e": 52.52
+      },
+      {
+        "w": "una",
+        "s": 52.52,
+        "e": 52.75
+      },
+      {
+        "w": "velocidad",
+        "s": 52.75,
+        "e": 53.32
+      },
+      {
+        "w": "sin",
+        "s": 53.32,
+        "e": 53.55
+      },
+      {
+        "w": "precedentes",
+        "s": 53.55,
+        "e": 54.23
+      },
+      {
+        "w": "en",
+        "s": 54.23,
+        "e": 54.41
+      },
+      {
+        "w": "la",
+        "s": 54.41,
+        "e": 54.58
+      },
+      {
+        "w": "Edad",
+        "s": 54.58,
+        "e": 54.86
+      },
+      {
+        "w": "Media,",
+        "s": 54.86,
+        "e": 55.26
+      },
+      {
+        "w": "la",
+        "s": 55.26,
+        "e": 55.44
+      },
+      {
+        "w": "enfermedad",
+        "s": 55.44,
+        "e": 56.07
+      },
+      {
+        "w": "viajó",
+        "s": 56.07,
+        "e": 56.41
+      },
+      {
+        "w": "oculta",
+        "s": 56.41,
+        "e": 56.81
+      },
+      {
+        "w": "en",
+        "s": 56.81,
+        "e": 56.98
+      },
+      {
+        "w": "fardos",
+        "s": 56.98,
+        "e": 57.38
+      },
+      {
+        "w": "de",
+        "s": 57.38,
+        "e": 57.55
+      },
+      {
+        "w": "tela,",
+        "s": 57.55,
+        "e": 57.9
+      },
+      {
+        "w": "grano",
+        "s": 57.9,
+        "e": 58.24
+      },
+      {
+        "w": "y",
+        "s": 58.24,
+        "e": 58.35
+      },
+      {
+        "w": "pieles",
+        "s": 58.35,
+        "e": 58.75
+      },
+      {
+        "w": "rumbo",
+        "s": 58.75,
+        "e": 59.1
+      },
+      {
+        "w": "a",
+        "s": 59.1,
+        "e": 59.21
+      },
+      {
+        "w": "las",
+        "s": 59.21,
+        "e": 59.44
+      },
+      {
+        "w": "puertas",
+        "s": 59.44,
+        "e": 59.9
+      },
+      {
+        "w": "de",
+        "s": 59.9,
+        "e": 60.07
+      },
+      {
+        "w": "Europa.",
+        "s": 60.07,
+        "e": 60.53
+      }
+    ]
+  },
+  "acto2": {
+    "title": "El asedio de Caffa: Guerra biológica",
+    "text": "Año mil trescientos cuarenta y seis. En la península de Crimea, a orillas del mar Negro, el enclave comercial genovés de Caffa resiste el asedio del ejército mongol de la Horda de Oro, comandado por Jani Beg. Durante meses, las murallas de piedra detienen cada ataque. Pero entonces, un enemigo invisible invade el campamento sitiador. Miles de soldados mongoles comienzan a caer fulminados por la peste. Con su ejército diezmado y a punto de levantar el sitio, Jani Beg toma una decisión desesperada que pasaría a la historia como uno de los primeros episodios registrados de guerra biológica: ordena cargar los cadáveres infectados de sus propios hombres en las catapultas y lanzarlos por encima de las murallas hacia el interior de la ciudad. El hedor y la infección se propagan con rapidez por las calles estrechas de Caffa. Aterrorizados, decenas de mercaderes genoveses abordan sus galeras y zarpan a toda vela hacia Constantinopla y los puertos de Italia, llevando sin saberlo la sentencia de muerte de Europa en las bodegas de sus barcos.",
+    "audio_duration": 61.85,
+    "render_duration": 62.85,
+    "words": [
+      {
+        "w": "Año",
+        "s": 0.0,
+        "e": 0.24
+      },
+      {
+        "w": "mil",
+        "s": 0.24,
+        "e": 0.47
+      },
+      {
+        "w": "trescientos",
+        "s": 0.47,
+        "e": 1.18
+      },
+      {
+        "w": "cuarenta",
+        "s": 1.18,
+        "e": 1.71
+      },
+      {
+        "w": "y",
+        "s": 1.71,
+        "e": 1.83
+      },
+      {
+        "w": "seis.",
+        "s": 1.83,
+        "e": 2.19
+      },
+      {
+        "w": "En",
+        "s": 2.19,
+        "e": 2.36
+      },
+      {
+        "w": "la",
+        "s": 2.36,
+        "e": 2.54
+      },
+      {
+        "w": "península",
+        "s": 2.54,
+        "e": 3.13
+      },
+      {
+        "w": "de",
+        "s": 3.13,
+        "e": 3.31
+      },
+      {
+        "w": "Crimea,",
+        "s": 3.31,
+        "e": 3.78
+      },
+      {
+        "w": "a",
+        "s": 3.78,
+        "e": 3.9
+      },
+      {
+        "w": "orillas",
+        "s": 3.9,
+        "e": 4.37
+      },
+      {
+        "w": "del",
+        "s": 4.37,
+        "e": 4.61
+      },
+      {
+        "w": "mar",
+        "s": 4.61,
+        "e": 4.84
+      },
+      {
+        "w": "Negro,",
+        "s": 4.84,
+        "e": 5.26
+      },
+      {
+        "w": "el",
+        "s": 5.26,
+        "e": 5.43
+      },
+      {
+        "w": "enclave",
+        "s": 5.43,
+        "e": 5.91
+      },
+      {
+        "w": "comercial",
+        "s": 5.91,
+        "e": 6.5
+      },
+      {
+        "w": "genovés",
+        "s": 6.5,
+        "e": 6.97
+      },
+      {
+        "w": "de",
+        "s": 6.97,
+        "e": 7.15
+      },
+      {
+        "w": "Caffa",
+        "s": 7.15,
+        "e": 7.5
+      },
+      {
+        "w": "resiste",
+        "s": 7.5,
+        "e": 7.97
+      },
+      {
+        "w": "el",
+        "s": 7.97,
+        "e": 8.15
+      },
+      {
+        "w": "asedio",
+        "s": 8.15,
+        "e": 8.57
+      },
+      {
+        "w": "del",
+        "s": 8.57,
+        "e": 8.8
+      },
+      {
+        "w": "ejército",
+        "s": 8.8,
+        "e": 9.33
+      },
+      {
+        "w": "mongol",
+        "s": 9.33,
+        "e": 9.75
+      },
+      {
+        "w": "de",
+        "s": 9.75,
+        "e": 9.92
+      },
+      {
+        "w": "la",
+        "s": 9.92,
+        "e": 10.1
+      },
+      {
+        "w": "Horda",
+        "s": 10.1,
+        "e": 10.46
+      },
+      {
+        "w": "de",
+        "s": 10.46,
+        "e": 10.63
+      },
+      {
+        "w": "Oro,",
+        "s": 10.63,
+        "e": 10.93
+      },
+      {
+        "w": "comandado",
+        "s": 10.93,
+        "e": 11.52
+      },
+      {
+        "w": "por",
+        "s": 11.52,
+        "e": 11.76
+      },
+      {
+        "w": "Jani",
+        "s": 11.76,
+        "e": 12.05
+      },
+      {
+        "w": "Beg.",
+        "s": 12.05,
+        "e": 12.35
+      },
+      {
+        "w": "Durante",
+        "s": 12.35,
+        "e": 12.82
+      },
+      {
+        "w": "meses,",
+        "s": 12.82,
+        "e": 13.23
+      },
+      {
+        "w": "las",
+        "s": 13.23,
+        "e": 13.47
+      },
+      {
+        "w": "murallas",
+        "s": 13.47,
+        "e": 14.0
+      },
+      {
+        "w": "de",
+        "s": 14.0,
+        "e": 14.18
+      },
+      {
+        "w": "piedra",
+        "s": 14.18,
+        "e": 14.59
+      },
+      {
+        "w": "detienen",
+        "s": 14.59,
+        "e": 15.12
+      },
+      {
+        "w": "cada",
+        "s": 15.12,
+        "e": 15.42
+      },
+      {
+        "w": "ataque.",
+        "s": 15.42,
+        "e": 15.89
+      },
+      {
+        "w": "Pero",
+        "s": 15.89,
+        "e": 16.19
+      },
+      {
+        "w": "entonces,",
+        "s": 16.19,
+        "e": 16.78
+      },
+      {
+        "w": "un",
+        "s": 16.78,
+        "e": 16.95
+      },
+      {
+        "w": "enemigo",
+        "s": 16.95,
+        "e": 17.43
+      },
+      {
+        "w": "invisible",
+        "s": 17.43,
+        "e": 18.02
+      },
+      {
+        "w": "invade",
+        "s": 18.02,
+        "e": 18.43
+      },
+      {
+        "w": "el",
+        "s": 18.43,
+        "e": 18.61
+      },
+      {
+        "w": "campamento",
+        "s": 18.61,
+        "e": 19.26
+      },
+      {
+        "w": "sitiador.",
+        "s": 19.26,
+        "e": 19.85
+      },
+      {
+        "w": "Miles",
+        "s": 19.85,
+        "e": 20.2
+      },
+      {
+        "w": "de",
+        "s": 20.2,
+        "e": 20.38
+      },
+      {
+        "w": "soldados",
+        "s": 20.38,
+        "e": 20.91
+      },
+      {
+        "w": "mongoles",
+        "s": 20.91,
+        "e": 21.44
+      },
+      {
+        "w": "comienzan",
+        "s": 21.44,
+        "e": 22.03
+      },
+      {
+        "w": "a",
+        "s": 22.03,
+        "e": 22.15
+      },
+      {
+        "w": "caer",
+        "s": 22.15,
+        "e": 22.45
+      },
+      {
+        "w": "fulminados",
+        "s": 22.45,
+        "e": 23.1
+      },
+      {
+        "w": "por",
+        "s": 23.1,
+        "e": 23.33
+      },
+      {
+        "w": "la",
+        "s": 23.33,
+        "e": 23.51
+      },
+      {
+        "w": "peste.",
+        "s": 23.51,
+        "e": 23.92
+      },
+      {
+        "w": "Con",
+        "s": 23.92,
+        "e": 24.16
+      },
+      {
+        "w": "su",
+        "s": 24.16,
+        "e": 24.34
+      },
+      {
+        "w": "ejército",
+        "s": 24.34,
+        "e": 24.87
+      },
+      {
+        "w": "diezmado",
+        "s": 24.87,
+        "e": 25.4
+      },
+      {
+        "w": "y",
+        "s": 25.4,
+        "e": 25.52
+      },
+      {
+        "w": "a",
+        "s": 25.52,
+        "e": 25.64
+      },
+      {
+        "w": "punto",
+        "s": 25.64,
+        "e": 25.99
+      },
+      {
+        "w": "de",
+        "s": 25.99,
+        "e": 26.17
+      },
+      {
+        "w": "levantar",
+        "s": 26.17,
+        "e": 26.7
+      },
+      {
+        "w": "el",
+        "s": 26.7,
+        "e": 26.88
+      },
+      {
+        "w": "sitio,",
+        "s": 26.88,
+        "e": 27.29
+      },
+      {
+        "w": "Jani",
+        "s": 27.29,
+        "e": 27.59
+      },
+      {
+        "w": "Beg",
+        "s": 27.59,
+        "e": 27.82
+      },
+      {
+        "w": "toma",
+        "s": 27.82,
+        "e": 28.12
+      },
+      {
+        "w": "una",
+        "s": 28.12,
+        "e": 28.35
+      },
+      {
+        "w": "decisión",
+        "s": 28.35,
+        "e": 28.89
+      },
+      {
+        "w": "desesperada",
+        "s": 28.89,
+        "e": 29.59
+      },
+      {
+        "w": "que",
+        "s": 29.59,
+        "e": 29.83
+      },
+      {
+        "w": "pasaría",
+        "s": 29.83,
+        "e": 30.3
+      },
+      {
+        "w": "a",
+        "s": 30.3,
+        "e": 30.42
+      },
+      {
+        "w": "la",
+        "s": 30.42,
+        "e": 30.6
+      },
+      {
+        "w": "historia",
+        "s": 30.6,
+        "e": 31.13
+      },
+      {
+        "w": "como",
+        "s": 31.13,
+        "e": 31.43
+      },
+      {
+        "w": "uno",
+        "s": 31.43,
+        "e": 31.66
+      },
+      {
+        "w": "de",
+        "s": 31.66,
+        "e": 31.84
+      },
+      {
+        "w": "los",
+        "s": 31.84,
+        "e": 32.08
+      },
+      {
+        "w": "primeros",
+        "s": 32.08,
+        "e": 32.61
+      },
+      {
+        "w": "episodios",
+        "s": 32.61,
+        "e": 33.2
+      },
+      {
+        "w": "registrados",
+        "s": 33.2,
+        "e": 33.91
+      },
+      {
+        "w": "de",
+        "s": 33.91,
+        "e": 34.08
+      },
+      {
+        "w": "guerra",
+        "s": 34.08,
+        "e": 34.5
+      },
+      {
+        "w": "biológica:",
+        "s": 34.5,
+        "e": 35.15
+      },
+      {
+        "w": "ordena",
+        "s": 35.15,
+        "e": 35.56
+      },
+      {
+        "w": "cargar",
+        "s": 35.56,
+        "e": 35.97
+      },
+      {
+        "w": "los",
+        "s": 35.97,
+        "e": 36.21
+      },
+      {
+        "w": "cadáveres",
+        "s": 36.21,
+        "e": 36.8
+      },
+      {
+        "w": "infectados",
+        "s": 36.8,
+        "e": 37.45
+      },
+      {
+        "w": "de",
+        "s": 37.45,
+        "e": 37.63
+      },
+      {
+        "w": "sus",
+        "s": 37.63,
+        "e": 37.86
+      },
+      {
+        "w": "propios",
+        "s": 37.86,
+        "e": 38.34
+      },
+      {
+        "w": "hombres",
+        "s": 38.34,
+        "e": 38.81
+      },
+      {
+        "w": "en",
+        "s": 38.81,
+        "e": 38.99
+      },
+      {
+        "w": "las",
+        "s": 38.99,
+        "e": 39.22
+      },
+      {
+        "w": "catapultas",
+        "s": 39.22,
+        "e": 39.87
+      },
+      {
+        "w": "y",
+        "s": 39.87,
+        "e": 39.99
+      },
+      {
+        "w": "lanzarlos",
+        "s": 39.99,
+        "e": 40.58
+      },
+      {
+        "w": "por",
+        "s": 40.58,
+        "e": 40.82
+      },
+      {
+        "w": "encima",
+        "s": 40.82,
+        "e": 41.23
+      },
+      {
+        "w": "de",
+        "s": 41.23,
+        "e": 41.41
+      },
+      {
+        "w": "las",
+        "s": 41.41,
+        "e": 41.65
+      },
+      {
+        "w": "murallas",
+        "s": 41.65,
+        "e": 42.18
+      },
+      {
+        "w": "hacia",
+        "s": 42.18,
+        "e": 42.53
+      },
+      {
+        "w": "el",
+        "s": 42.53,
+        "e": 42.71
+      },
+      {
+        "w": "interior",
+        "s": 42.71,
+        "e": 43.24
+      },
+      {
+        "w": "de",
+        "s": 43.24,
+        "e": 43.42
+      },
+      {
+        "w": "la",
+        "s": 43.42,
+        "e": 43.59
+      },
+      {
+        "w": "ciudad.",
+        "s": 43.59,
+        "e": 44.07
+      },
+      {
+        "w": "El",
+        "s": 44.07,
+        "e": 44.24
+      },
+      {
+        "w": "hedor",
+        "s": 44.24,
+        "e": 44.6
+      },
+      {
+        "w": "y",
+        "s": 44.6,
+        "e": 44.72
+      },
+      {
+        "w": "la",
+        "s": 44.72,
+        "e": 44.89
+      },
+      {
+        "w": "infección",
+        "s": 44.89,
+        "e": 45.49
+      },
+      {
+        "w": "se",
+        "s": 45.49,
+        "e": 45.66
+      },
+      {
+        "w": "propagan",
+        "s": 45.66,
+        "e": 46.19
+      },
+      {
+        "w": "con",
+        "s": 46.19,
+        "e": 46.43
+      },
+      {
+        "w": "rapidez",
+        "s": 46.43,
+        "e": 46.9
+      },
+      {
+        "w": "por",
+        "s": 46.9,
+        "e": 47.14
+      },
+      {
+        "w": "las",
+        "s": 47.14,
+        "e": 47.38
+      },
+      {
+        "w": "calles",
+        "s": 47.38,
+        "e": 47.79
+      },
+      {
+        "w": "estrechas",
+        "s": 47.79,
+        "e": 48.38
+      },
+      {
+        "w": "de",
+        "s": 48.38,
+        "e": 48.56
+      },
+      {
+        "w": "Caffa.",
+        "s": 48.56,
+        "e": 48.97
+      },
+      {
+        "w": "Aterrorizados,",
+        "s": 48.97,
+        "e": 49.86
+      },
+      {
+        "w": "decenas",
+        "s": 49.86,
+        "e": 50.33
+      },
+      {
+        "w": "de",
+        "s": 50.33,
+        "e": 50.51
+      },
+      {
+        "w": "mercaderes",
+        "s": 50.51,
+        "e": 51.16
+      },
+      {
+        "w": "genoveses",
+        "s": 51.16,
+        "e": 51.75
+      },
+      {
+        "w": "abordan",
+        "s": 51.75,
+        "e": 52.22
+      },
+      {
+        "w": "sus",
+        "s": 52.22,
+        "e": 52.46
+      },
+      {
+        "w": "galeras",
+        "s": 52.46,
+        "e": 52.93
+      },
+      {
+        "w": "y",
+        "s": 52.93,
+        "e": 53.05
+      },
+      {
+        "w": "zarpan",
+        "s": 53.05,
+        "e": 53.46
+      },
+      {
+        "w": "a",
+        "s": 53.46,
+        "e": 53.58
+      },
+      {
+        "w": "toda",
+        "s": 53.58,
+        "e": 53.87
+      },
+      {
+        "w": "vela",
+        "s": 53.87,
+        "e": 54.17
+      },
+      {
+        "w": "hacia",
+        "s": 54.17,
+        "e": 54.52
+      },
+      {
+        "w": "Constantinopla",
+        "s": 54.52,
+        "e": 55.41
+      },
+      {
+        "w": "y",
+        "s": 55.41,
+        "e": 55.53
+      },
+      {
+        "w": "los",
+        "s": 55.53,
+        "e": 55.76
+      },
+      {
+        "w": "puertos",
+        "s": 55.76,
+        "e": 56.24
+      },
+      {
+        "w": "de",
+        "s": 56.24,
+        "e": 56.41
+      },
+      {
+        "w": "Italia,",
+        "s": 56.41,
+        "e": 56.89
+      },
+      {
+        "w": "llevando",
+        "s": 56.89,
+        "e": 57.42
+      },
+      {
+        "w": "sin",
+        "s": 57.42,
+        "e": 57.65
+      },
+      {
+        "w": "saberlo",
+        "s": 57.65,
+        "e": 58.13
+      },
+      {
+        "w": "la",
+        "s": 58.13,
+        "e": 58.3
+      },
+      {
+        "w": "sentencia",
+        "s": 58.3,
+        "e": 58.89
+      },
+      {
+        "w": "de",
+        "s": 58.89,
+        "e": 59.07
+      },
+      {
+        "w": "muerte",
+        "s": 59.07,
+        "e": 59.49
+      },
+      {
+        "w": "de",
+        "s": 59.49,
+        "e": 59.66
+      },
+      {
+        "w": "Europa",
+        "s": 59.66,
+        "e": 60.08
+      },
+      {
+        "w": "en",
+        "s": 60.08,
+        "e": 60.25
+      },
+      {
+        "w": "las",
+        "s": 60.25,
+        "e": 60.49
+      },
+      {
+        "w": "bodegas",
+        "s": 60.49,
+        "e": 60.96
+      },
+      {
+        "w": "de",
+        "s": 60.96,
+        "e": 61.14
+      },
+      {
+        "w": "sus",
+        "s": 61.14,
+        "e": 61.38
+      },
+      {
+        "w": "barcos.",
+        "s": 61.38,
+        "e": 61.85
+      }
+    ]
+  },
+  "acto3": {
+    "title": "La expansión mes a mes (1347–1350)",
+    "text": "A partir del otoño de mil trescientos cuarenta y siete, el avance de la Peste Negra sigue la geometría exacta del comercio marítimo y fluvial europeo. En noviembre llega a Marsella, la puerta de entrada al reino de Francia. En enero de mil trescientos cuarenta y ocho golpea Venecia y Génova, las dos superpotencias navales del Mediterráneo. En marzo arrasa Florencia, donde el cronista Giovanni Boccaccio describe cómo los ciudadanos caen muertos en plena calle y las fosas comunes se excavan en capas como lasaña. Para junio de ese mismo año, la plaga cruza el canal de la Mancha hacia el sur de Inglaterra, paralizando Londres en otoño. En mil trescientos cuarenta y nueve alcanza Escandinavia a bordo de un barco lanero inglés que encalla frente a Bergen, en Noruega, con toda su tripulación muerta. En apenas treinta y seis meses, desde el Mediterráneo hasta el círculo polar ártico, ciudades que tardaron siglos en crecer quedan reducidas a aldeas fantasma en cuestión de semanas.",
+    "audio_duration": 57.91,
+    "render_duration": 58.91,
+    "words": [
+      {
+        "w": "A",
+        "s": 0.0,
+        "e": 0.12
+      },
+      {
+        "w": "partir",
+        "s": 0.12,
+        "e": 0.53
+      },
+      {
+        "w": "del",
+        "s": 0.53,
+        "e": 0.76
+      },
+      {
+        "w": "otoño",
+        "s": 0.76,
+        "e": 1.11
+      },
+      {
+        "w": "de",
+        "s": 1.11,
+        "e": 1.29
+      },
+      {
+        "w": "mil",
+        "s": 1.29,
+        "e": 1.53
+      },
+      {
+        "w": "trescientos",
+        "s": 1.53,
+        "e": 2.23
+      },
+      {
+        "w": "cuarenta",
+        "s": 2.23,
+        "e": 2.76
+      },
+      {
+        "w": "y",
+        "s": 2.76,
+        "e": 2.88
+      },
+      {
+        "w": "siete,",
+        "s": 2.88,
+        "e": 3.29
+      },
+      {
+        "w": "el",
+        "s": 3.29,
+        "e": 3.46
+      },
+      {
+        "w": "avance",
+        "s": 3.46,
+        "e": 3.87
+      },
+      {
+        "w": "de",
+        "s": 3.87,
+        "e": 4.05
+      },
+      {
+        "w": "la",
+        "s": 4.05,
+        "e": 4.22
+      },
+      {
+        "w": "Peste",
+        "s": 4.22,
+        "e": 4.58
+      },
+      {
+        "w": "Negra",
+        "s": 4.58,
+        "e": 4.93
+      },
+      {
+        "w": "sigue",
+        "s": 4.93,
+        "e": 5.28
+      },
+      {
+        "w": "la",
+        "s": 5.28,
+        "e": 5.46
+      },
+      {
+        "w": "geometría",
+        "s": 5.46,
+        "e": 6.04
+      },
+      {
+        "w": "exacta",
+        "s": 6.04,
+        "e": 6.45
+      },
+      {
+        "w": "del",
+        "s": 6.45,
+        "e": 6.69
+      },
+      {
+        "w": "comercio",
+        "s": 6.69,
+        "e": 7.22
+      },
+      {
+        "w": "marítimo",
+        "s": 7.22,
+        "e": 7.75
+      },
+      {
+        "w": "y",
+        "s": 7.75,
+        "e": 7.86
+      },
+      {
+        "w": "fluvial",
+        "s": 7.86,
+        "e": 8.33
+      },
+      {
+        "w": "europeo.",
+        "s": 8.33,
+        "e": 8.86
+      },
+      {
+        "w": "En",
+        "s": 8.86,
+        "e": 9.04
+      },
+      {
+        "w": "noviembre",
+        "s": 9.04,
+        "e": 9.62
+      },
+      {
+        "w": "llega",
+        "s": 9.62,
+        "e": 9.97
+      },
+      {
+        "w": "a",
+        "s": 9.97,
+        "e": 10.09
+      },
+      {
+        "w": "Marsella,",
+        "s": 10.09,
+        "e": 10.68
+      },
+      {
+        "w": "la",
+        "s": 10.68,
+        "e": 10.85
+      },
+      {
+        "w": "puerta",
+        "s": 10.85,
+        "e": 11.27
+      },
+      {
+        "w": "de",
+        "s": 11.27,
+        "e": 11.44
+      },
+      {
+        "w": "entrada",
+        "s": 11.44,
+        "e": 11.91
+      },
+      {
+        "w": "al",
+        "s": 11.91,
+        "e": 12.09
+      },
+      {
+        "w": "reino",
+        "s": 12.09,
+        "e": 12.44
+      },
+      {
+        "w": "de",
+        "s": 12.44,
+        "e": 12.62
+      },
+      {
+        "w": "Francia.",
+        "s": 12.62,
+        "e": 13.14
+      },
+      {
+        "w": "En",
+        "s": 13.14,
+        "e": 13.32
+      },
+      {
+        "w": "enero",
+        "s": 13.32,
+        "e": 13.67
+      },
+      {
+        "w": "de",
+        "s": 13.67,
+        "e": 13.85
+      },
+      {
+        "w": "mil",
+        "s": 13.85,
+        "e": 14.08
+      },
+      {
+        "w": "trescientos",
+        "s": 14.08,
+        "e": 14.79
+      },
+      {
+        "w": "cuarenta",
+        "s": 14.79,
+        "e": 15.31
+      },
+      {
+        "w": "y",
+        "s": 15.31,
+        "e": 15.43
+      },
+      {
+        "w": "ocho",
+        "s": 15.43,
+        "e": 15.72
+      },
+      {
+        "w": "golpea",
+        "s": 15.72,
+        "e": 16.14
+      },
+      {
+        "w": "Venecia",
+        "s": 16.14,
+        "e": 16.6
+      },
+      {
+        "w": "y",
+        "s": 16.6,
+        "e": 16.72
+      },
+      {
+        "w": "Génova,",
+        "s": 16.72,
+        "e": 17.19
+      },
+      {
+        "w": "las",
+        "s": 17.19,
+        "e": 17.43
+      },
+      {
+        "w": "dos",
+        "s": 17.43,
+        "e": 17.66
+      },
+      {
+        "w": "superpotencias",
+        "s": 17.66,
+        "e": 18.54
+      },
+      {
+        "w": "navales",
+        "s": 18.54,
+        "e": 19.01
+      },
+      {
+        "w": "del",
+        "s": 19.01,
+        "e": 19.25
+      },
+      {
+        "w": "Mediterráneo.",
+        "s": 19.25,
+        "e": 20.07
+      },
+      {
+        "w": "En",
+        "s": 20.07,
+        "e": 20.24
+      },
+      {
+        "w": "marzo",
+        "s": 20.24,
+        "e": 20.59
+      },
+      {
+        "w": "arrasa",
+        "s": 20.59,
+        "e": 21.01
+      },
+      {
+        "w": "Florencia,",
+        "s": 21.01,
+        "e": 21.65
+      },
+      {
+        "w": "donde",
+        "s": 21.65,
+        "e": 22.0
+      },
+      {
+        "w": "el",
+        "s": 22.0,
+        "e": 22.18
+      },
+      {
+        "w": "cronista",
+        "s": 22.18,
+        "e": 22.71
+      },
+      {
+        "w": "Giovanni",
+        "s": 22.71,
+        "e": 23.24
+      },
+      {
+        "w": "Boccaccio",
+        "s": 23.24,
+        "e": 23.82
+      },
+      {
+        "w": "describe",
+        "s": 23.82,
+        "e": 24.35
+      },
+      {
+        "w": "cómo",
+        "s": 24.35,
+        "e": 24.64
+      },
+      {
+        "w": "los",
+        "s": 24.64,
+        "e": 24.88
+      },
+      {
+        "w": "ciudadanos",
+        "s": 24.88,
+        "e": 25.52
+      },
+      {
+        "w": "caen",
+        "s": 25.52,
+        "e": 25.82
+      },
+      {
+        "w": "muertos",
+        "s": 25.82,
+        "e": 26.29
+      },
+      {
+        "w": "en",
+        "s": 26.29,
+        "e": 26.46
+      },
+      {
+        "w": "plena",
+        "s": 26.46,
+        "e": 26.81
+      },
+      {
+        "w": "calle",
+        "s": 26.81,
+        "e": 27.17
+      },
+      {
+        "w": "y",
+        "s": 27.17,
+        "e": 27.28
+      },
+      {
+        "w": "las",
+        "s": 27.28,
+        "e": 27.52
+      },
+      {
+        "w": "fosas",
+        "s": 27.52,
+        "e": 27.87
+      },
+      {
+        "w": "comunes",
+        "s": 27.87,
+        "e": 28.34
+      },
+      {
+        "w": "se",
+        "s": 28.34,
+        "e": 28.52
+      },
+      {
+        "w": "excavan",
+        "s": 28.52,
+        "e": 28.99
+      },
+      {
+        "w": "en",
+        "s": 28.99,
+        "e": 29.16
+      },
+      {
+        "w": "capas",
+        "s": 29.16,
+        "e": 29.51
+      },
+      {
+        "w": "como",
+        "s": 29.51,
+        "e": 29.81
+      },
+      {
+        "w": "lasaña.",
+        "s": 29.81,
+        "e": 30.28
+      },
+      {
+        "w": "Para",
+        "s": 30.28,
+        "e": 30.57
+      },
+      {
+        "w": "junio",
+        "s": 30.57,
+        "e": 30.92
+      },
+      {
+        "w": "de",
+        "s": 30.92,
+        "e": 31.1
+      },
+      {
+        "w": "ese",
+        "s": 31.1,
+        "e": 31.33
+      },
+      {
+        "w": "mismo",
+        "s": 31.33,
+        "e": 31.68
+      },
+      {
+        "w": "año,",
+        "s": 31.68,
+        "e": 31.98
+      },
+      {
+        "w": "la",
+        "s": 31.98,
+        "e": 32.15
+      },
+      {
+        "w": "plaga",
+        "s": 32.15,
+        "e": 32.51
+      },
+      {
+        "w": "cruza",
+        "s": 32.51,
+        "e": 32.86
+      },
+      {
+        "w": "el",
+        "s": 32.86,
+        "e": 33.03
+      },
+      {
+        "w": "canal",
+        "s": 33.03,
+        "e": 33.39
+      },
+      {
+        "w": "de",
+        "s": 33.39,
+        "e": 33.56
+      },
+      {
+        "w": "la",
+        "s": 33.56,
+        "e": 33.74
+      },
+      {
+        "w": "Mancha",
+        "s": 33.74,
+        "e": 34.15
+      },
+      {
+        "w": "hacia",
+        "s": 34.15,
+        "e": 34.5
+      },
+      {
+        "w": "el",
+        "s": 34.5,
+        "e": 34.68
+      },
+      {
+        "w": "sur",
+        "s": 34.68,
+        "e": 34.91
+      },
+      {
+        "w": "de",
+        "s": 34.91,
+        "e": 35.09
+      },
+      {
+        "w": "Inglaterra,",
+        "s": 35.09,
+        "e": 35.79
+      },
+      {
+        "w": "paralizando",
+        "s": 35.79,
+        "e": 36.5
+      },
+      {
+        "w": "Londres",
+        "s": 36.5,
+        "e": 36.97
+      },
+      {
+        "w": "en",
+        "s": 36.97,
+        "e": 37.14
+      },
+      {
+        "w": "otoño.",
+        "s": 37.14,
+        "e": 37.55
+      },
+      {
+        "w": "En",
+        "s": 37.55,
+        "e": 37.73
+      },
+      {
+        "w": "mil",
+        "s": 37.73,
+        "e": 37.96
+      },
+      {
+        "w": "trescientos",
+        "s": 37.96,
+        "e": 38.67
+      },
+      {
+        "w": "cuarenta",
+        "s": 38.67,
+        "e": 39.19
+      },
+      {
+        "w": "y",
+        "s": 39.19,
+        "e": 39.31
+      },
+      {
+        "w": "nueve",
+        "s": 39.31,
+        "e": 39.66
+      },
+      {
+        "w": "alcanza",
+        "s": 39.66,
+        "e": 40.13
+      },
+      {
+        "w": "Escandinavia",
+        "s": 40.13,
+        "e": 40.9
+      },
+      {
+        "w": "a",
+        "s": 40.9,
+        "e": 41.01
+      },
+      {
+        "w": "bordo",
+        "s": 41.01,
+        "e": 41.37
+      },
+      {
+        "w": "de",
+        "s": 41.37,
+        "e": 41.54
+      },
+      {
+        "w": "un",
+        "s": 41.54,
+        "e": 41.72
+      },
+      {
+        "w": "barco",
+        "s": 41.72,
+        "e": 42.07
+      },
+      {
+        "w": "lanero",
+        "s": 42.07,
+        "e": 42.48
+      },
+      {
+        "w": "inglés",
+        "s": 42.48,
+        "e": 42.89
+      },
+      {
+        "w": "que",
+        "s": 42.89,
+        "e": 43.13
+      },
+      {
+        "w": "encalla",
+        "s": 43.13,
+        "e": 43.6
+      },
+      {
+        "w": "frente",
+        "s": 43.6,
+        "e": 44.01
+      },
+      {
+        "w": "a",
+        "s": 44.01,
+        "e": 44.12
+      },
+      {
+        "w": "Bergen,",
+        "s": 44.12,
+        "e": 44.59
+      },
+      {
+        "w": "en",
+        "s": 44.59,
+        "e": 44.77
+      },
+      {
+        "w": "Noruega,",
+        "s": 44.77,
+        "e": 45.3
+      },
+      {
+        "w": "con",
+        "s": 45.3,
+        "e": 45.53
+      },
+      {
+        "w": "toda",
+        "s": 45.53,
+        "e": 45.82
+      },
+      {
+        "w": "su",
+        "s": 45.82,
+        "e": 46.0
+      },
+      {
+        "w": "tripulación",
+        "s": 46.0,
+        "e": 46.71
+      },
+      {
+        "w": "muerta.",
+        "s": 46.71,
+        "e": 47.17
+      },
+      {
+        "w": "En",
+        "s": 47.17,
+        "e": 47.35
+      },
+      {
+        "w": "apenas",
+        "s": 47.35,
+        "e": 47.76
+      },
+      {
+        "w": "treinta",
+        "s": 47.76,
+        "e": 48.23
+      },
+      {
+        "w": "y",
+        "s": 48.23,
+        "e": 48.35
+      },
+      {
+        "w": "seis",
+        "s": 48.35,
+        "e": 48.64
+      },
+      {
+        "w": "meses,",
+        "s": 48.64,
+        "e": 49.05
+      },
+      {
+        "w": "desde",
+        "s": 49.05,
+        "e": 49.4
+      },
+      {
+        "w": "el",
+        "s": 49.4,
+        "e": 49.58
+      },
+      {
+        "w": "Mediterráneo",
+        "s": 49.58,
+        "e": 50.34
+      },
+      {
+        "w": "hasta",
+        "s": 50.34,
+        "e": 50.7
+      },
+      {
+        "w": "el",
+        "s": 50.7,
+        "e": 50.87
+      },
+      {
+        "w": "círculo",
+        "s": 50.87,
+        "e": 51.34
+      },
+      {
+        "w": "polar",
+        "s": 51.34,
+        "e": 51.69
+      },
+      {
+        "w": "ártico,",
+        "s": 51.69,
+        "e": 52.16
+      },
+      {
+        "w": "ciudades",
+        "s": 52.16,
+        "e": 52.69
+      },
+      {
+        "w": "que",
+        "s": 52.69,
+        "e": 52.92
+      },
+      {
+        "w": "tardaron",
+        "s": 52.92,
+        "e": 53.45
+      },
+      {
+        "w": "siglos",
+        "s": 53.45,
+        "e": 53.86
+      },
+      {
+        "w": "en",
+        "s": 53.86,
+        "e": 54.04
+      },
+      {
+        "w": "crecer",
+        "s": 54.04,
+        "e": 54.45
+      },
+      {
+        "w": "quedan",
+        "s": 54.45,
+        "e": 54.86
+      },
+      {
+        "w": "reducidas",
+        "s": 54.86,
+        "e": 55.45
+      },
+      {
+        "w": "a",
+        "s": 55.45,
+        "e": 55.57
+      },
+      {
+        "w": "aldeas",
+        "s": 55.57,
+        "e": 55.98
+      },
+      {
+        "w": "fantasma",
+        "s": 55.98,
+        "e": 56.5
+      },
+      {
+        "w": "en",
+        "s": 56.5,
+        "e": 56.68
+      },
+      {
+        "w": "cuestión",
+        "s": 56.68,
+        "e": 57.21
+      },
+      {
+        "w": "de",
+        "s": 57.21,
+        "e": 57.38
+      },
+      {
+        "w": "semanas.",
+        "s": 57.38,
+        "e": 57.91
+      }
+    ]
+  },
+  "acto4": {
+    "title": "Medicina a ciegas y pánico social",
+    "text": "Frente a una catástrofe sin precedentes, la medicina del siglo catorce operaba completamente a ciegas. Los médicos de la Facultad de París atribuyeron la peste a una triple conjunción planetaria de Saturno, Júpiter y Marte ocurrida en mil trescientos cuarenta y cinco, que supuestamente corrompió el aire creando vapores venenosos llamados miasmas. Para purificar el aire, las ciudades encendían hogueras aromáticas, quemaban romero y recomendaban huir rápido, ir lejos y volver tarde. Contrario al mito popular, las famosas máscaras con pico de ave llenas de hierbas no existieron en mil trescientos cuarenta y ocho; fueron inventadas casi tres siglos después, en el siglo diecisiete. Mientras la medicina fallaba, el pánico desató movimientos extremos como los flagelantes, procesiones de miles de penitentes que recorrían Alemania azotándose hasta sangrar para apaciguar la ira divina, y provocó brutales persecuciones contra comunidades judías acusadas falsamente de envenenar los pozos. Sin embargo, en medio del caos nació una innovación sanitaria decisiva: en mil trescientos setenta y siete, la ciudad portuaria de Ragusa, actual Dubrovnik, impuso el aislamiento obligatorio de treinta días —y luego cuarenta— a todos los barcos sospechosos, creando así la palabra y el concepto moderno de cuarentena.",
+    "audio_duration": 75.72,
+    "render_duration": 76.72,
+    "words": [
+      {
+        "w": "Frente",
+        "s": 0.0,
+        "e": 0.4
+      },
+      {
+        "w": "a",
+        "s": 0.4,
+        "e": 0.52
+      },
+      {
+        "w": "una",
+        "s": 0.52,
+        "e": 0.75
+      },
+      {
+        "w": "catástrofe",
+        "s": 0.75,
+        "e": 1.39
+      },
+      {
+        "w": "sin",
+        "s": 1.39,
+        "e": 1.62
+      },
+      {
+        "w": "precedentes,",
+        "s": 1.62,
+        "e": 2.37
+      },
+      {
+        "w": "la",
+        "s": 2.37,
+        "e": 2.54
+      },
+      {
+        "w": "medicina",
+        "s": 2.54,
+        "e": 3.06
+      },
+      {
+        "w": "del",
+        "s": 3.06,
+        "e": 3.29
+      },
+      {
+        "w": "siglo",
+        "s": 3.29,
+        "e": 3.64
+      },
+      {
+        "w": "catorce",
+        "s": 3.64,
+        "e": 4.1
+      },
+      {
+        "w": "operaba",
+        "s": 4.1,
+        "e": 4.57
+      },
+      {
+        "w": "completamente",
+        "s": 4.57,
+        "e": 5.38
+      },
+      {
+        "w": "a",
+        "s": 5.38,
+        "e": 5.49
+      },
+      {
+        "w": "ciegas.",
+        "s": 5.49,
+        "e": 5.95
+      },
+      {
+        "w": "Los",
+        "s": 5.95,
+        "e": 6.18
+      },
+      {
+        "w": "médicos",
+        "s": 6.18,
+        "e": 6.65
+      },
+      {
+        "w": "de",
+        "s": 6.65,
+        "e": 6.82
+      },
+      {
+        "w": "la",
+        "s": 6.82,
+        "e": 6.99
+      },
+      {
+        "w": "Facultad",
+        "s": 6.99,
+        "e": 7.51
+      },
+      {
+        "w": "de",
+        "s": 7.51,
+        "e": 7.69
+      },
+      {
+        "w": "París",
+        "s": 7.69,
+        "e": 8.03
+      },
+      {
+        "w": "atribuyeron",
+        "s": 8.03,
+        "e": 8.73
+      },
+      {
+        "w": "la",
+        "s": 8.73,
+        "e": 8.9
+      },
+      {
+        "w": "peste",
+        "s": 8.9,
+        "e": 9.25
+      },
+      {
+        "w": "a",
+        "s": 9.25,
+        "e": 9.36
+      },
+      {
+        "w": "una",
+        "s": 9.36,
+        "e": 9.6
+      },
+      {
+        "w": "triple",
+        "s": 9.6,
+        "e": 10.0
+      },
+      {
+        "w": "conjunción",
+        "s": 10.0,
+        "e": 10.64
+      },
+      {
+        "w": "planetaria",
+        "s": 10.64,
+        "e": 11.27
+      },
+      {
+        "w": "de",
+        "s": 11.27,
+        "e": 11.44
+      },
+      {
+        "w": "Saturno,",
+        "s": 11.44,
+        "e": 11.96
+      },
+      {
+        "w": "Júpiter",
+        "s": 11.96,
+        "e": 12.43
+      },
+      {
+        "w": "y",
+        "s": 12.43,
+        "e": 12.54
+      },
+      {
+        "w": "Marte",
+        "s": 12.54,
+        "e": 12.89
+      },
+      {
+        "w": "ocurrida",
+        "s": 12.89,
+        "e": 13.41
+      },
+      {
+        "w": "en",
+        "s": 13.41,
+        "e": 13.58
+      },
+      {
+        "w": "mil",
+        "s": 13.58,
+        "e": 13.81
+      },
+      {
+        "w": "trescientos",
+        "s": 13.81,
+        "e": 14.51
+      },
+      {
+        "w": "cuarenta",
+        "s": 14.51,
+        "e": 15.03
+      },
+      {
+        "w": "y",
+        "s": 15.03,
+        "e": 15.14
+      },
+      {
+        "w": "cinco,",
+        "s": 15.14,
+        "e": 15.55
+      },
+      {
+        "w": "que",
+        "s": 15.55,
+        "e": 15.78
+      },
+      {
+        "w": "supuestamente",
+        "s": 15.78,
+        "e": 16.59
+      },
+      {
+        "w": "corrompió",
+        "s": 16.59,
+        "e": 17.17
+      },
+      {
+        "w": "el",
+        "s": 17.17,
+        "e": 17.34
+      },
+      {
+        "w": "aire",
+        "s": 17.34,
+        "e": 17.63
+      },
+      {
+        "w": "creando",
+        "s": 17.63,
+        "e": 18.09
+      },
+      {
+        "w": "vapores",
+        "s": 18.09,
+        "e": 18.55
+      },
+      {
+        "w": "venenosos",
+        "s": 18.55,
+        "e": 19.13
+      },
+      {
+        "w": "llamados",
+        "s": 19.13,
+        "e": 19.65
+      },
+      {
+        "w": "miasmas.",
+        "s": 19.65,
+        "e": 20.17
+      },
+      {
+        "w": "Para",
+        "s": 20.17,
+        "e": 20.46
+      },
+      {
+        "w": "purificar",
+        "s": 20.46,
+        "e": 21.04
+      },
+      {
+        "w": "el",
+        "s": 21.04,
+        "e": 21.21
+      },
+      {
+        "w": "aire,",
+        "s": 21.21,
+        "e": 21.56
+      },
+      {
+        "w": "las",
+        "s": 21.56,
+        "e": 21.79
+      },
+      {
+        "w": "ciudades",
+        "s": 21.79,
+        "e": 22.31
+      },
+      {
+        "w": "encendían",
+        "s": 22.31,
+        "e": 22.89
+      },
+      {
+        "w": "hogueras",
+        "s": 22.89,
+        "e": 23.41
+      },
+      {
+        "w": "aromáticas,",
+        "s": 23.41,
+        "e": 24.1
+      },
+      {
+        "w": "quemaban",
+        "s": 24.1,
+        "e": 24.62
+      },
+      {
+        "w": "romero",
+        "s": 24.62,
+        "e": 25.03
+      },
+      {
+        "w": "y",
+        "s": 25.03,
+        "e": 25.14
+      },
+      {
+        "w": "recomendaban",
+        "s": 25.14,
+        "e": 25.9
+      },
+      {
+        "w": "huir",
+        "s": 25.9,
+        "e": 26.18
+      },
+      {
+        "w": "rápido,",
+        "s": 26.18,
+        "e": 26.65
+      },
+      {
+        "w": "ir",
+        "s": 26.65,
+        "e": 26.82
+      },
+      {
+        "w": "lejos",
+        "s": 26.82,
+        "e": 27.17
+      },
+      {
+        "w": "y",
+        "s": 27.17,
+        "e": 27.28
+      },
+      {
+        "w": "volver",
+        "s": 27.28,
+        "e": 27.69
+      },
+      {
+        "w": "tarde.",
+        "s": 27.69,
+        "e": 28.09
+      },
+      {
+        "w": "Contrario",
+        "s": 28.09,
+        "e": 28.67
+      },
+      {
+        "w": "al",
+        "s": 28.67,
+        "e": 28.84
+      },
+      {
+        "w": "mito",
+        "s": 28.84,
+        "e": 29.13
+      },
+      {
+        "w": "popular,",
+        "s": 29.13,
+        "e": 29.65
+      },
+      {
+        "w": "las",
+        "s": 29.65,
+        "e": 29.88
+      },
+      {
+        "w": "famosas",
+        "s": 29.88,
+        "e": 30.35
+      },
+      {
+        "w": "máscaras",
+        "s": 30.35,
+        "e": 30.87
+      },
+      {
+        "w": "con",
+        "s": 30.87,
+        "e": 31.1
+      },
+      {
+        "w": "pico",
+        "s": 31.1,
+        "e": 31.39
+      },
+      {
+        "w": "de",
+        "s": 31.39,
+        "e": 31.56
+      },
+      {
+        "w": "ave",
+        "s": 31.56,
+        "e": 31.79
+      },
+      {
+        "w": "llenas",
+        "s": 31.79,
+        "e": 32.2
+      },
+      {
+        "w": "de",
+        "s": 32.2,
+        "e": 32.37
+      },
+      {
+        "w": "hierbas",
+        "s": 32.37,
+        "e": 32.83
+      },
+      {
+        "w": "no",
+        "s": 32.83,
+        "e": 33.0
+      },
+      {
+        "w": "existieron",
+        "s": 33.0,
+        "e": 33.64
+      },
+      {
+        "w": "en",
+        "s": 33.64,
+        "e": 33.81
+      },
+      {
+        "w": "mil",
+        "s": 33.81,
+        "e": 34.05
+      },
+      {
+        "w": "trescientos",
+        "s": 34.05,
+        "e": 34.74
+      },
+      {
+        "w": "cuarenta",
+        "s": 34.74,
+        "e": 35.26
+      },
+      {
+        "w": "y",
+        "s": 35.26,
+        "e": 35.37
+      },
+      {
+        "w": "ocho;",
+        "s": 35.37,
+        "e": 35.72
+      },
+      {
+        "w": "fueron",
+        "s": 35.72,
+        "e": 36.13
+      },
+      {
+        "w": "inventadas",
+        "s": 36.13,
+        "e": 36.76
+      },
+      {
+        "w": "casi",
+        "s": 36.76,
+        "e": 37.05
+      },
+      {
+        "w": "tres",
+        "s": 37.05,
+        "e": 37.34
+      },
+      {
+        "w": "siglos",
+        "s": 37.34,
+        "e": 37.74
+      },
+      {
+        "w": "después,",
+        "s": 37.74,
+        "e": 38.26
+      },
+      {
+        "w": "en",
+        "s": 38.26,
+        "e": 38.44
+      },
+      {
+        "w": "el",
+        "s": 38.44,
+        "e": 38.61
+      },
+      {
+        "w": "siglo",
+        "s": 38.61,
+        "e": 38.96
+      },
+      {
+        "w": "diecisiete.",
+        "s": 38.96,
+        "e": 39.65
+      },
+      {
+        "w": "Mientras",
+        "s": 39.65,
+        "e": 40.17
+      },
+      {
+        "w": "la",
+        "s": 40.17,
+        "e": 40.35
+      },
+      {
+        "w": "medicina",
+        "s": 40.35,
+        "e": 40.87
+      },
+      {
+        "w": "fallaba,",
+        "s": 40.87,
+        "e": 41.39
+      },
+      {
+        "w": "el",
+        "s": 41.39,
+        "e": 41.56
+      },
+      {
+        "w": "pánico",
+        "s": 41.56,
+        "e": 41.96
+      },
+      {
+        "w": "desató",
+        "s": 41.96,
+        "e": 42.37
+      },
+      {
+        "w": "movimientos",
+        "s": 42.37,
+        "e": 43.06
+      },
+      {
+        "w": "extremos",
+        "s": 43.06,
+        "e": 43.58
+      },
+      {
+        "w": "como",
+        "s": 43.58,
+        "e": 43.87
+      },
+      {
+        "w": "los",
+        "s": 43.87,
+        "e": 44.1
+      },
+      {
+        "w": "flagelantes,",
+        "s": 44.1,
+        "e": 44.85
+      },
+      {
+        "w": "procesiones",
+        "s": 44.85,
+        "e": 45.55
+      },
+      {
+        "w": "de",
+        "s": 45.55,
+        "e": 45.72
+      },
+      {
+        "w": "miles",
+        "s": 45.72,
+        "e": 46.07
+      },
+      {
+        "w": "de",
+        "s": 46.07,
+        "e": 46.24
+      },
+      {
+        "w": "penitentes",
+        "s": 46.24,
+        "e": 46.88
+      },
+      {
+        "w": "que",
+        "s": 46.88,
+        "e": 47.11
+      },
+      {
+        "w": "recorrían",
+        "s": 47.11,
+        "e": 47.69
+      },
+      {
+        "w": "Alemania",
+        "s": 47.69,
+        "e": 48.21
+      },
+      {
+        "w": "azotándose",
+        "s": 48.21,
+        "e": 48.84
+      },
+      {
+        "w": "hasta",
+        "s": 48.84,
+        "e": 49.19
+      },
+      {
+        "w": "sangrar",
+        "s": 49.19,
+        "e": 49.65
+      },
+      {
+        "w": "para",
+        "s": 49.65,
+        "e": 49.94
+      },
+      {
+        "w": "apaciguar",
+        "s": 49.94,
+        "e": 50.52
+      },
+      {
+        "w": "la",
+        "s": 50.52,
+        "e": 50.69
+      },
+      {
+        "w": "ira",
+        "s": 50.69,
+        "e": 50.92
+      },
+      {
+        "w": "divina,",
+        "s": 50.92,
+        "e": 51.39
+      },
+      {
+        "w": "y",
+        "s": 51.39,
+        "e": 51.5
+      },
+      {
+        "w": "provocó",
+        "s": 51.5,
+        "e": 51.96
+      },
+      {
+        "w": "brutales",
+        "s": 51.96,
+        "e": 52.48
+      },
+      {
+        "w": "persecuciones",
+        "s": 52.48,
+        "e": 53.29
+      },
+      {
+        "w": "contra",
+        "s": 53.29,
+        "e": 53.7
+      },
+      {
+        "w": "comunidades",
+        "s": 53.7,
+        "e": 54.39
+      },
+      {
+        "w": "judías",
+        "s": 54.39,
+        "e": 54.8
+      },
+      {
+        "w": "acusadas",
+        "s": 54.8,
+        "e": 55.32
+      },
+      {
+        "w": "falsamente",
+        "s": 55.32,
+        "e": 55.95
+      },
+      {
+        "w": "de",
+        "s": 55.95,
+        "e": 56.13
+      },
+      {
+        "w": "envenenar",
+        "s": 56.13,
+        "e": 56.7
+      },
+      {
+        "w": "los",
+        "s": 56.7,
+        "e": 56.93
+      },
+      {
+        "w": "pozos.",
+        "s": 56.93,
+        "e": 57.34
+      },
+      {
+        "w": "Sin",
+        "s": 57.34,
+        "e": 57.57
+      },
+      {
+        "w": "embargo,",
+        "s": 57.57,
+        "e": 58.09
+      },
+      {
+        "w": "en",
+        "s": 58.09,
+        "e": 58.26
+      },
+      {
+        "w": "medio",
+        "s": 58.26,
+        "e": 58.61
+      },
+      {
+        "w": "del",
+        "s": 58.61,
+        "e": 58.84
+      },
+      {
+        "w": "caos",
+        "s": 58.84,
+        "e": 59.13
+      },
+      {
+        "w": "nació",
+        "s": 59.13,
+        "e": 59.48
+      },
+      {
+        "w": "una",
+        "s": 59.48,
+        "e": 59.71
+      },
+      {
+        "w": "innovación",
+        "s": 59.71,
+        "e": 60.34
+      },
+      {
+        "w": "sanitaria",
+        "s": 60.34,
+        "e": 60.92
+      },
+      {
+        "w": "decisiva:",
+        "s": 60.92,
+        "e": 61.5
+      },
+      {
+        "w": "en",
+        "s": 61.5,
+        "e": 61.67
+      },
+      {
+        "w": "mil",
+        "s": 61.67,
+        "e": 61.91
+      },
+      {
+        "w": "trescientos",
+        "s": 61.91,
+        "e": 62.6
+      },
+      {
+        "w": "setenta",
+        "s": 62.6,
+        "e": 63.06
+      },
+      {
+        "w": "y",
+        "s": 63.06,
+        "e": 63.18
+      },
+      {
+        "w": "siete,",
+        "s": 63.18,
+        "e": 63.58
+      },
+      {
+        "w": "la",
+        "s": 63.58,
+        "e": 63.76
+      },
+      {
+        "w": "ciudad",
+        "s": 63.76,
+        "e": 64.16
+      },
+      {
+        "w": "portuaria",
+        "s": 64.16,
+        "e": 64.74
+      },
+      {
+        "w": "de",
+        "s": 64.74,
+        "e": 64.91
+      },
+      {
+        "w": "Ragusa,",
+        "s": 64.91,
+        "e": 65.37
+      },
+      {
+        "w": "actual",
+        "s": 65.37,
+        "e": 65.78
+      },
+      {
+        "w": "Dubrovnik,",
+        "s": 65.78,
+        "e": 66.41
+      },
+      {
+        "w": "impuso",
+        "s": 66.41,
+        "e": 66.82
+      },
+      {
+        "w": "el",
+        "s": 66.82,
+        "e": 66.99
+      },
+      {
+        "w": "aislamiento",
+        "s": 66.99,
+        "e": 67.69
+      },
+      {
+        "w": "obligatorio",
+        "s": 67.69,
+        "e": 68.38
+      },
+      {
+        "w": "de",
+        "s": 68.38,
+        "e": 68.55
+      },
+      {
+        "w": "treinta",
+        "s": 68.55,
+        "e": 69.02
+      },
+      {
+        "w": "días",
+        "s": 69.02,
+        "e": 69.3
+      },
+      {
+        "w": "—y",
+        "s": 69.3,
+        "e": 69.48
+      },
+      {
+        "w": "luego",
+        "s": 69.48,
+        "e": 69.82
+      },
+      {
+        "w": "cuarenta—",
+        "s": 69.82,
+        "e": 70.4
+      },
+      {
+        "w": "a",
+        "s": 70.4,
+        "e": 70.52
+      },
+      {
+        "w": "todos",
+        "s": 70.52,
+        "e": 70.86
+      },
+      {
+        "w": "los",
+        "s": 70.86,
+        "e": 71.1
+      },
+      {
+        "w": "barcos",
+        "s": 71.1,
+        "e": 71.5
+      },
+      {
+        "w": "sospechosos,",
+        "s": 71.5,
+        "e": 72.25
+      },
+      {
+        "w": "creando",
+        "s": 72.25,
+        "e": 72.71
+      },
+      {
+        "w": "así",
+        "s": 72.71,
+        "e": 72.95
+      },
+      {
+        "w": "la",
+        "s": 72.95,
+        "e": 73.12
+      },
+      {
+        "w": "palabra",
+        "s": 73.12,
+        "e": 73.58
+      },
+      {
+        "w": "y",
+        "s": 73.58,
+        "e": 73.7
+      },
+      {
+        "w": "el",
+        "s": 73.7,
+        "e": 73.87
+      },
+      {
+        "w": "concepto",
+        "s": 73.87,
+        "e": 74.39
+      },
+      {
+        "w": "moderno",
+        "s": 74.39,
+        "e": 74.85
+      },
+      {
+        "w": "de",
+        "s": 74.85,
+        "e": 75.03
+      },
+      {
+        "w": "cuarentena.",
+        "s": 75.03,
+        "e": 75.72
+      }
+    ]
+  },
+  "acto5": {
+    "title": "Colapso económico y el fin del feudalismo",
+    "text": "Cuando la primera gran oleada remitía hacia mil trescientos cincuenta y tres, Europa había perdido entre el cuarenta y el sesenta por ciento de su población: cerca de cincuenta millones de personas. Las cosechas se pudrían en los campos sin manos que las recogieran, y aldeas enteras desaparecieron del mapa. Pero de esa devastación demográfica emergió una paradoja económica que quebró el orden feudal medieval. Durante siglos, los siervos habían trabajado tierras ajenas a cambio de mera subsistencia porque sobraba mano de obra y escaseaba la tierra. De repente, la ecuación se invirtió por completo: la tierra sobraba y los trabajadores eran el recurso más escaso y valioso del continente. Los campesinos sobrevivientes comenzaron a exigir salarios reales en moneda, mejores condiciones y libertad de movimiento. Aunque reyes y señores feudales aprobaron leyes desesperadas como el Estatuto de los Trabajadores en Inglaterra para congelar los sueldos, la ley de la oferta y la demanda fue imparable. Los salarios reales se duplicaron en pocas décadas, nació una nueva clase media urbana y el feudalismo entró en su declive irreversible.",
+    "audio_duration": 66.38,
+    "render_duration": 67.38,
+    "words": [
+      {
+        "w": "Cuando",
+        "s": 0.0,
+        "e": 0.41
+      },
+      {
+        "w": "la",
+        "s": 0.41,
+        "e": 0.58
+      },
+      {
+        "w": "primera",
+        "s": 0.58,
+        "e": 1.05
+      },
+      {
+        "w": "gran",
+        "s": 1.05,
+        "e": 1.34
+      },
+      {
+        "w": "oleada",
+        "s": 1.34,
+        "e": 1.75
+      },
+      {
+        "w": "remitía",
+        "s": 1.75,
+        "e": 2.21
+      },
+      {
+        "w": "hacia",
+        "s": 2.21,
+        "e": 2.56
+      },
+      {
+        "w": "mil",
+        "s": 2.56,
+        "e": 2.79
+      },
+      {
+        "w": "trescientos",
+        "s": 2.79,
+        "e": 3.49
+      },
+      {
+        "w": "cincuenta",
+        "s": 3.49,
+        "e": 4.07
+      },
+      {
+        "w": "y",
+        "s": 4.07,
+        "e": 4.19
+      },
+      {
+        "w": "tres,",
+        "s": 4.19,
+        "e": 4.54
+      },
+      {
+        "w": "Europa",
+        "s": 4.54,
+        "e": 4.95
+      },
+      {
+        "w": "había",
+        "s": 4.95,
+        "e": 5.29
+      },
+      {
+        "w": "perdido",
+        "s": 5.29,
+        "e": 5.76
+      },
+      {
+        "w": "entre",
+        "s": 5.76,
+        "e": 6.11
+      },
+      {
+        "w": "el",
+        "s": 6.11,
+        "e": 6.28
+      },
+      {
+        "w": "cuarenta",
+        "s": 6.28,
+        "e": 6.81
+      },
+      {
+        "w": "y",
+        "s": 6.81,
+        "e": 6.92
+      },
+      {
+        "w": "el",
+        "s": 6.92,
+        "e": 7.1
+      },
+      {
+        "w": "sesenta",
+        "s": 7.1,
+        "e": 7.56
+      },
+      {
+        "w": "por",
+        "s": 7.56,
+        "e": 7.8
+      },
+      {
+        "w": "ciento",
+        "s": 7.8,
+        "e": 8.2
+      },
+      {
+        "w": "de",
+        "s": 8.2,
+        "e": 8.38
+      },
+      {
+        "w": "su",
+        "s": 8.38,
+        "e": 8.55
+      },
+      {
+        "w": "población:",
+        "s": 8.55,
+        "e": 9.19
+      },
+      {
+        "w": "cerca",
+        "s": 9.19,
+        "e": 9.54
+      },
+      {
+        "w": "de",
+        "s": 9.54,
+        "e": 9.72
+      },
+      {
+        "w": "cincuenta",
+        "s": 9.72,
+        "e": 10.3
+      },
+      {
+        "w": "millones",
+        "s": 10.3,
+        "e": 10.82
+      },
+      {
+        "w": "de",
+        "s": 10.82,
+        "e": 11.0
+      },
+      {
+        "w": "personas.",
+        "s": 11.0,
+        "e": 11.58
+      },
+      {
+        "w": "Las",
+        "s": 11.58,
+        "e": 11.81
+      },
+      {
+        "w": "cosechas",
+        "s": 11.81,
+        "e": 12.33
+      },
+      {
+        "w": "se",
+        "s": 12.33,
+        "e": 12.51
+      },
+      {
+        "w": "pudrían",
+        "s": 12.51,
+        "e": 12.97
+      },
+      {
+        "w": "en",
+        "s": 12.97,
+        "e": 13.15
+      },
+      {
+        "w": "los",
+        "s": 13.15,
+        "e": 13.38
+      },
+      {
+        "w": "campos",
+        "s": 13.38,
+        "e": 13.79
+      },
+      {
+        "w": "sin",
+        "s": 13.79,
+        "e": 14.02
+      },
+      {
+        "w": "manos",
+        "s": 14.02,
+        "e": 14.37
+      },
+      {
+        "w": "que",
+        "s": 14.37,
+        "e": 14.6
+      },
+      {
+        "w": "las",
+        "s": 14.6,
+        "e": 14.84
+      },
+      {
+        "w": "recogieran,",
+        "s": 14.84,
+        "e": 15.53
+      },
+      {
+        "w": "y",
+        "s": 15.53,
+        "e": 15.65
+      },
+      {
+        "w": "aldeas",
+        "s": 15.65,
+        "e": 16.06
+      },
+      {
+        "w": "enteras",
+        "s": 16.06,
+        "e": 16.52
+      },
+      {
+        "w": "desaparecieron",
+        "s": 16.52,
+        "e": 17.4
+      },
+      {
+        "w": "del",
+        "s": 17.4,
+        "e": 17.63
+      },
+      {
+        "w": "mapa.",
+        "s": 17.63,
+        "e": 17.98
+      },
+      {
+        "w": "Pero",
+        "s": 17.98,
+        "e": 18.27
+      },
+      {
+        "w": "de",
+        "s": 18.27,
+        "e": 18.44
+      },
+      {
+        "w": "esa",
+        "s": 18.44,
+        "e": 18.68
+      },
+      {
+        "w": "devastación",
+        "s": 18.68,
+        "e": 19.37
+      },
+      {
+        "w": "demográfica",
+        "s": 19.37,
+        "e": 20.07
+      },
+      {
+        "w": "emergió",
+        "s": 20.07,
+        "e": 20.54
+      },
+      {
+        "w": "una",
+        "s": 20.54,
+        "e": 20.77
+      },
+      {
+        "w": "paradoja",
+        "s": 20.77,
+        "e": 21.29
+      },
+      {
+        "w": "económica",
+        "s": 21.29,
+        "e": 21.88
+      },
+      {
+        "w": "que",
+        "s": 21.88,
+        "e": 22.11
+      },
+      {
+        "w": "quebró",
+        "s": 22.11,
+        "e": 22.52
+      },
+      {
+        "w": "el",
+        "s": 22.52,
+        "e": 22.69
+      },
+      {
+        "w": "orden",
+        "s": 22.69,
+        "e": 23.04
+      },
+      {
+        "w": "feudal",
+        "s": 23.04,
+        "e": 23.45
+      },
+      {
+        "w": "medieval.",
+        "s": 23.45,
+        "e": 24.03
+      },
+      {
+        "w": "Durante",
+        "s": 24.03,
+        "e": 24.49
+      },
+      {
+        "w": "siglos,",
+        "s": 24.49,
+        "e": 24.96
+      },
+      {
+        "w": "los",
+        "s": 24.96,
+        "e": 25.19
+      },
+      {
+        "w": "siervos",
+        "s": 25.19,
+        "e": 25.66
+      },
+      {
+        "w": "habían",
+        "s": 25.66,
+        "e": 26.06
+      },
+      {
+        "w": "trabajado",
+        "s": 26.06,
+        "e": 26.65
+      },
+      {
+        "w": "tierras",
+        "s": 26.65,
+        "e": 27.11
+      },
+      {
+        "w": "ajenas",
+        "s": 27.11,
+        "e": 27.52
+      },
+      {
+        "w": "a",
+        "s": 27.52,
+        "e": 27.64
+      },
+      {
+        "w": "cambio",
+        "s": 27.64,
+        "e": 28.04
+      },
+      {
+        "w": "de",
+        "s": 28.04,
+        "e": 28.22
+      },
+      {
+        "w": "mera",
+        "s": 28.22,
+        "e": 28.51
+      },
+      {
+        "w": "subsistencia",
+        "s": 28.51,
+        "e": 29.26
+      },
+      {
+        "w": "porque",
+        "s": 29.26,
+        "e": 29.67
+      },
+      {
+        "w": "sobraba",
+        "s": 29.67,
+        "e": 30.14
+      },
+      {
+        "w": "mano",
+        "s": 30.14,
+        "e": 30.43
+      },
+      {
+        "w": "de",
+        "s": 30.43,
+        "e": 30.6
+      },
+      {
+        "w": "obra",
+        "s": 30.6,
+        "e": 30.89
+      },
+      {
+        "w": "y",
+        "s": 30.89,
+        "e": 31.01
+      },
+      {
+        "w": "escaseaba",
+        "s": 31.01,
+        "e": 31.59
+      },
+      {
+        "w": "la",
+        "s": 31.59,
+        "e": 31.77
+      },
+      {
+        "w": "tierra.",
+        "s": 31.77,
+        "e": 32.23
+      },
+      {
+        "w": "De",
+        "s": 32.23,
+        "e": 32.41
+      },
+      {
+        "w": "repente,",
+        "s": 32.41,
+        "e": 32.93
+      },
+      {
+        "w": "la",
+        "s": 32.93,
+        "e": 33.1
+      },
+      {
+        "w": "ecuación",
+        "s": 33.1,
+        "e": 33.63
+      },
+      {
+        "w": "se",
+        "s": 33.63,
+        "e": 33.8
+      },
+      {
+        "w": "invirtió",
+        "s": 33.8,
+        "e": 34.33
+      },
+      {
+        "w": "por",
+        "s": 34.33,
+        "e": 34.56
+      },
+      {
+        "w": "completo:",
+        "s": 34.56,
+        "e": 35.14
+      },
+      {
+        "w": "la",
+        "s": 35.14,
+        "e": 35.32
+      },
+      {
+        "w": "tierra",
+        "s": 35.32,
+        "e": 35.72
+      },
+      {
+        "w": "sobraba",
+        "s": 35.72,
+        "e": 36.19
+      },
+      {
+        "w": "y",
+        "s": 36.19,
+        "e": 36.3
+      },
+      {
+        "w": "los",
+        "s": 36.3,
+        "e": 36.54
+      },
+      {
+        "w": "trabajadores",
+        "s": 36.54,
+        "e": 37.29
+      },
+      {
+        "w": "eran",
+        "s": 37.29,
+        "e": 37.58
+      },
+      {
+        "w": "el",
+        "s": 37.58,
+        "e": 37.76
+      },
+      {
+        "w": "recurso",
+        "s": 37.76,
+        "e": 38.22
+      },
+      {
+        "w": "más",
+        "s": 38.22,
+        "e": 38.46
+      },
+      {
+        "w": "escaso",
+        "s": 38.46,
+        "e": 38.86
+      },
+      {
+        "w": "y",
+        "s": 38.86,
+        "e": 38.98
+      },
+      {
+        "w": "valioso",
+        "s": 38.98,
+        "e": 39.45
+      },
+      {
+        "w": "del",
+        "s": 39.45,
+        "e": 39.68
+      },
+      {
+        "w": "continente.",
+        "s": 39.68,
+        "e": 40.38
+      },
+      {
+        "w": "Los",
+        "s": 40.38,
+        "e": 40.61
+      },
+      {
+        "w": "campesinos",
+        "s": 40.61,
+        "e": 41.25
+      },
+      {
+        "w": "sobrevivientes",
+        "s": 41.25,
+        "e": 42.12
+      },
+      {
+        "w": "comenzaron",
+        "s": 42.12,
+        "e": 42.76
+      },
+      {
+        "w": "a",
+        "s": 42.76,
+        "e": 42.88
+      },
+      {
+        "w": "exigir",
+        "s": 42.88,
+        "e": 43.29
+      },
+      {
+        "w": "salarios",
+        "s": 43.29,
+        "e": 43.81
+      },
+      {
+        "w": "reales",
+        "s": 43.81,
+        "e": 44.22
+      },
+      {
+        "w": "en",
+        "s": 44.22,
+        "e": 44.39
+      },
+      {
+        "w": "moneda,",
+        "s": 44.39,
+        "e": 44.86
+      },
+      {
+        "w": "mejores",
+        "s": 44.86,
+        "e": 45.32
+      },
+      {
+        "w": "condiciones",
+        "s": 45.32,
+        "e": 46.02
+      },
+      {
+        "w": "y",
+        "s": 46.02,
+        "e": 46.14
+      },
+      {
+        "w": "libertad",
+        "s": 46.14,
+        "e": 46.66
+      },
+      {
+        "w": "de",
+        "s": 46.66,
+        "e": 46.84
+      },
+      {
+        "w": "movimiento.",
+        "s": 46.84,
+        "e": 47.53
+      },
+      {
+        "w": "Aunque",
+        "s": 47.53,
+        "e": 47.94
+      },
+      {
+        "w": "reyes",
+        "s": 47.94,
+        "e": 48.29
+      },
+      {
+        "w": "y",
+        "s": 48.29,
+        "e": 48.41
+      },
+      {
+        "w": "señores",
+        "s": 48.41,
+        "e": 48.87
+      },
+      {
+        "w": "feudales",
+        "s": 48.87,
+        "e": 49.4
+      },
+      {
+        "w": "aprobaron",
+        "s": 49.4,
+        "e": 49.98
+      },
+      {
+        "w": "leyes",
+        "s": 49.98,
+        "e": 50.33
+      },
+      {
+        "w": "desesperadas",
+        "s": 50.33,
+        "e": 51.08
+      },
+      {
+        "w": "como",
+        "s": 51.08,
+        "e": 51.37
+      },
+      {
+        "w": "el",
+        "s": 51.37,
+        "e": 51.55
+      },
+      {
+        "w": "Estatuto",
+        "s": 51.55,
+        "e": 52.07
+      },
+      {
+        "w": "de",
+        "s": 52.07,
+        "e": 52.25
+      },
+      {
+        "w": "los",
+        "s": 52.25,
+        "e": 52.48
+      },
+      {
+        "w": "Trabajadores",
+        "s": 52.48,
+        "e": 53.24
+      },
+      {
+        "w": "en",
+        "s": 53.24,
+        "e": 53.41
+      },
+      {
+        "w": "Inglaterra",
+        "s": 53.41,
+        "e": 54.05
+      },
+      {
+        "w": "para",
+        "s": 54.05,
+        "e": 54.34
+      },
+      {
+        "w": "congelar",
+        "s": 54.34,
+        "e": 54.86
+      },
+      {
+        "w": "los",
+        "s": 54.86,
+        "e": 55.1
+      },
+      {
+        "w": "sueldos,",
+        "s": 55.1,
+        "e": 55.62
+      },
+      {
+        "w": "la",
+        "s": 55.62,
+        "e": 55.8
+      },
+      {
+        "w": "ley",
+        "s": 55.8,
+        "e": 56.03
+      },
+      {
+        "w": "de",
+        "s": 56.03,
+        "e": 56.2
+      },
+      {
+        "w": "la",
+        "s": 56.2,
+        "e": 56.38
+      },
+      {
+        "w": "oferta",
+        "s": 56.38,
+        "e": 56.78
+      },
+      {
+        "w": "y",
+        "s": 56.78,
+        "e": 56.9
+      },
+      {
+        "w": "la",
+        "s": 56.9,
+        "e": 57.08
+      },
+      {
+        "w": "demanda",
+        "s": 57.08,
+        "e": 57.54
+      },
+      {
+        "w": "fue",
+        "s": 57.54,
+        "e": 57.77
+      },
+      {
+        "w": "imparable.",
+        "s": 57.77,
+        "e": 58.41
+      },
+      {
+        "w": "Los",
+        "s": 58.41,
+        "e": 58.65
+      },
+      {
+        "w": "salarios",
+        "s": 58.65,
+        "e": 59.17
+      },
+      {
+        "w": "reales",
+        "s": 59.17,
+        "e": 59.58
+      },
+      {
+        "w": "se",
+        "s": 59.58,
+        "e": 59.75
+      },
+      {
+        "w": "duplicaron",
+        "s": 59.75,
+        "e": 60.39
+      },
+      {
+        "w": "en",
+        "s": 60.39,
+        "e": 60.57
+      },
+      {
+        "w": "pocas",
+        "s": 60.57,
+        "e": 60.92
+      },
+      {
+        "w": "décadas,",
+        "s": 60.92,
+        "e": 61.44
+      },
+      {
+        "w": "nació",
+        "s": 61.44,
+        "e": 61.79
+      },
+      {
+        "w": "una",
+        "s": 61.79,
+        "e": 62.02
+      },
+      {
+        "w": "nueva",
+        "s": 62.02,
+        "e": 62.37
+      },
+      {
+        "w": "clase",
+        "s": 62.37,
+        "e": 62.72
+      },
+      {
+        "w": "media",
+        "s": 62.72,
+        "e": 63.07
+      },
+      {
+        "w": "urbana",
+        "s": 63.07,
+        "e": 63.47
+      },
+      {
+        "w": "y",
+        "s": 63.47,
+        "e": 63.59
+      },
+      {
+        "w": "el",
+        "s": 63.59,
+        "e": 63.77
+      },
+      {
+        "w": "feudalismo",
+        "s": 63.77,
+        "e": 64.41
+      },
+      {
+        "w": "entró",
+        "s": 64.41,
+        "e": 64.75
+      },
+      {
+        "w": "en",
+        "s": 64.75,
+        "e": 64.93
+      },
+      {
+        "w": "su",
+        "s": 64.93,
+        "e": 65.1
+      },
+      {
+        "w": "declive",
+        "s": 65.1,
+        "e": 65.57
+      },
+      {
+        "w": "irreversible.",
+        "s": 65.57,
+        "e": 66.38
+      }
+    ]
+  },
+  "epilogo": {
+    "title": "La cicatriz genética que aún llevamos",
+    "text": "La Peste Negra no solo transformó las fronteras, la economía y la salud pública del mundo moderno; también dejó una huella grabada literalmente en nuestro propio ADN. Investigaciones genómicas recientes sobre restos medievales de Londres y Dinamarca demostraron que quienes sobrevivieron a la pandemia poseían con mucha mayor frecuencia variantes específicas de genes inmunitarios, como el gen ERAP2, que ayudaban a las células a destruir a la bacteria Yersinia pestis. Esa selección natural extrema, ocurrida en apenas una generación, aumentó la resistencia de los descendientes europeos frente a la peste, aunque a un costo evolutivo inesperado: esas mismas variantes genéticas están asociadas hoy en día con una mayor predisposición a enfermedades autoinmunes como la enfermedad de Crohn. Setecientos años después de que aquellas doce galeras atracaran en Mesina, cada vez que una ciudad activa un protocolo de cuarentena o nuestro sistema inmunitario responde a una infección, seguimos habitando el mundo que sobrevivió a la Peste Negra.",
+    "audio_duration": 57.62,
+    "render_duration": 58.62,
+    "words": [
+      {
+        "w": "La",
+        "s": 0.0,
+        "e": 0.17
+      },
+      {
+        "w": "Peste",
+        "s": 0.17,
+        "e": 0.5
+      },
+      {
+        "w": "Negra",
+        "s": 0.5,
+        "e": 0.83
+      },
+      {
+        "w": "no",
+        "s": 0.83,
+        "e": 1.0
+      },
+      {
+        "w": "solo",
+        "s": 1.0,
+        "e": 1.27
+      },
+      {
+        "w": "transformó",
+        "s": 1.27,
+        "e": 1.88
+      },
+      {
+        "w": "las",
+        "s": 1.88,
+        "e": 2.1
+      },
+      {
+        "w": "fronteras,",
+        "s": 2.1,
+        "e": 2.71
+      },
+      {
+        "w": "la",
+        "s": 2.71,
+        "e": 2.88
+      },
+      {
+        "w": "economía",
+        "s": 2.88,
+        "e": 3.37
+      },
+      {
+        "w": "y",
+        "s": 3.37,
+        "e": 3.48
+      },
+      {
+        "w": "la",
+        "s": 3.48,
+        "e": 3.65
+      },
+      {
+        "w": "salud",
+        "s": 3.65,
+        "e": 3.98
+      },
+      {
+        "w": "pública",
+        "s": 3.98,
+        "e": 4.42
+      },
+      {
+        "w": "del",
+        "s": 4.42,
+        "e": 4.65
+      },
+      {
+        "w": "mundo",
+        "s": 4.65,
+        "e": 4.98
+      },
+      {
+        "w": "moderno;",
+        "s": 4.98,
+        "e": 5.47
+      },
+      {
+        "w": "también",
+        "s": 5.47,
+        "e": 5.92
+      },
+      {
+        "w": "dejó",
+        "s": 5.92,
+        "e": 6.19
+      },
+      {
+        "w": "una",
+        "s": 6.19,
+        "e": 6.41
+      },
+      {
+        "w": "huella",
+        "s": 6.41,
+        "e": 6.8
+      },
+      {
+        "w": "grabada",
+        "s": 6.8,
+        "e": 7.24
+      },
+      {
+        "w": "literalmente",
+        "s": 7.24,
+        "e": 7.96
+      },
+      {
+        "w": "en",
+        "s": 7.96,
+        "e": 8.13
+      },
+      {
+        "w": "nuestro",
+        "s": 8.13,
+        "e": 8.57
+      },
+      {
+        "w": "propio",
+        "s": 8.57,
+        "e": 8.96
+      },
+      {
+        "w": "ADN.",
+        "s": 8.96,
+        "e": 9.24
+      },
+      {
+        "w": "Investigaciones",
+        "s": 9.24,
+        "e": 10.12
+      },
+      {
+        "w": "genómicas",
+        "s": 10.12,
+        "e": 10.67
+      },
+      {
+        "w": "recientes",
+        "s": 10.67,
+        "e": 11.23
+      },
+      {
+        "w": "sobre",
+        "s": 11.23,
+        "e": 11.56
+      },
+      {
+        "w": "restos",
+        "s": 11.56,
+        "e": 11.95
+      },
+      {
+        "w": "medievales",
+        "s": 11.95,
+        "e": 12.55
+      },
+      {
+        "w": "de",
+        "s": 12.55,
+        "e": 12.72
+      },
+      {
+        "w": "Londres",
+        "s": 12.72,
+        "e": 13.16
+      },
+      {
+        "w": "y",
+        "s": 13.16,
+        "e": 13.27
+      },
+      {
+        "w": "Dinamarca",
+        "s": 13.27,
+        "e": 13.83
+      },
+      {
+        "w": "demostraron",
+        "s": 13.83,
+        "e": 14.49
+      },
+      {
+        "w": "que",
+        "s": 14.49,
+        "e": 14.71
+      },
+      {
+        "w": "quienes",
+        "s": 14.71,
+        "e": 15.15
+      },
+      {
+        "w": "sobrevivieron",
+        "s": 15.15,
+        "e": 15.93
+      },
+      {
+        "w": "a",
+        "s": 15.93,
+        "e": 16.04
+      },
+      {
+        "w": "la",
+        "s": 16.04,
+        "e": 16.2
+      },
+      {
+        "w": "pandemia",
+        "s": 16.2,
+        "e": 16.7
+      },
+      {
+        "w": "poseían",
+        "s": 16.7,
+        "e": 17.14
+      },
+      {
+        "w": "con",
+        "s": 17.14,
+        "e": 17.36
+      },
+      {
+        "w": "mucha",
+        "s": 17.36,
+        "e": 17.7
+      },
+      {
+        "w": "mayor",
+        "s": 17.7,
+        "e": 18.03
+      },
+      {
+        "w": "frecuencia",
+        "s": 18.03,
+        "e": 18.64
+      },
+      {
+        "w": "variantes",
+        "s": 18.64,
+        "e": 19.19
+      },
+      {
+        "w": "específicas",
+        "s": 19.19,
+        "e": 19.85
+      },
+      {
+        "w": "de",
+        "s": 19.85,
+        "e": 20.02
+      },
+      {
+        "w": "genes",
+        "s": 20.02,
+        "e": 20.35
+      },
+      {
+        "w": "inmunitarios,",
+        "s": 20.35,
+        "e": 21.13
+      },
+      {
+        "w": "como",
+        "s": 21.13,
+        "e": 21.4
+      },
+      {
+        "w": "el",
+        "s": 21.4,
+        "e": 21.57
+      },
+      {
+        "w": "gen",
+        "s": 21.57,
+        "e": 21.79
+      },
+      {
+        "w": "ERAP2,",
+        "s": 21.79,
+        "e": 22.18
+      },
+      {
+        "w": "que",
+        "s": 22.18,
+        "e": 22.4
+      },
+      {
+        "w": "ayudaban",
+        "s": 22.4,
+        "e": 22.89
+      },
+      {
+        "w": "a",
+        "s": 22.89,
+        "e": 23.01
+      },
+      {
+        "w": "las",
+        "s": 23.01,
+        "e": 23.23
+      },
+      {
+        "w": "células",
+        "s": 23.23,
+        "e": 23.67
+      },
+      {
+        "w": "a",
+        "s": 23.67,
+        "e": 23.78
+      },
+      {
+        "w": "destruir",
+        "s": 23.78,
+        "e": 24.28
+      },
+      {
+        "w": "a",
+        "s": 24.28,
+        "e": 24.39
+      },
+      {
+        "w": "la",
+        "s": 24.39,
+        "e": 24.55
+      },
+      {
+        "w": "bacteria",
+        "s": 24.55,
+        "e": 25.05
+      },
+      {
+        "w": "Yersinia",
+        "s": 25.05,
+        "e": 25.55
+      },
+      {
+        "w": "pestis.",
+        "s": 25.55,
+        "e": 25.99
+      },
+      {
+        "w": "Esa",
+        "s": 25.99,
+        "e": 26.21
+      },
+      {
+        "w": "selección",
+        "s": 26.21,
+        "e": 26.77
+      },
+      {
+        "w": "natural",
+        "s": 26.77,
+        "e": 27.21
+      },
+      {
+        "w": "extrema,",
+        "s": 27.21,
+        "e": 27.71
+      },
+      {
+        "w": "ocurrida",
+        "s": 27.71,
+        "e": 28.2
+      },
+      {
+        "w": "en",
+        "s": 28.2,
+        "e": 28.37
+      },
+      {
+        "w": "apenas",
+        "s": 28.37,
+        "e": 28.76
+      },
+      {
+        "w": "una",
+        "s": 28.76,
+        "e": 28.98
+      },
+      {
+        "w": "generación,",
+        "s": 28.98,
+        "e": 29.64
+      },
+      {
+        "w": "aumentó",
+        "s": 29.64,
+        "e": 30.08
+      },
+      {
+        "w": "la",
+        "s": 30.08,
+        "e": 30.25
+      },
+      {
+        "w": "resistencia",
+        "s": 30.25,
+        "e": 30.91
+      },
+      {
+        "w": "de",
+        "s": 30.91,
+        "e": 31.08
+      },
+      {
+        "w": "los",
+        "s": 31.08,
+        "e": 31.3
+      },
+      {
+        "w": "descendientes",
+        "s": 31.3,
+        "e": 32.07
+      },
+      {
+        "w": "europeos",
+        "s": 32.07,
+        "e": 32.57
+      },
+      {
+        "w": "frente",
+        "s": 32.57,
+        "e": 32.96
+      },
+      {
+        "w": "a",
+        "s": 32.96,
+        "e": 33.07
+      },
+      {
+        "w": "la",
+        "s": 33.07,
+        "e": 33.24
+      },
+      {
+        "w": "peste,",
+        "s": 33.24,
+        "e": 33.62
+      },
+      {
+        "w": "aunque",
+        "s": 33.62,
+        "e": 34.01
+      },
+      {
+        "w": "a",
+        "s": 34.01,
+        "e": 34.12
+      },
+      {
+        "w": "un",
+        "s": 34.12,
+        "e": 34.29
+      },
+      {
+        "w": "costo",
+        "s": 34.29,
+        "e": 34.62
+      },
+      {
+        "w": "evolutivo",
+        "s": 34.62,
+        "e": 35.17
+      },
+      {
+        "w": "inesperado:",
+        "s": 35.17,
+        "e": 35.84
+      },
+      {
+        "w": "esas",
+        "s": 35.84,
+        "e": 36.11
+      },
+      {
+        "w": "mismas",
+        "s": 36.11,
+        "e": 36.5
+      },
+      {
+        "w": "variantes",
+        "s": 36.5,
+        "e": 37.05
+      },
+      {
+        "w": "genéticas",
+        "s": 37.05,
+        "e": 37.6
+      },
+      {
+        "w": "están",
+        "s": 37.6,
+        "e": 37.94
+      },
+      {
+        "w": "asociadas",
+        "s": 37.94,
+        "e": 38.49
+      },
+      {
+        "w": "hoy",
+        "s": 38.49,
+        "e": 38.71
+      },
+      {
+        "w": "en",
+        "s": 38.71,
+        "e": 38.88
+      },
+      {
+        "w": "día",
+        "s": 38.88,
+        "e": 39.1
+      },
+      {
+        "w": "con",
+        "s": 39.1,
+        "e": 39.32
+      },
+      {
+        "w": "una",
+        "s": 39.32,
+        "e": 39.54
+      },
+      {
+        "w": "mayor",
+        "s": 39.54,
+        "e": 39.87
+      },
+      {
+        "w": "predisposición",
+        "s": 39.87,
+        "e": 40.7
+      },
+      {
+        "w": "a",
+        "s": 40.7,
+        "e": 40.81
+      },
+      {
+        "w": "enfermedades",
+        "s": 40.81,
+        "e": 41.53
+      },
+      {
+        "w": "autoinmunes",
+        "s": 41.53,
+        "e": 42.19
+      },
+      {
+        "w": "como",
+        "s": 42.19,
+        "e": 42.47
+      },
+      {
+        "w": "la",
+        "s": 42.47,
+        "e": 42.64
+      },
+      {
+        "w": "enfermedad",
+        "s": 42.64,
+        "e": 43.25
+      },
+      {
+        "w": "de",
+        "s": 43.25,
+        "e": 43.41
+      },
+      {
+        "w": "Crohn.",
+        "s": 43.41,
+        "e": 43.8
+      },
+      {
+        "w": "Setecientos",
+        "s": 43.8,
+        "e": 44.46
+      },
+      {
+        "w": "años",
+        "s": 44.46,
+        "e": 44.74
+      },
+      {
+        "w": "después",
+        "s": 44.74,
+        "e": 45.18
+      },
+      {
+        "w": "de",
+        "s": 45.18,
+        "e": 45.35
+      },
+      {
+        "w": "que",
+        "s": 45.35,
+        "e": 45.57
+      },
+      {
+        "w": "aquellas",
+        "s": 45.57,
+        "e": 46.07
+      },
+      {
+        "w": "doce",
+        "s": 46.07,
+        "e": 46.34
+      },
+      {
+        "w": "galeras",
+        "s": 46.34,
+        "e": 46.78
+      },
+      {
+        "w": "atracaran",
+        "s": 46.78,
+        "e": 47.34
+      },
+      {
+        "w": "en",
+        "s": 47.34,
+        "e": 47.5
+      },
+      {
+        "w": "Mesina,",
+        "s": 47.5,
+        "e": 47.95
+      },
+      {
+        "w": "cada",
+        "s": 47.95,
+        "e": 48.22
+      },
+      {
+        "w": "vez",
+        "s": 48.22,
+        "e": 48.44
+      },
+      {
+        "w": "que",
+        "s": 48.44,
+        "e": 48.67
+      },
+      {
+        "w": "una",
+        "s": 48.67,
+        "e": 48.89
+      },
+      {
+        "w": "ciudad",
+        "s": 48.89,
+        "e": 49.27
+      },
+      {
+        "w": "activa",
+        "s": 49.27,
+        "e": 49.66
+      },
+      {
+        "w": "un",
+        "s": 49.66,
+        "e": 49.83
+      },
+      {
+        "w": "protocolo",
+        "s": 49.83,
+        "e": 50.38
+      },
+      {
+        "w": "de",
+        "s": 50.38,
+        "e": 50.55
+      },
+      {
+        "w": "cuarentena",
+        "s": 50.55,
+        "e": 51.15
+      },
+      {
+        "w": "o",
+        "s": 51.15,
+        "e": 51.26
+      },
+      {
+        "w": "nuestro",
+        "s": 51.26,
+        "e": 51.71
+      },
+      {
+        "w": "sistema",
+        "s": 51.71,
+        "e": 52.15
+      },
+      {
+        "w": "inmunitario",
+        "s": 52.15,
+        "e": 52.81
+      },
+      {
+        "w": "responde",
+        "s": 52.81,
+        "e": 53.31
+      },
+      {
+        "w": "a",
+        "s": 53.31,
+        "e": 53.42
+      },
+      {
+        "w": "una",
+        "s": 53.42,
+        "e": 53.64
+      },
+      {
+        "w": "infección,",
+        "s": 53.64,
+        "e": 54.25
+      },
+      {
+        "w": "seguimos",
+        "s": 54.25,
+        "e": 54.75
+      },
+      {
+        "w": "habitando",
+        "s": 54.75,
+        "e": 55.3
+      },
+      {
+        "w": "el",
+        "s": 55.3,
+        "e": 55.47
+      },
+      {
+        "w": "mundo",
+        "s": 55.47,
+        "e": 55.8
+      },
+      {
+        "w": "que",
+        "s": 55.8,
+        "e": 56.02
+      },
+      {
+        "w": "sobrevivió",
+        "s": 56.02,
+        "e": 56.63
+      },
+      {
+        "w": "a",
+        "s": 56.63,
+        "e": 56.74
+      },
+      {
+        "w": "la",
+        "s": 56.74,
+        "e": 56.91
+      },
+      {
+        "w": "Peste",
+        "s": 56.91,
+        "e": 57.24
+      },
+      {
+        "w": "Negra.",
+        "s": 57.24,
+        "e": 57.62
+      }
+    ]
+  }
+}

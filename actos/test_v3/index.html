@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Test 15s Fast - Mapa 3D 50m sin fronteras + Texto sin vibracion</title>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@700&family=Libre+Baskerville:wght@700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="libs/d3.min.js"></script>
+<script src="libs/topojson-client.min.js"></script>
+<script src="libs/world-data-50m.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body, #root { width: 1920px; height: 1080px; overflow: hidden; background: #070B0F; color: #F2ECE1; font-family: 'Libre Baskerville', serif; position: relative; }
+  .scene { position: absolute; inset: 0; opacity: 0; overflow: hidden; will-change: transform, opacity; }
+  .stage-3d { position: absolute; inset: 0; perspective: 1450px; perspective-origin: 50% 48%; overflow: hidden; background: #070B0F; }
+  /* Plano 2800x1900: suficiente para cero bordes negros y la mitad de peso en CPU */
+  .plane-3d { position: absolute; left: -440px; top: -410px; width: 2800px; height: 1900px; transform-style: preserve-3d; will-change: transform; }
+  .map-layer { position: absolute; inset: 0; width: 2800px; height: 1900px; }
+  .bg-obsidian { background: radial-gradient(circle at 50% 44%, #1B1713 0%, #080706 100%); }
+  .pure-center { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 120px; }
+  .pure-title { font-size: 88px; font-weight: 700; letter-spacing: 3px; line-height: 1.14; max-width: 1460px; will-change: transform, opacity; }
+  .desk-plane { position: absolute; left: -320px; top: -220px; width: 2560px; height: 1520px; transform-style: preserve-3d; will-change: transform; }
+  .plate-folio { position: absolute; left: 560px; top: 240px; width: 1440px; height: 980px; background: #1B1610; padding: 12px; border: 1px solid rgba(200,155,60,0.38); box-shadow: 0 50px 110px rgba(0,0,0,0.95); }
+  .plate-folio img { width: 100%; height: 100%; object-fit: cover; filter: sepia(0.22) contrast(1.12) brightness(0.9); }
+  .desk-spot { position: absolute; inset: 0; pointer-events: none; z-index: 20; background: radial-gradient(ellipse at 50% 48%, rgba(255,218,160,0.14) 0%, rgba(7,6,5,0.88) 72%); }
+  .vignette { position: absolute; inset: 0; pointer-events: none; z-index: 80; background: radial-gradient(circle at center, transparent 48%, rgba(4,4,3,0.92) 100%); }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="root" data-width="1920" data-height="1080" data-fps="30" data-duration="15.0">
+  <div class="scene" id="s1">
+    <div class="stage-3d">
+      <div class="plane-3d" id="m-plane">
+        <canvas class="map-layer" id="m-canvas" width="2800" height="1900"></canvas>
+        <svg class="map-layer" id="m-svg" viewBox="0 0 2800 1900" width="2800" height="1900"></svg>
+      </div>
+    </div>
+  </div>
+  <div class="scene bg-obsidian" id="s2"><div class="pure-center"><div class="pure-title" id="t2">EL PEOR ERROR ESTRATÉGICO</div></div></div>
+  <div class="scene bg-obsidian" id="s3"><div class="stage-3d"><div class="desk-plane" id="d-plane"><div class="plate-folio"><img src="assets/01_galeras_mesina.jpg"></div></div><div class="desk-spot"></div></div></div>
+  <div class="vignette"></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+window.__timelines["root"] = tl;
+
+// CORTE 1 (0.0 - 9.4s): MAPA 3D 50M RASTERIZADO UNA SOLA VEZ EN CANVAS
+tl.set('#s1', { opacity: 1 }, 0);
+tl.to('#s1', { opacity: 0, duration: 0.18 }, 9.22);
+
+const W = 2800, H = 1900;
+const proj = d3.geoMercator().center([13.2, 40.8]).scale(3200).translate([W / 2, H / 2]);
+const mergedLand = topojson.merge(window.WORLD_TOPO_50M, window.WORLD_TOPO_50M.objects.countries.geometries);
+
+const ctx = document.getElementById('m-canvas').getContext('2d');
+const pathCtx = d3.geoPath(proj, ctx);
+
+// Fondo oceanico radial
+const oc = ctx.createRadialGradient(W/2, H/2, 80, W/2, H/2, W*0.58);
+oc.addColorStop(0, '#172532');
+oc.addColorStop(1, '#060A0E');
+ctx.fillStyle = oc;
+ctx.fillRect(0, 0, W, H);
+
+// Reticula geografica portulana
+ctx.beginPath();
+pathCtx(d3.geoGraticule().step([3, 3])());
+ctx.strokeStyle = 'rgba(200,155,60,0.085)';
+ctx.lineWidth = 1.2;
+ctx.stroke();
+
+// Lineas de rumbo
+ctx.strokeStyle = 'rgba(200,155,60,0.045)';
+ctx.lineWidth = 1.1;
+for (let a = 0; a < 16; a++) {
+  const ang = a * Math.PI / 8;
+  ctx.beginPath();
+  ctx.moveTo(W/2, H/2);
+  ctx.lineTo(W/2 + Math.cos(ang)*2600, H/2 + Math.sin(ang)*2600);
+  ctx.stroke();
+}
+
+// 3 capas de batimetria + sombra + masa continental historica (0 fronteras modernas)
+ctx.lineJoin = 'round';
+ctx.beginPath(); pathCtx(mergedLand);
+ctx.strokeStyle = 'rgba(74,110,138,0.12)'; ctx.lineWidth = 30; ctx.stroke();
+ctx.strokeStyle = 'rgba(94,133,163,0.20)'; ctx.lineWidth = 14; ctx.stroke();
+
+ctx.save();
+ctx.translate(6, 10);
+ctx.beginPath(); pathCtx(mergedLand);
+ctx.fillStyle = 'rgba(4,6,8,0.68)'; ctx.fill();
+ctx.restore();
+
+ctx.beginPath(); pathCtx(mergedLand);
+ctx.fillStyle = '#251E16'; ctx.fill();
+ctx.strokeStyle = '#C8B088'; ctx.lineWidth = 1.8; ctx.stroke();
+
+// Capa SVG liviana encima: calor, ruta animada, punta luminosa y etiquetas 24px
+const svg = d3.select('#m-svg');
+const defs = svg.append('defs');
+const heat = defs.append('radialGradient').attr('id', 'heat');
+heat.append('stop').attr('offset', '0%').attr('stop-color', '#D92B32').attr('stop-opacity', '0.58');
+heat.append('stop').attr('offset', '60%').attr('stop-color', '#9E1C20').attr('stop-opacity', '0.18');
+heat.append('stop').attr('offset', '100%').attr('stop-color', '#9E1C20').attr('stop-opacity', '0');
+
+const [mx, my] = proj([15.55, 38.19]);
+const heatMes = svg.append('circle').attr('cx', mx).attr('cy', my).attr('r', 12).attr('fill', 'url(#heat)').attr('opacity', 0);
+tl.to(heatMes.node(), { attr: { r: 155 }, opacity: 1, duration: 2.8, ease: 'power2.out' }, 0.4);
+
+const lineGen = d3.line().x(p => proj(p)[0]).y(p => proj(p)[1]).curve(d3.curveCatmullRom.alpha(0.5));
+const routePts = [[15.55,38.19],[14.2,39.4],[12.2,40.8],[10.3,42.7],[8.93,44.41]];
+const dStr = lineGen(routePts);
+const rGroup = svg.append('g').attr('opacity', 0);
+const pGlow = rGroup.append('path').attr('d', dStr).attr('fill', 'none').attr('stroke', '#C92A30').attr('stroke-width', 20).attr('stroke-linecap', 'round').attr('opacity', 0.28);
+const pMain = rGroup.append('path').attr('d', dStr).attr('fill', 'none').attr('stroke', '#D93238').attr('stroke-width', 5.5).attr('stroke-linecap', 'round');
+const pCore = rGroup.append('path').attr('d', dStr).attr('fill', 'none').attr('stroke', '#FFF1D6').attr('stroke-width', 1.6).attr('stroke-linecap', 'round').attr('opacity', 0.8);
+const tip = rGroup.append('circle').attr('r', 8.5).attr('fill', '#FFF5E0').attr('stroke', '#FF4D54').attr('stroke-width', 3.5);
+const len = pMain.node().getTotalLength();
+[pGlow, pMain, pCore].forEach(p => p.attr('stroke-dasharray', len).attr('stroke-dashoffset', len));
+
+const prog = { v: 0 };
+tl.set(rGroup.node(), { opacity: 1 }, 1.2);
+tl.to([pGlow.node(), pMain.node(), pCore.node()], { strokeDashoffset: 0, duration: 6.4, ease: 'power2.inOut' }, 1.2);
+tl.to(prog, { v: 1, duration: 6.4, ease: 'power2.inOut', onUpdate: () => {
+  const pt = pMain.node().getPointAtLength(prog.v * len);
+  tip.attr('cx', pt.x).attr('cy', pt.y);
+}}, 1.2);
+
+function addCity(name, ll, ox, oy, delay) {
+  const [x, y] = proj(ll);
+  const g = svg.append('g').attr('opacity', 0);
+  g.append('circle').attr('cx', x).attr('cy', y).attr('r', 8).attr('fill', '#D93238').attr('stroke', '#F2ECE1').attr('stroke-width', 2.4);
+  const tw = name.length * 16 + 34, bx = ox < 0 ? x + ox - tw : x + ox, by = y + oy;
+  g.append('line').attr('x1', x).attr('y1', y).attr('x2', ox < 0 ? bx + tw : bx).attr('y2', by + 20).attr('stroke', '#E5B95C').attr('stroke-width', 1.6);
+  g.append('rect').attr('x', bx).attr('y', by).attr('width', tw).attr('height', 40).attr('rx', 4).attr('fill', 'rgba(8,11,15,0.92)').attr('stroke', 'rgba(229,185,92,0.72)').attr('stroke-width', 1.5);
+  g.append('text').attr('x', bx + 17).attr('y', by + 27).attr('fill', '#F2ECE1').attr('font-family', 'Courier Prime').attr('font-size', '24px').attr('font-weight', '700').text(name);
+  tl.to(g.node(), { opacity: 1, duration: 0.4 }, delay);
+}
+addCity('MESINA · 1347', [15.55, 38.19], 26, -34, 0.35);
+addCity('GÉNOVA', [8.93, 44.41], -28, -42, 6.8);
+
+tl.fromTo('#m-plane',
+  { rotateX: 30, rotateZ: -4, scale: 1.06, x: -75, y: 35 },
+  { rotateX: 18, rotateZ: 2, scale: 1.22, x: 70, y: -50, duration: 9.4, ease: 'power1.inOut' }, 0);
+
+// CORTE 2 (9.4 - 12.2s): TEXTO PURO SIN VIBRACION
+tl.set('#s2', { opacity: 1 }, 9.4);
+tl.to('#s2', { opacity: 0, duration: 0.16 }, 12.04);
+tl.fromTo('#t2', { opacity: 0, scale: 0.94, y: 14 }, { opacity: 1, scale: 1.03, y: 0, duration: 2.6, ease: 'power2.out' }, 9.45);
+
+// CORTE 3 (12.2 - 15.0s): NUEVA MESA DE LUZ 3D SIN POLAROID
+tl.set('#s3', { opacity: 1 }, 12.2);
+tl.fromTo('#d-plane',
+  { rotateX: 26, rotateY: -6, rotateZ: 2, scale: 1.02, x: 40, y: 20 },
+  { rotateX: 14, rotateY: 4, rotateZ: -1.5, scale: 1.15, x: -45, y: -25, duration: 2.8, ease: 'power1.inOut' }, 12.2);
+</script>
+</body>
+</html>

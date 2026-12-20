@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "historyId": "06c3f336-1c7d-416e-82a1-8e8138fbc685",
+  "currentRevision": "080c4534-db7f-4e63-9664-c953bb018ccc",
+  "pendingChanges": false,
+  "files": {
+    "index.html": {
+      "hash": "050d4e146a597eb338391df1833a7a36dc31db9456b56a84d7f1b5fcff3eb599",
+      "content": "/home/codespace/.cache/hyperframes/history/06c3f336-1c7d-416e-82a1-8e8138fbc685/blobs/05/050d4e146a597eb338391df1833a7a36dc31db9456b56a84d7f1b5fcff3eb599"
+    },
+    "assets/01_galeras_mesina.jpg": {
+      "hash": "a848ece17aae6b7485e7f2327703f6aacf3947bfe2c5ebf84bca63495b835be6",
+      "content": "/home/codespace/.cache/hyperframes/history/06c3f336-1c7d-416e-82a1-8e8138fbc685/blobs/a8/a848ece17aae6b7485e7f2327703f6aacf3947bfe2c5ebf84bca63495b835be6"
+    },
+    "libs/d3.min.js": {
+      "hash": "912111098ea99503a6f4967361d2bbdc9dbf58cf9c678c8e27e5b02d1a07f0c1",
+      "content": "/home/codespace/.cache/hyperframes/history/06c3f336-1c7d-416e-82a1-8e8138fbc685/blobs/91/912111098ea99503a6f4967361d2bbdc9dbf58cf9c678c8e27e5b02d1a07f0c1"
+    },
+    "libs/topojson-client.min.js": {
+      "hash": "25cd02ae486cc5063e0215a4e4cfb15de83700c87ac48bac4d57dc6aaf3ebb89",
+      "content": "/home/codespace/.cache/hyperframes/history/06c3f336-1c7d-416e-82a1-8e8138fbc685/blobs/25/25cd02ae486cc5063e0215a4e4cfb15de83700c87ac48bac4d57dc6aaf3ebb89"
+    },
+    "libs/world-data-50m.js": {
+      "hash": "c4ea87c930df83e98d08f7d9c0ed571b7cf3056ad48a13839854c4ec6311f833",
+      "content": "/home/codespace/.cache/hyperframes/history/06c3f336-1c7d-416e-82a1-8e8138fbc685/blobs/c4/c4ea87c930df83e98d08f7d9c0ed571b7cf3056ad48a13839854c4ec6311f833"
+    }
+  },
+  "revisions": {
+    "d93c28e3-4a46-4e9e-b23e-2bc777c25ccf": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797540101289,
+      "endedAt": 1797540101522,
+      "files": {
+        "assets/01_galeras_mesina.jpg": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/06c3f336-1c7d-416e-82a1-8e8138fbc685/blobs/a8/a848ece17aae6b7485e7f2327703f6aacf3947bfe2c5ebf84bca63495b835be6"
+        },
+        "index.html": {
+          "before": "/home/codespace/.cache/hyperframes/history/06c3f336-1c7d-416e-82a1-8e8138fbc685/blobs/af/af87c107f1009529e4aa926dd27caff8b9aa8688447767bc2b8d23a4c439d3cb",
+          "after": "/home/codespace/.cache/hyperframes/history/06c3f336-1c7d-416e-82a1-8e8138fbc685/blobs/e0/e004b3532457654f8ccfdc41f7bf1dfd35705b24b5b028a06d2995f6f6b1c5d4"
+        },
+        "libs/d3.min.js": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/06c3f336-1c7d-416e-82a1-8e8138fbc685/blobs/91/912111098ea99503a6f4967361d2bbdc9dbf58cf9c678c8e27e5b02d1a07f0c1"
+        },
+        "libs/topojson-client.min.js": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/06c3f336-1c7d-416e-82a1-8e8138fbc685/blobs/25/25cd02ae486cc5063e0215a4e4cfb15de83700c87ac48bac4d57dc6aaf3ebb89"
+        },
+        "libs/world-data-50m.js": {
+          "before": null,
+          "after": "/home/codespace/.cache/hyperframes/history/06c3f336-1c7d-416e-82a1-8e8138fbc685/blobs/c4/c4ea87c930df83e98d08f7d9c0ed571b7cf3056ad48a13839854c4ec6311f833"
+        }
+      }
+    },
+    "080c4534-db7f-4e63-9664-c953bb018ccc": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797540434881,
+      "endedAt": 1797540434881,
+      "files": {
+        "index.html": {
+          "before": "/home/codespace/.cache/hyperframes/history/06c3f336-1c7d-416e-82a1-8e8138fbc685/blobs/e0/e004b3532457654f8ccfdc41f7bf1dfd35705b24b5b028a06d2995f6f6b1c5d4",
+          "after": "/home/codespace/.cache/hyperframes/history/06c3f336-1c7d-416e-82a1-8e8138fbc685/blobs/05/050d4e146a597eb338391df1833a7a36dc31db9456b56a84d7f1b5fcff3eb599"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "af6fa7c9-76ce-4e7e-b17b-2edfa23e2c7f",
+      "completedAt": 1797540540473,
+      "output": "/tmp/test_v3_raw.mp4",
+      "status": "completed",
+      "revision": "080c4534-db7f-4e63-9664-c953bb018ccc"
+    },
+    "retainedRevisions": [
+      "080c4534-db7f-4e63-9664-c953bb018ccc"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

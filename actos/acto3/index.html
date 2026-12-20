@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Acto 3 v2 Definitivo - Miedo, Medicina y Fanatismo (Motor Rapido v8.2)</title>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="libs/d3.min.js"></script>
+<script src="libs/topojson-client.min.js"></script>
+<script src="libs/world-data-50m.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body, #root { width: 1920px; height: 1080px; overflow: hidden; background: #070B0F; color: #F2ECE1; font-family: 'Libre Baskerville', serif; position: relative; }
+  #stage { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  .scene { position: absolute; inset: 0; opacity: 0; overflow: hidden; will-change: transform, opacity; }
+
+  .bg-obsidian { background: radial-gradient(circle at 50% 44%, #1A1511 0%, #080706 100%); }
+  .bg-parchment { background-color: #EFE6D2; background-image: radial-gradient(circle at 50% 45%, #F5EFE0 0%, #D9CCA9 100%); color: #1A1612; }
+  .paper-grain { position: absolute; inset: 0; pointer-events: none; opacity: 0.12; background-image: repeating-linear-gradient(to bottom, transparent 0px, transparent 54px, rgba(40,32,22,0.20) 55px, rgba(40,32,22,0.20) 56px); }
+
+  .stage-3d { position: absolute; inset: 0; perspective: 1450px; perspective-origin: 50% 48%; overflow: hidden; background: #070B0F; }
+  .plane-3d { position: absolute; left: -240px; top: -260px; width: 2400px; height: 1600px; transform-style: preserve-3d; will-change: transform; }
+  .map-layer { position: absolute; inset: 0; width: 2400px; height: 1600px; display: block; }
+
+  .desk-plane { position: absolute; left: -320px; top: -220px; width: 2560px; height: 1520px; transform-style: preserve-3d; will-change: transform; }
+  .plate-folio { position: absolute; background: #1B1610; padding: 10px; border: 1px solid rgba(200,155,60,0.46); box-shadow: 0 22px 46px rgba(0,0,0,0.88); overflow: hidden; }
+  .plate-folio img { width: 100%; height: 100%; display: block; object-fit: cover; }
+  .desk-spot { position: absolute; inset: 0; pointer-events: none; z-index: 20; background: radial-gradient(ellipse at 50% 48%, rgba(255,218,160,0.12) 0%, rgba(7,6,5,0.86) 74%); }
+
+  .pure-center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 100px 140px; }
+  .pure-title { font-size: 80px; font-weight: 700; letter-spacing: 3px; line-height: 1.15; max-width: 1460px; will-change: transform, opacity; }
+  .pure-mega { font-size: 196px; font-weight: 700; color: #B8292F; line-height: 0.95; letter-spacing: -2px; }
+  .pure-mono { font-family: 'Courier Prime', monospace; font-size: 24px; letter-spacing: 5px; color: #E5B95C; text-transform: uppercase; margin-top: 20px; }
+  .quote-pure { max-width: 1380px; border-left: 5px solid #9E1C20; padding: 12px 0 12px 48px; text-align: left; }
+
+  .vignette { position: absolute; inset: 0; pointer-events: none; z-index: 900; opacity: 0.84; background: radial-gradient(circle at center, transparent 50%, rgba(4,4,3,0.90) 100%); }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="root" data-width="1920" data-height="1080" data-fps="30">
+  <div id="stage"></div>
+  <div class="vignette" id="vig"></div>
+</div>
+<script src="cuts.js"></script>
+<script src="engine.js"></script>
+</body>
+</html>
